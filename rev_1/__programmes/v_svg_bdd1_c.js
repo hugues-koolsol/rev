@@ -821,11 +821,11 @@ class v_svg_bdd1{
         } catch {}
         var references='';
         /*
-        if(document.getElementById( 'table_mère' ).value.trim() !== ''
-               && document.getElementById( 'champ_père' ).value.trim() !== ''
-        ){
-            references=document.getElementById( 'table_mère' ).value + ',' + document.getElementById( 'champ_père' ).value;
-        }
+          if(document.getElementById( 'table_mère' ).value.trim() !== ''
+          && document.getElementById( 'champ_père' ).value.trim() !== ''
+          ){
+          references=document.getElementById( 'table_mère' ).value + ',' + document.getElementById( 'champ_père' ).value;
+          }
         */
         var masquer_champ_dans_svg=document.getElementById( 'masquer_champ_dans_svg' ).checked ? ( 1 ) : ( 0 );
         var est_pas_cascade_quand_maj=document.getElementById( 'est_pas_cascade_quand_maj' ).checked ? ( 1 ) : ( 0 );
@@ -856,31 +856,31 @@ class v_svg_bdd1{
                 });
         }
         /*#
-        if(document.getElementById( 'table_mère' ).value !== '' || document.getElementById( 'champ_père' ).value !== ''){
-            if(document.getElementById( 'table_mère' ).value === '' || document.getElementById( 'champ_père' ).value === ''){
-                return({"__xst" : __xer ,"__xme" : 'erreur sur la table mère ou le champ père'});
-            }
-            
-            //la référence croisée existe-t-elle dans le svg
-            
-            trouve=false;
-            var elems2=document.getElementById( this.#id_svg_de_la_base_en_cours ).getElementsByTagName( 'rect' );
-            for( var j=0 ; j < elems2.length && trouve === false ; j++ ){
-                if(elems2[j].getAttribute( 'type_element' )
-                       && elems2[j].getAttribute( 'type_element' ) === "rectangle_de_champ"
-                       && elems2[j].getAttribute( 'nom_de_la_table' )
-                       && elems2[j].getAttribute( 'nom_de_la_table' ) === document.getElementById( 'table_mère' ).value
-                       && elems2[j].getAttribute( 'nom_du_champ' )
-                       && elems2[j].getAttribute( 'nom_du_champ' ) === document.getElementById( 'champ_père' ).value
-                ){
-                    trouve=true;
-                    break;
-                }
-            }
-            if(trouve === false){
-                return({"__xst" : __xer ,"__xme" : 'table mère ou champ père non trouvé'});
-            }
-        }
+          if(document.getElementById( 'table_mère' ).value !== '' || document.getElementById( 'champ_père' ).value !== ''){
+              if(document.getElementById( 'table_mère' ).value === '' || document.getElementById( 'champ_père' ).value === ''){
+                  return({"__xst" : __xer ,"__xme" : 'erreur sur la table mère ou le champ père'});
+              }
+              
+              //la référence croisée existe-t-elle dans le svg
+              
+              trouve=false;
+              var elems2=document.getElementById( this.#id_svg_de_la_base_en_cours ).getElementsByTagName( 'rect' );
+              for( var j=0 ; j < elems2.length && trouve === false ; j++ ){
+                  if(elems2[j].getAttribute( 'type_element' )
+                         && elems2[j].getAttribute( 'type_element' ) === "rectangle_de_champ"
+                         && elems2[j].getAttribute( 'nom_de_la_table' )
+                         && elems2[j].getAttribute( 'nom_de_la_table' ) === document.getElementById( 'table_mère' ).value
+                         && elems2[j].getAttribute( 'nom_du_champ' )
+                         && elems2[j].getAttribute( 'nom_du_champ' ) === document.getElementById( 'champ_père' ).value
+                  ){
+                      trouve=true;
+                      break;
+                  }
+              }
+              if(trouve === false){
+                  return({"__xst" : __xer ,"__xme" : 'table mère ou champ père non trouvé'});
+              }
+          }
         */
         var indice_courant=this.#recuperer_prochain_id_svg();
         var rev='';
@@ -896,7 +896,7 @@ class v_svg_bdd1{
         rev+='    nom_bref_du_champ(\'' + document.getElementById( 'meta_ajouter__nom_bref_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
         rev+='    libelle_du_champ(\'' + document.getElementById( 'meta_ajouter__libelle_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
         rev+='    entete_distant_du_champ(\'' + document.getElementById( 'meta_ajouter__entete_distant_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
-//        rev+='    suggestion_du_champ(\'' + document.getElementById( 'meta_ajouter__suggestion_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
+        /* rev+='    suggestion_du_champ(\'' + document.getElementById( 'meta_ajouter__suggestion_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')'; */
         rev+='    suggestion_du_champ(\'\')';
         rev+='    description_du_champ(\'' + document.getElementById( 'meta_ajouter__description_du_champ' ).value.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
         if(document.getElementById( 'meta_ajouter__fonction_pour_liste1' )){
@@ -922,14 +922,18 @@ class v_svg_bdd1{
         cmd+=' id_svg_conteneur_table(' + id_svg_conteneur_table + ')';
         cmd+=' nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\') ';
         cmd+=' nom_du_champ(\'' + nom_du_champ.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
-        let lst1=document.getElementById(id_svg_conteneur_table).getElementsByTagName('g');
-        for(let i =0; i<lst1.length ; i++){
-            if(lst1[i].getAttribute('type_element') && lst1[i].getAttribute('type_element')  === 'conteneur_de_champ' && lst1[i].getAttribute('nom_du_champ') && lst1[i].getAttribute('nom_du_champ') === nom_du_champ  ){
-               id_svg_champ_en_cours=parseInt( lst1[i].id , 10);
-               break;
+        let lst1=document.getElementById( id_svg_conteneur_table ).getElementsByTagName( 'g' );
+        for( let i=0 ; i < lst1.length ; i++ ){
+            if(lst1[i].getAttribute( 'type_element' )
+                   && lst1[i].getAttribute( 'type_element' ) === 'conteneur_de_champ'
+                   && lst1[i].getAttribute( 'nom_du_champ' )
+                   && lst1[i].getAttribute( 'nom_du_champ' ) === nom_du_champ
+            ){
+                id_svg_champ_en_cours=parseInt( lst1[i].id , 10 );
+                break;
             }
         }
-        if(id_svg_champ_en_cours >0){
+        if(id_svg_champ_en_cours > 0){
             cmd+=' id_svg_champ_en_cours(' + id_svg_champ_en_cours + ')';
             let obj1=this.__ig1.__rev1.rev_tm( cmd );
             this.modale_modifier_le_champ( obj1.__xva , 0 );
@@ -5303,23 +5307,22 @@ class v_svg_bdd1{
         }
         var t='';
         t+='<h1>gestion de la table</h1>';
-        
         /*
-        var cmd='';
-        cmd+='m1(n1(__ig1),f1(fermer_la_sous_fenetre()))';
-        cmd+='m1(n1(x_ecran_generer_programmes1),f1(entree_module(';
-        cmd+=' nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
-        cmd+=' chi_id_basedd(' + id_bdd_de_la_base_en_cours + ')';
-        cmd+=')))';
-        t+='<button class="yy_b1 yy__1" rev_clic1="' + cmd + '" >générer le programme</button>';
-        
-        var cmd='';
-        cmd+='m1(n1(__ig1),f1(fermer_la_sous_fenetre()))';
-        cmd+='m1(n1(ecran_generer_souches),f1(entree_module(';
-        cmd+=' nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
-        cmd+=' chi_id_basedd(' + id_bdd_de_la_base_en_cours + '),';
-        cmd+=')))';
-        t+='<button class="yy_b1 yy__1" rev_clic1="' + cmd + '" >générer les requêtes souches</button>';
+          var cmd='';
+          cmd+='m1(n1(__ig1),f1(fermer_la_sous_fenetre()))';
+          cmd+='m1(n1(x_ecran_generer_programmes1),f1(entree_module(';
+          cmd+=' nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
+          cmd+=' chi_id_basedd(' + id_bdd_de_la_base_en_cours + ')';
+          cmd+=')))';
+          t+='<button class="yy_b1 yy__1" rev_clic1="' + cmd + '" >générer le programme</button>';
+          
+          var cmd='';
+          cmd+='m1(n1(__ig1),f1(fermer_la_sous_fenetre()))';
+          cmd+='m1(n1(ecran_generer_souches),f1(entree_module(';
+          cmd+=' nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
+          cmd+=' chi_id_basedd(' + id_bdd_de_la_base_en_cours + '),';
+          cmd+=')))';
+          t+='<button class="yy_b1 yy__1" rev_clic1="' + cmd + '" >générer les requêtes souches</button>';
         */
         t+='<hr />';
         t+='<details open  name="modifier_une_table1">';
@@ -5459,7 +5462,6 @@ class v_svg_bdd1{
         cmd+=')))';
         t+='<button class="yy_b1 yy__1" rev_clic1="' + cmd + '" >voir la définition de la table</button>';
         t+='</details>';
-        
         /*
           =====================================================================================================
           =====================================================================================================
@@ -5499,9 +5501,9 @@ class v_svg_bdd1{
         cmd+=' zone_du_nom(vv_nom_du_champ)';
         cmd+=')))';
         /*  */
-        t+='<label class="yy_lib1">'
+        t+='<label class="yy_lib1">';
         t+='genre: <select id="vv_genre1" rev_change1="' + cmd + '" style="width:10em;">' + texte__liste_des_genres + '</select>';
-        t+='</label>'
+        t+='</label>';
         t+='';
         /*  */
         var cmd='';
@@ -5540,33 +5542,33 @@ class v_svg_bdd1{
         /*  */
         t+='<label class="yy_lib1">longueur : <input id="che_longueur_genre" type="text" value="" autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:6em;" /></label>';
         /*
-        t+='<label class="yy_lib1">table mère : <input id="table_mère" type="text" value="" maxlength="64"  autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:6em;" /></label>';
-        let sel='';
-        if(this.#arbre[this.#id_bdd_de_la_base_en_cours].matrice !== undefined){
-            let mat1=this.#arbre[this.#id_bdd_de_la_base_en_cours].matrice;
-            let l01=mat1.length;
-            for( let i=1 ; i < l01 ; i=mat1[i][12] ){
-                if(mat1[i][1] === 'créer_table'){
-                    for( let j=i + 1 ; j < l01 ; j=mat1[j][12] ){
-                        if(mat1[j][1] === 'nom_de_la_table' && mat1[j][2] === 'f' && mat1[j][8] === 1 && mat1[j + 1][2] === 'c'){
-                            sel+='<option data-chi_id_base="' + this.#id_bdd_de_la_base_en_cours + '" value="' + mat1[j + 1][1] + '">' + mat1[j + 1][1] + '</option>';
-                        }
-                    }
-                }
-            }
-        }
-        if(sel !== ''){
-
-            var cmd='';
-            cmd+='m1(n1(' + this.moi + '),f1(lister_les_champs_de_la_table(';
-            cmd+='  zone_select(vv_table_parente),';
-            cmd+='  zone_cible(table_mère),';
-            cmd+='  zone_liste_des_champs(vv_liste_des_champs_pere),';
-            cmd+='  zone_champ_parent(champ_père),';
-            cmd+=')))';
-            t+='<select id="vv_table_parente" rev_change1="' + cmd + '"><option value=""></option>' + sel + '</select>';
-        }
-        t+='<br />champ père pour chx  : <input id="champ_père" type="text" value="" autocapitalize="off" /><span id="vv_liste_des_champs_pere"></span>';
+          t+='<label class="yy_lib1">table mère : <input id="table_mère" type="text" value="" maxlength="64"  autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:6em;" /></label>';
+          let sel='';
+          if(this.#arbre[this.#id_bdd_de_la_base_en_cours].matrice !== undefined){
+          let mat1=this.#arbre[this.#id_bdd_de_la_base_en_cours].matrice;
+          let l01=mat1.length;
+          for( let i=1 ; i < l01 ; i=mat1[i][12] ){
+          if(mat1[i][1] === 'créer_table'){
+          for( let j=i + 1 ; j < l01 ; j=mat1[j][12] ){
+          if(mat1[j][1] === 'nom_de_la_table' && mat1[j][2] === 'f' && mat1[j][8] === 1 && mat1[j + 1][2] === 'c'){
+          sel+='<option data-chi_id_base="' + this.#id_bdd_de_la_base_en_cours + '" value="' + mat1[j + 1][1] + '">' + mat1[j + 1][1] + '</option>';
+          }
+          }
+          }
+          }
+          }
+          if(sel !== ''){
+          
+          var cmd='';
+          cmd+='m1(n1(' + this.moi + '),f1(lister_les_champs_de_la_table(';
+          cmd+='  zone_select(vv_table_parente),';
+          cmd+='  zone_cible(table_mère),';
+          cmd+='  zone_liste_des_champs(vv_liste_des_champs_pere),';
+          cmd+='  zone_champ_parent(champ_père),';
+          cmd+=')))';
+          t+='<select id="vv_table_parente" rev_change1="' + cmd + '"><option value=""></option>' + sel + '</select>';
+          }
+          t+='<br />champ père pour chx  : <input id="champ_père" type="text" value="" autocapitalize="off" /><span id="vv_liste_des_champs_pere"></span>';
         */
         t+='<label class="yy_lib1">primary_key <input id="che_est_primaire_genre" type="checkbox" /></label>';
         t+='<label class="yy_lib1">non nulle <input id="che_est_obligatoire_genre" type="checkbox" /></label>';
@@ -5586,7 +5588,7 @@ class v_svg_bdd1{
         cmd+=' meta_champ(bref)';
         cmd+=')))';
         t+='<button class="yy_b1 yy__3" rev_clic1="' + cmd + '" >modifier</button>';
-        t+='</label>'
+        t+='</label>';
         /*  */
         t+='<label class="yy_lib1">libelle_du_champ : <input type="text" id="meta_ajouter__libelle_du_champ" value="A faire ..." autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:10em;"/>';
         var cmd='';
@@ -5597,9 +5599,9 @@ class v_svg_bdd1{
         cmd+=' meta_champ(bref)';
         cmd+=')))';
         t+='<button class="yy_b1 yy__3" rev_clic1="' + cmd + '" >modifier</button>';
-        t+='</label>'
+        t+='</label>';
         t+='<label class="yy_lib1">entete_distant_du_champ : <input type="text" id="meta_ajouter__entete_distant_du_champ" value="" autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:10em;" /></label>';
-//        t+='<label class="yy_lib1">suggestion_du_champ : <input type="text" id="meta_ajouter__suggestion_du_champ" value="" autocapitalize="off" /></label>';
+        /* t+='<label class="yy_lib1">suggestion_du_champ : <input type="text" id="meta_ajouter__suggestion_du_champ" value="" autocapitalize="off" /></label>'; */
         t+='<br />libelle_grandeur : <input type="text" id="meta_ajouter__libelle_grandeur" value="" autocapitalize="off" />';
         t+='<br />chi_id_parametre : <input type="text" id="meta_ajouter__chi_id_parametre" value="" autocapitalize="off" />';
         t+='<br />masquer_champ_dans_svg : <input id="masquer_champ_dans_svg" type="checkbox" />';
@@ -5969,7 +5971,6 @@ class v_svg_bdd1{
         t+='<hr />';
         t+='<hr />';
         t+='</details>';
-        
         this.__ig1.affiche_sous_fenetre1( t );
         let options1={
             "hauteur_max_en_vh" : 80 ,

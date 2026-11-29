@@ -659,7 +659,7 @@ class menus1{
         this.__ig1.donnees_recues.__xva['__complements_sous_liste']={};
         this.__ig1.donnees_recues.__xva['__complements_sous_liste']['acces_pas_dans']='(-1)';
         if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
-            this.__ig1.donnees_recues.__xva['__complements_sous_liste']['acces_pas_dans']='(1,2)';
+            this.__ig1.donnees_recues.__xva['__complements_sous_liste']['acces_pas_dans']='1,2';
         }
         return(await this.filtre1( mat , d ));
     }

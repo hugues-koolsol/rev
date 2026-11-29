@@ -2343,8 +2343,8 @@ class x_ecran_generer_programmes1{
                                         }
                                     }
                                     if(nom_affiche === ''){
-                                        if( el.champ_dans_la_base.meta.entete_distant_du_champ === undefined ){
-                                            return({__xst:__xer , __xme : ' l\'entete distant du champ ' + el.nom_du_champ + ' doit être spécifié' })
+                                        if(el.champ_dans_la_base.meta.entete_distant_du_champ === undefined){
+                                            return({"__xst" : __xer ,"__xme" : ' l\'entete distant du champ ' + el.nom_du_champ + ' doit être spécifié'});
                                         }
                                         nom_affiche=el.champ_dans_la_base.meta.entete_distant_du_champ;
                                     }
@@ -2364,9 +2364,9 @@ class x_ecran_generer_programmes1{
                                 src_client2+='"taille" : 9 ,';
                                 src_client2+='"défaut" : \'\' ,';
                                 src_client2+='"masqué" : false ,';
-                                if( el.champ_dans_la_base.genre_numerique_du_champ === 5 || el.champ_dans_la_base.genre_numerique_du_champ === 25){
+                                if(el.champ_dans_la_base.genre_numerique_du_champ === 5 || el.champ_dans_la_base.genre_numerique_du_champ === 25){
                                     src_client2+='"genre" : ' + el.champ_dans_la_base.genre_numerique_du_champ + ' , ';
-                                    debugger
+                                    debugger;
                                 }
                                 if(rerefence_a_une_grandeur !== null){
                                     src_client2+='"rerefence_a_une_grandeur" : ' + JSON.stringify( rerefence_a_une_grandeur ) + ' , ';

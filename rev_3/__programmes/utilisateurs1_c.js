@@ -420,7 +420,7 @@ class utilisateurs1{
       =============================================================================================================
     */
     zz_filtre1( mat , d , le_colis1=null ){
-        debugger
+        debugger;
         let a=document.getElementById( 'vv_ecran_liste_zone_contenu' );
         if(a === null){
             return(this.liste1( mat , d , le_colis1 ));

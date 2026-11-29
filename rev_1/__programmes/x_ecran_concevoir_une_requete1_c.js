@@ -733,6 +733,7 @@ class x_ecran_concevoir_une_requete1{
             cmd+=')))';
             t+='<button class="yy_b1" rev_clic1="' + cmd + '">' + tab_ex[i] + '</button>';
         }
+        t+=this.__ig1.__fnt1.boutons_rev3( 'zone_formule' );
         var contenu='';
         if("requete_manuelle" === this.#obj_webs.type_de_requete){
         }else if(("liste_ecran" === this.#obj_webs.type_de_requete
