@@ -22,7 +22,7 @@ class utilisateurs2{
             "T0_chp_nom_de_connexion_utilisateur" : {"nom" : 'nom de connexion' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
             "T0_chx_acces_utilisateur" : {"nom" : 'accès' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
             "T1_chp_nom_acces" : {"nom" : 'nom accès' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
-            "T1_che_actif_acces" : {"nom" : 'actif accès' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false}
+            "T1_che_actif_acces" : {"nom" : 'actif accès' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false ,"genre" : 5}
         }
     };
     /*

@@ -342,11 +342,11 @@
     "che_base_reference_requete": 1
   },
   "1149": {
-    "cht_sql_requete": "DELETE FROM b1.tbl_menus\r\nWHERE `chi_id_menu` = :chi_id_menu ;",
+    "cht_sql_requete": "DELETE FROM b1.tbl_menus\r\nWHERE `chi_id_menu` = :chi_id_menu",
     "cht_commentaire_requete": "menus",
     "chp_type_requete": "delete",
     "che_est_souche_requete": 1,
-    "cht_rev_requete": "supprimer(\n   base_de_reference(),\n   provenance(\n      table_reference(\n         source(nom_de_la_table(tbl_menus,base(b1)))\n      )\n   ),\n   conditions(egal(champ(`chi_id_menu`),:chi_id_menu))\n)  ",
+    "cht_rev_requete": "supprimer(\n   valeurs(),\n   provenance(\n      table_reference(\n         source(nom_de_la_table(tbl_menus,base(b1)))\n      )\n   ),\n   conditions(egal(champ(`chi_id_menu`),:chi_id_menu))\n)  ",
     "chp_table_reference_requete": "tbl_menus",
     "che_base_reference_requete": 1
   },

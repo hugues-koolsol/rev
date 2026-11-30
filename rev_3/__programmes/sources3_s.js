@@ -14,33 +14,7 @@ class sources3{
     /*
       =============================================================================================================
     */
-    async test_avant_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_apres_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async supprimer1( mat , d ){
-        let nom_formulaire=this.__ig1.donnees_recues.__xva['__co1'];
-        let form=this.__ig1.donnees_recues.__xva['__fo1'][nom_formulaire];
-        /*  */
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_2012={
-             /*  */
-            "T0_chi_id_source" : form.chi_id_source
-        };
+    async recup_chi_id_source( criteres_select_2012 , __db1 ){
         let tt2012=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         SELECT 
@@ -49,18 +23,27 @@ class sources3{
         WHERE `T0`.`chi_id_source` = :T0_chi_id_source
         ;
         */
-        /*sql_inclure_fin*/ 2012 , criteres_2012 , __db1 );
-        if(tt2012.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2012.__xme});
+        /*sql_inclure_fin*/ 2012 , criteres_select_2012 , __db1 );
+        return tt2012;
+    }
+    /*
+      =============================================================================================================
+    */
+    async supprimer1( mat , d ){
+        let nom_formulaire=this.__ig1.donnees_recues.__xva['__co1'];
+        let fo1=this.__ig1.donnees_recues.__xva['__fo1'][nom_formulaire];
+        /*  */
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let tt2012=await this.recup_chi_id_source( {"T0_chi_id_source" : fo1.chi_id_source} , __db1 );
+        if(tt2012.__xst !== __xsu || tt2012.__xva.length !== 1){
+            return({"__xst" : __xer ,"__xme" : 'enregistrement non trouvé : suppression impossible [2012 ' + this.__ig1.nl2() + ']'});
         }
         /*  */
-        let tas=await this.test_avant_supprimer( mat , d , form , tt2012.__xva[0] , __db1 );
-        if(tas.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tas.__xme});
-        }
+        await __db1.exec( 'BEGIN TRANSACTION;' );
+        /* let tas=await this.test_avant_supprimer( mat , d , fo1 , tt2012.__xva[0] , __db1 ); */
         let criteres_2015={
              /*  */
-            "chi_id_source" : form.chi_id_source
+            "chi_id_source" : fo1.chi_id_source
         };
         let tt2015=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
@@ -70,16 +53,15 @@ class sources3{
         /*sql_inclure_fin*/ 2015 , criteres_2015 , __db1 );
         /*  */
         if(tt2015.__xst !== __xsu){
+            await __db1.exec( 'ROLLBACK;' );
             return({"__xst" : __xer ,"__xme" : tt2015.__xme});
         }
-        let __aavc=await this.actions_apres_supprimer( mat , d , form , tt2012.__xva[0] , __db1 );
-        if(__aavc.__xst === __xer){
-            return({"__xst" : __xer ,"__xme" : __aavc.__xme});
-        }
+        /* let __aavc=await this.actions_apres_supprimer( mat , d , fo1 , tt2012.__xva[0] , __db1 ); */
         /*  */
-        if(form.__mat_liste_si_ok !== ''){
-            let mat1=JSON.parse( form.__mat_liste_si_ok );
-            await this.filtre1( mat1 , 1 , __db1 );
+        await __db1.exec( 'COMMIT;' );
+        if(fo1.__mat_liste_si_ok !== ''){
+            let mat1=JSON.parse( fo1.__mat_liste_si_ok );
+            return(await this.liste1( mat1 , 1 , __db1 ));
         }
         return({"__xst" : __xsu});
     }
@@ -97,17 +79,12 @@ class sources3{
         if(chi_id_source === 0){
             return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
         }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let critere_2012={"T0_chi_id_source" : chi_id_source};
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , critere_2012 , __db1 );
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let tt2012=await this.recup_chi_id_source( {"T0_chi_id_source" : chi_id_source} , __db1 );
+        if(tt2012.__xst !== __xsu || tt2012.__xva.length !== 1){
+            return({"__xst" : __xer ,"__xme" : 'enregistrement non trouvé : suppression impossible [2012 ' + this.__ig1.nl2() + ']'});
+        }
+        /* let obj_tst1=await this.tests_avant_page_confirmation_supprimer( mat , d , tt2012.__xva[0] , __db1 ) */
         this.__ig1.donnees_retournees.__xva['page_confirmation_supprimer1']=tt2012;
         return({"__xst" : __xsu});
     }
@@ -136,6 +113,9 @@ class sources3{
             "quantitee" : __nbMax ,
             "debut" : __debut
         };
+        if(formulaire.hasOwnProperty( '__ordre_de_tri_de_la_liste1' ) && formulaire.__ordre_de_tri_de_la_liste1 !== ''){
+            formulaire.__ordre_de_tri_de_la_liste1=formulaire.__ordre_de_tri_de_la_liste1.replace( /&quot;/g , '"' );
+        }
         for(let i in formulaire){
             if(i !== '__num_page'){
                 criteres_2011[i]=formulaire[i];
@@ -147,7 +127,7 @@ class sources3{
             }
         }
         if(__db1 === null){
-            __db1=await this.__ig1.ouvrir_bdd( 1 );
+            __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
         }
         let tt2011=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
@@ -194,6 +174,8 @@ class sources3{
             */
             /*sql_inclure_fin*/ 2011 , criteres_2011 , __db1 );
         }
+        this.__ig1.donnees_retournees.__xva['__champs_sortie_pour_tri1']={"`T0`.`chi_id_source`" : "DESC"};
+        /* let tapl1=await this.traitements_apres_liste1( mat , d , formulaire , tt2011.__xva , __db1 ); */
         this.__ig1.donnees_retournees.__xva['__nbMax']=__nbMax;
         this.__ig1.donnees_retournees.__xva['__debut']=__debut;
         this.__ig1.donnees_retournees.__xva['__num_page']=__num_page;
@@ -208,14 +190,18 @@ class sources3{
     /*
       =============================================================================================================
     */
-    async liste1( mat , d ){
-        return(await this.filtre1( mat , d ));
+    async liste1( mat , d , __db1=null ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( '__complements_sous_liste' )){
+            this.__ig1.donnees_recues.__xva['__complements_sous_liste']={};
+        }
+        return(await this.filtre1( mat , d , __db1 ));
     }
     /*
       =============================================================================================================
     */
     moi='sources3';
     __ig1=null;
+    __variables_module={};
     /*
       =============================================================================================================
     */

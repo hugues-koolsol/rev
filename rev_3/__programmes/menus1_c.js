@@ -271,7 +271,7 @@ class menus1{
         } , this );
         /*
           =====================================================================================================
-          extrait page_modification update sql_1148 
+          dans source est_extrait page_modification ajouter__avant__chp_methode_menu update sql_1148 
         */
         let var_boutons_avant1=[];
         var_boutons_avant1.push( '<button class="yy_b1 yy__3" rev_clic1="m1(n1(' + this.moi + '),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>' );
@@ -283,8 +283,8 @@ class menus1{
             "__contexte" : "modification1" ,
             "longueur_du_champ" : '64' ,
             "libelle_du_champ" : "methode" ,
-            "boutons_avant1" : var_boutons_avant1 ,
-            "ajouter_le_div1" : 'vv_liste_des_methodes'
+            "boutons_avant1" : /* sql_1148 */var_boutons_avant1 ,
+            "ajouter_le_div1" : /* sql_1148 */'vv_liste_des_methodes'
         } );
         /*
           =====================================================================================================
@@ -299,7 +299,7 @@ class menus1{
         } );
         /*
           =====================================================================================================
-          extrait page_modification update sql_1148 
+          dans source est_extrait dans page_modification ajouter__après__cht_condition_menu  
         */
         let var_boutons_avant2=[];
         var_boutons_avant2.push( '<button class="yy_b1 yy__3" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(rev_vers_js1(zone_source(cht_condition_menu),zone_resultat(cht_condition_js_menu))))" title="convertir de rev versjs" >↧rev->js↧</button>' );
@@ -314,7 +314,7 @@ class menus1{
             "rows" : 3 ,
             "cols" : 50 ,
             "format_du_source" : 1 ,
-            "boutons_avant1" : var_boutons_avant2
+            "boutons_avant1" : /* sql_1148 */var_boutons_avant2
         } );
         /*
           =====================================================================================================
@@ -597,34 +597,6 @@ class menus1{
         this.__ig1.maj_hash( mat , 0 );
         this.__ig1.maj_title_htm1( 'création ' + this.DUN_DUNE_ELEMENT_GERE );
         this.__ig1.repositionner_les_boutons_action( 'vv_ecran_creation_zone_boutons' );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    filtre1( mat , d , le_colis1=null ){
-        let a=document.getElementById( 'vv_ecran_liste_zone_contenu' );
-        if(a === null){
-            return(this.liste1( mat , d , le_colis1 ));
-        }
-        let tt=this.zones_liste1( le_colis1 );
-        this.__ig1.maj_htm2( 'vv_ecran_liste_zone_contenu' , o1 );
-        this.vv_ecran_liste_zones_navigation1( le_colis1 , this.vv_ecran_liste_boutons_avant );
-        let lst=document.getElementById( 'vv_filtre1' ).querySelectorAll( "input" );
-        this.filtres={};
-        for( let i=0 ; i < lst.length ; i++ ){
-            if(lst[i].id){
-                this.filtres[lst[i].id]=lst[i].value;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + '_' + this.moi );
-        if(aa === null){
-            sessionStorage.setItem( this.__ig1.cle_lst0 + '_' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }else{
-            let jso=JSON.parse( aa );
-            jso['filtres']=this.filtres;
-            sessionStorage.setItem( this.__ig1.cle_lst0 + '_' + this.moi , JSON.stringify( jso ) );
-        }
         return({"__xst" : __xsu});
     }
     /*
