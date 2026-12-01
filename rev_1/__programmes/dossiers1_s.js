@@ -705,7 +705,7 @@ class dossiers1{
           =====================================================================================================
           avec ces deux constantes il faut compter en moyenne une milliseconde par enregistrement
         */
-        const taille_du_buffer=100000;
+        const taille_du_buffer=1000000;
         const nb_enregistrements_par_insert=1000;
         /*
           =====================================================================================================
@@ -750,10 +750,8 @@ class dossiers1{
                             if( i=== taille_du_buffer -1){
                                 /* 
                                   problème : si le dernier caractère est une ", on ne sait pas encore si c'est la derniere " du texte ou bien si c'est une "" 
+                                  mais si ce bug apparaît , il suffit de modifier la taille du buffer ( de 1 000 000 à 1 000 001 par exemple )
                                 */
-                                if(false && numero_de_ligne === 3306  ){
-                                    this.__ig1.ma_trace1("buf_cumule = " , buf_cumule);
-                                }
                             }
                             
                             if(i < taille_du_buffer - 1 && buf[i + 1] === 34){
@@ -775,11 +773,6 @@ class dossiers1{
                                         }
                                     }while(en_boucle === true);
                                 }
-
-                                if(false && numero_de_ligne === 3306  ){
-                                    this.__ig1.ma_trace1( 'position 1 ligne=' + numero_de_ligne + ' , i=' + i + ' , texte_du_buffer='+texte_du_buffer );
-                                }
-
                                 if(tab.length === 0 && texte_du_buffer.substr( 0 , 1 ) === '"'){
                                     /*
                                       premier champ 
@@ -806,9 +799,6 @@ class dossiers1{
                                             guillemet_trouve=j;
                                             break;
                                         }
-                                    }
-                                    if(false && numero_de_ligne === 3306  ){
-                                        this.__ig1.ma_trace1( 'ligne=' + numero_de_ligne + ' texte_du_buffer='+texte_du_buffer + ' , guillemet_trouve=' + guillemet_trouve);
                                     }
                                     /* this.__ig1.ma_trace1('ici guillemet_trouve=',guillemet_trouve); */
                                     if(guillemet_trouve > 0){
@@ -840,9 +830,6 @@ class dossiers1{
                                         texte_du_buffer=texte_du_buffer.substr( 1 );
                                     }
                                 }
-                                if(false && numero_de_ligne === 3306  ){
-                                    this.__ig1.ma_trace1( 'ligne ' + numero_de_ligne + ' texte_du_buffer='+texte_du_buffer);
-                                }
                                 tab.push( texte_du_buffer );
                                 buf_cumule=[];
                             }
@@ -854,20 +841,11 @@ class dossiers1{
                         /*
                           un LF = 10
                         */
-                        if(false && numero_de_ligne === 3306  ){
-                            this.__ig1.ma_trace1("dans_quotes=",dans_quotes);
-                        }
                         if(dans_quotes === true){
                             /* this.__ig1.ma_trace1('ici ================================') */
                             buf_cumule.push( buf[i] );
                         }else if(dans_quotes === false){
-                            if(false && numero_de_ligne === 3306  ){
-                                this.__ig1.ma_trace1("dans_quotes=",dans_quotes , numero_de_ligne , sauter_n_enregistrements  );
-                            }
                             numero_de_ligne++;
-                            if(false && numero_de_ligne === 3307  ){
-                                this.__ig1.ma_trace1("dans_quotes=" + ' ' +  numero_de_ligne  + ' ' + sauter_n_enregistrements , buf_cumule  );
-                            }
                             if(numero_de_ligne <= sauter_n_enregistrements){
                                 buf_cumule=[];
                                 tab=[];

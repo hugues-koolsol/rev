@@ -521,7 +521,7 @@ class menus1{
           extrait page_creer insert sql_1147 
         */
         let var_boutons_avant1=[];
-        var_boutons_avant1.push( '<div class="yy_b1 yy__3" rev_clic1="m1(n1(' + this.moi + '),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</div>' );
+        var_boutons_avant1.push( '<button class="yy_b1 yy__3" rev_clic1="m1(n1(' + this.moi + '),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>' );
         /*
           =====================================================================================================
         */

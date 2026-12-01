@@ -2694,7 +2694,6 @@ class v_svg_bdd1{
         */
         t+='<label class="yy_lib1">';
         t+='tbl mère:<input id="table_mère" type="text" maxlength="64" size="10" value="' + table_mere + '" autocapitalize="off" aria-autocomplete="list" class="yy_input1" style="width:6em;" />';
-        t+='</label>';
         /*
         */
         let sel='';
@@ -2731,6 +2730,8 @@ class v_svg_bdd1{
             t+='jj : <select id="vv_table_parente" rev_change1="' + cmd + '" style="width:10em;"><option value=""></option>' + sel + '</select>';
             t+='</label>';
         }
+        t+='</label>';
+        /* */
         t+='<label class="yy_lib1">';
         t+='chp père : <input id="champ_père" type="text" maxlength="64" size="10" value="' + champ_pere + '" autocapitalize="off" class="yy_input1" style="width:11em;" />';
         t+='<span id="vv_liste_des_champs_pere"></span>';
@@ -5973,7 +5974,7 @@ class v_svg_bdd1{
         t+='</details>';
         this.__ig1.affiche_sous_fenetre1( t );
         let options1={
-            "hauteur_max_en_vh" : 80 ,
+            "hauteur_max_en_vh" : 70 ,
             "largeur_max" : /* entre 20 et 80 */'400px' ,
             "afficher_le_bouton_supprimer" : /* 'calc(100% - 50px)', */false ,
             "fonction_appelee_apres_action" : this.action_sur_tri ,
@@ -5982,7 +5983,7 @@ class v_svg_bdd1{
         };
         let options2={
             "triable" : false ,
-            "hauteur_max_en_vh" : 80 ,
+            "hauteur_max_en_vh" : 70 ,
             "largeur_max" : /* entre 20 et 80 */'400px' ,
             "afficher_le_bouton_supprimer" : /* 'calc(100% - 50px)', */false ,
             "fonction_appelee_apres_action" : this.action_sur_tri ,

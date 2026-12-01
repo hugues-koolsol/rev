@@ -27,7 +27,7 @@ class _tri_arbre1{
     #souris_appuyee=false;
     #options={
         "triable" : true ,
-        "hauteur_max_en_vh" : 80 ,
+        "hauteur_max_en_vh" : 70 ,
         "largeur_max" : 'calc(100% - 50px)' ,
         "largeur_min" : '150px' ,
         "afficher_le_bouton_supprimer" : 0 ,

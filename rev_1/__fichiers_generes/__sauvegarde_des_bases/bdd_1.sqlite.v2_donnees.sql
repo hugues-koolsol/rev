@@ -28537,7 +28537,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                definition(nom(ajouter__avant__chp_methode_menu)),
                contenu(
                   declare_variable(var_boutons_avant1,[]),
-                  appelf(element(var_boutons_avant1),nomf(push),p(concat(''<div class="yy_b1 yy__3" rev_clic1="m1(n1('',this.moi,''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</div>'')))
+                  appelf(element(var_boutons_avant1),nomf(push),p(concat(''<button class="yy_b1 yy__3" rev_clic1="m1(n1('',this.moi,''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>'')))
                )
             )
          )
@@ -28682,7 +28682,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
     page_creer1(){
         function ajouter__avant__chp_methode_menu(){
             let var_boutons_avant1=[];
-            var_boutons_avant1.push( ''<div class="yy_b1 yy__3" rev_clic1="m1(n1('' + this.moi + ''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</div>'' );
+            var_boutons_avant1.push( ''<button class="yy_b1 yy__3" rev_clic1="m1(n1('' + this.moi + ''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>'' );
         }
     }
 }','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -61223,6 +61223,6 @@ sup(this.__ig1.donnees_retournees.chi_id_utilisateur,0)','this.__ig1.donnees_ret
 
 /*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (2) */
 INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
-('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa',NULL,'1895','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
+('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa',NULL,'1897','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
 ('2','admin','$2a$10$xv.rjW4JKTTCufVo1hMVuuLcUwGkGktjC3vXwdw7XhG/kuT.qh5EW',NULL,'20','2','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','1');
 /*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */
