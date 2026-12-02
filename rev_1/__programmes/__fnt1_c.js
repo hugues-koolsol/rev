@@ -2187,6 +2187,36 @@ class __fnt1{
     /*
       =============================================================================================================
     */
+    html_de_zones_varchar1( tup , les_donnees_du_champ ){
+        /* nom_du_champ , enreg , contexte , libelle_du_champ=null , lng_size , lng_maxlength ]{ */
+        let o1='<!-- html_de_zones_entier1 -->';
+        if(les_donnees_du_champ.libelle_du_champ !== null){
+            o1+='<label for="' + les_donnees_du_champ.nom_du_champ + '" class="yy_lib1">';
+            o1+='    <div id="' + les_donnees_du_champ.nom_du_champ + '_libelle" style="display:flex;">';
+            o1+='        <div style="margin:auto 3px;">' + les_donnees_du_champ.libelle_du_champ + ' :&nbsp;</div>';
+            o1+='    </div>';
+        }
+        if(les_donnees_du_champ.__contexte === 'modifier1' || les_donnees_du_champ.__contexte === 'creer1'){
+            o1+='      <input';
+            o1+=' id="' + les_donnees_du_champ.nom_du_champ + '"';
+            o1+=' value="' + this.__ig1.fi2( tup['T0_' + les_donnees_du_champ.nom_du_champ] ) + '" ';
+            o1+=' style="width:' + les_donnees_du_champ.lng_size + 'em;"';
+            o1+=' type="text"';
+            o1+=' class="yy_input1"';
+            o1+=' size="' + les_donnees_du_champ.lng_size + '"';
+            o1+=' maxlength="' + les_donnees_du_champ.lng_maxlength + '" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"';
+            o1+=' />';
+        }else{
+            o1+=this.__ig1.fi2( tup['T0_' + les_donnees_du_champ.nom_du_champ] );
+        }
+        if(les_donnees_du_champ.libelle_du_champ !== null){
+            o1+='</label>';
+        }
+        return o1;
+    }
+    /*
+      =============================================================================================================
+    */
     html_de_zones_entier1( tup , les_donnees_du_champ ){
         /* nom_du_champ , enreg , contexte , libelle_du_champ=null , lng_size , lng_maxlength ]{ */
         let o1='<!-- html_de_zones_entier1 -->';

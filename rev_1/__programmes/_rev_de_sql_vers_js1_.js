@@ -892,6 +892,9 @@ class _rev_de_sql_vers_js1{
                             t+='                    return({"__xst" : __xer ,"__xme" : this.moi + \' : le champ "' + detail_champ.meta.libelle_du_champ + '" doit être renseignée [\' + this.__ig1.nl2() + \']\'});\r\n';
                             t+='                }\n';
                         }
+                        if(detail_champ.espece_du_champ === 'VARCHAR' && !detail_champ.meta.hasOwnProperty('longueur_du_champ')){
+                            return({__xst : __xer , __xme : 'le champ ' + nom_du_champ + ' de type VARCHAR ne possède pas de longueur '});
+                        }
                         if(detail_champ.espece_du_champ === 'VARCHAR' && detail_champ.meta.longueur_du_champ.indexOf( '.' ) > 0){
                             let ldc_min=parseInt( detail_champ.meta.longueur_du_champ.substr( detail_champ.meta.longueur_du_champ.indexOf( '.' ) + 1 ) , 10 );
                             if(this.__ig1.est_entier( ldc_min )){

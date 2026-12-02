@@ -3587,6 +3587,31 @@ class x_ecran_generer_programmes1{
                                     };
                                     src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_entier1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
                                     break;
+                                }else if(obj_champ.espece_du_champ.toUpperCase() === 'VARCHAR'){
+                                    let lng_size=8;
+                                    let lng_maxlength=255;
+                                    if(this.__ig1.est_num( obj_champ.longueur_du_champ )){
+                                        lng_maxlength=parseInt( obj_champ.longueur_du_champ , 10 );
+                                    }else{
+                                        let tabt=obj_champ.longueur_du_champ.split( ',' );
+                                        lng_maxlength=parseInt( tabt[0] , 10 );
+                                        if(lng_maxlength < lng_size){
+                                            lng_size=lng_maxlength;
+                                        }
+                                    }
+                                    if(lng_maxlength > 0 && lng_maxlength < lng_size){
+                                        lng_size=lng_maxlength;
+                                    }
+                                    let a_transmettre={
+                                        "nom_du_champ" : obj_champ.nom_du_champ ,
+                                        "__contexte" : "modifier1" ,
+                                        "libelle_du_champ" : obj_champ.meta.libelle_du_champ ,
+                                        "lng_size" : lng_size ,
+                                        "lng_maxlength" : lng_maxlength
+                                    };
+                                    src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_varchar1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
+
+                                    
                                 }else{
                                     debugger;
                                     return({
