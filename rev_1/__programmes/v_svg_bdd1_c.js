@@ -5803,18 +5803,39 @@ class v_svg_bdd1{
         t+='<summary><h3>opérations sur les champs </h3></summary>';
         t+='<table id="vv_operations_sur_champ1"><tr>';
         t+='<th>champs</th>';
-        t+='<th>action</th>';
-        t+='<th>aff/masq</th>';
-        t+='<th title="est libelle lien">lib lien</th>';
+        t+='<th>action / aff/masq / lib lien</th>';
         t+='<th title="nom_bref">nom_bref</th>';
         t+='<th title="libelle">libelle</th>';
         t+='</tr>';
         /* nom_du_champ : lst[i].childNodes[j].data , id_rectangle_de_champ : */
         for( i=0 ; i < liste_des_champs.length ; i++ ){
             let le_champ=liste_des_champs[i];
+            let attr=document.getElementById( le_champ.id_rectangle_de_champ ).getAttribute( 'donnees_rev_du_champ' );
+            let obj1=this.__ig1.__rev1.t2m(attr)
+            if(obj1.__xst !== __xsu){
+                return({__xst:__xer , __xme:'impossible de décoder le meta du champ ' + le_champ.nom_du_champ + ' "' + attr + '"' + this.__ig1.nl2() })
+            }
+            let masquer_champ_dans_svg=0;
+            let est_libelle_lien=0;
+            let nom_bref_du_champ='';
+            let libelle_du_champ='';
+            let longueur_du_champ='';
+            for(let i=0 ; i < obj1.__xva.length ; i++){
+                if(obj1.__xva[i][1] === 'masquer_champ_dans_svg' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
+                    masquer_champ_dans_svg=parseInt( obj1.__xva[i+1][1] , 10 );
+                }else if(obj1.__xva[i][1] === 'est_libelle_lien' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
+                    est_libelle_lien=parseInt( obj1.__xva[i+1][1] , 10 );
+                }else if(obj1.__xva[i][1] === 'nom_bref_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
+                    nom_bref_du_champ=obj1.__xva[i+1][1];
+                }else if(obj1.__xva[i][1] === 'libelle_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
+                    libelle_du_champ=obj1.__xva[i+1][1];
+                }else if(obj1.__xva[i][1] === 'longueur_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
+                    longueur_du_champ=obj1.__xva[i+1][1];
+                }
+            }
             t+='<tr>';
             t+='<td>';
-            t+=le_champ.nom_du_champ;
+            t+=le_champ.nom_du_champ + '(' + longueur_du_champ +')';
             t+='</td>';
             /*
             */
@@ -5827,29 +5848,8 @@ class v_svg_bdd1{
             cmd+=' nom_de_la_table(\'' + nom_de_la_table + '\') ';
             cmd+=')))';
             t+='<button class="yy_b1 yy__3" rev_clic1="' + cmd + '" >éditer</button>';
-            t+='</td>';
             /*
             */
-            let attr=document.getElementById( le_champ.id_rectangle_de_champ ).getAttribute( 'donnees_rev_du_champ' );
-            let obj1=this.__ig1.__rev1.t2m(attr)
-            if(obj1.__xst !== __xsu){
-                return({__xst:__xer , __xme:'impossible de décoder le meta du champ ' + le_champ.nom_du_champ + ' "' + attr + '"' + this.__ig1.nl2() })
-            }
-            let masquer_champ_dans_svg=0;
-            let est_libelle_lien=0;
-            let nom_bref_du_champ='';
-            let libelle_du_champ='';
-            for(let i=0 ; i < obj1.__xva.length ; i++){
-                if(obj1.__xva[i][1] === 'masquer_champ_dans_svg' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    masquer_champ_dans_svg=parseInt( obj1.__xva[i+1][1] , 10 );
-                }else if(obj1.__xva[i][1] === 'est_libelle_lien' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    est_libelle_lien=parseInt( obj1.__xva[i+1][1] , 10 );
-                }else if(obj1.__xva[i][1] === 'nom_bref_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    nom_bref_du_champ=obj1.__xva[i+1][1];
-                }else if(obj1.__xva[i][1] === 'libelle_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    libelle_du_champ=obj1.__xva[i+1][1];
-                }
-            }
             let par1='';
             par1+=' id_rectangle_de_champ(' + le_champ.id_rectangle_de_champ + '),';
             par1+=' id_svg_conteneur_table(' + id_svg_conteneur_table + '),';
@@ -5857,7 +5857,6 @@ class v_svg_bdd1{
             /*
               masquer_champ_dans_svg
             */
-            t+='<td  style="text-align:center;">';
             var txtl1='masquer';
             var clsl1='yy__3';
             if(masquer_champ_dans_svg === 1 ){
@@ -5865,11 +5864,9 @@ class v_svg_bdd1{
                 clsl1='yy__1';
             }
             t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(masquer_ou_afficher_le_champ('+par1+')))" >' + txtl1 + '</button>';
-            t+='</td>';
             /*
               est_libelle_lien
             */
-            t+='<td style="text-align:center;" title="est libelle lien">';
             var txtl1='non';
             var clsl1='yy__3';
             if( est_libelle_lien === 1){
@@ -5902,8 +5899,6 @@ class v_svg_bdd1{
             t+='</tr>';
         }
         t+='<tr>';
-        t+='<td></td>';
-        t+='<td></td>';
         t+='<td></td>';
         t+='<td></td>';
         t+='<td colspan="2">';

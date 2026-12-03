@@ -1177,7 +1177,10 @@ class x_ecran_concevoir_une_requete1{
                     if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
                         let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
                         let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        zone_formule.value=avant + 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' + apres;
+                        let a_inserer='utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))';
+                        zone_formule.value=avant + a_inserer + apres;
+                        this.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
+                        
                     }else{
                         zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
                     }
@@ -1185,7 +1188,11 @@ class x_ecran_concevoir_une_requete1{
                     if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
                         let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
                         let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        zone_formule.value=avant + 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' + apres;
+                        let a_inserer='utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))';
+                        zone_formule.value=avant + a_inserer + apres;
+                        this.__ig1.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
+                        this.__ig1.derniere_zone_editee.selectionEnd=this.__ig1.derniere_zone_editee.selectionStart;
+                        this.__ig1.position_dans_la_derniere_zone_editee=this.__ig1.derniere_zone_editee.selectionStart;
                     }else{
                         zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
                     }

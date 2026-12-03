@@ -1633,6 +1633,17 @@ class __ig1{
         window.addEventListener( "click" , this.quand_clic1.bind( this ) );
         window.addEventListener( "change" , this.quand_change1.bind( this ) );
         window.addEventListener( "input" , this.traite_input1.bind( this ) );
+        window.addEventListener( "keyup" , this.traite_touche_haut.bind( this ) );
+    }
+    /*
+      =============================================================================================================
+    */
+    traite_touche_haut( e ){
+        this.derniere_zone_editee=null;
+        if(e.target.tagName.toLowerCase() === 'textarea' ){
+             this.derniere_zone_editee=e.target;
+             this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart;
+        }
     }
     /*
       =============================================================================================================
@@ -1728,6 +1739,11 @@ class __ig1{
             }
         }
         if(l_action_rev === ''){
+            this.derniere_zone_editee=null;
+            if(e.target.tagName.toLowerCase() === 'textarea'){
+                this.derniere_zone_editee=e.target;
+                this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart
+            }
             return;
         }
         e.preventDefault();
