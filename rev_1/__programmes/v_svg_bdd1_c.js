@@ -1683,9 +1683,9 @@ class v_svg_bdd1{
                         var d='M 0 0 C 10 0 10 20 20 20';
                         max_id_svg++;
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:gold;stroke-opacity:0.4';
+                            couleur='stroke:#d7b80c;stroke-opacity:0.4';
                             if(nn !== '1'){
-                                couleur='stroke:gold;stroke-opacity:0.2';
+                                couleur='stroke:#d7b80c;stroke-opacity:0.2';
                             }
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[max_id_svg]={
@@ -1730,7 +1730,7 @@ class v_svg_bdd1{
                     }else{
                         /* si le champ était déjà lié, il faut modifier le lien existant */
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:gold;stroke-opacity:0.4';
+                            couleur='stroke:#d7b80c;stroke-opacity:0.4';
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_champ']=id_svg_parent_champ;
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_table']=id_svg_parent_table;
@@ -4091,6 +4091,10 @@ class v_svg_bdd1{
         t+='<textarea rows="3" cols="50">';
         t+=`SELECT MAX(length(fld_nomcomfr_modele)) FROM tbl_modeles
          WHERE fld_toweb_modele = 1
+         
+         UPDATE tbl_xxx SET chd_heure_xxx = substr( fld_date_ts_xxx , 12 , 8 )
+         
+         UPDATE tbl_xxx SET chd_date_xxx = substr( fld_date_ts_xxx , 0 , 11)
         `;
         t+='</textarea>';
         t+='<a href="https://sqlite.org/lang_corefunc.html" target="_blank">sqlite</a>';
@@ -9612,7 +9616,7 @@ class v_svg_bdd1{
                                     var couleur_du_lien='stroke:brown;stroke-opacity:0.6;';
                                     if(nom_parent_table === 'tbl_grandeurs'){
                                         if(non_nulle === 0){
-                                            couleur_du_lien='stroke:gold;stroke-opacity:0.3;';
+                                            couleur_du_lien='stroke:#d7b80c;stroke-opacity:0.3;';
                                         }else{
                                             couleur_du_lien='stroke:orange;stroke-opacity:0.6;';
                                         }
