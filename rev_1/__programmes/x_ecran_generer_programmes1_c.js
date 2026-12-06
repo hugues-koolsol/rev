@@ -447,6 +447,13 @@ class x_ecran_generer_programmes1{
         if(liste_des_champs_libelles.length === 0){
             if(obj_champ.hasOwnProperty( 'champ_pere' ) && obj_champ.champ_pere !== ''){
                 /* il faut aller chercher les libelles parents */
+                if( this.#obj_bdd[obj_champ.table_mere] === undefined ){
+                    if(obj_champ.table_mere === 'tbl_utilisateurs'){
+                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini, utilisez le mot clé session(chi_id_utilisateur) dans les requêtes' )
+                    }else{
+                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini' )
+                    }
+                }
                 let les_champs_de_la_table_mere=this.#obj_bdd[obj_champ.table_mere].champs;
                 let trouve=null;
                 for(let j in les_champs_de_la_table_mere){
@@ -7845,22 +7852,31 @@ class x_ecran_generer_programmes1{
                                             if(le_champ.espece_du_champ === 'TEXT'){
                                                 let longueur_du_champ=this.#obj_bdd[this.#nom_de_la_table].champs[combi.nom_complet_du_champ.substr( 3 )].longueur_du_champ;
                                                 let sub_a_prendre=longueur_du_champ.substr( longueur_du_champ.indexOf( '.' ) + 1 );
-                                                /* src_client2+='                // cas 10.2.1\r\n'; */
+                                                src_client2+='                /* cas 10.2.0 */\r\n';
                                                 src_client2+='                lst+=\'' + combi.htm_pref + '';
                                                 src_client2+='<span class="' + combi.htm_clas + '" style="' + combi.htm_prop + '">\' + this.__ig1.fi2( tup.' + combi.nom_complet_du_champ + ').substr( 0 , ' + sub_a_prendre + ' ) + \'</span>' + combi.htm_post + '\';\r\n';
                                             }else{
-                                                src_client2+='                /* cas 10.2.1 */\r\n';
-                                                src_client2+='                lst+=\'' + combi.htm_pref + '';
-                                                src_client2+='<span class="' + combi.htm_clas + '"';
-                                                src_client2+=' style="' + combi.htm_prop + '"';
-                                                src_client2+='>\' + ';
-                                                if(combi.espece_du_champ === 'DECIMAL'){
-                                                    /* src_client2+='tup.' + combi.nom_complet_du_champ + '.toLocaleString( undefined , {"minimumFractionDigits" : '+combi.nombre_de_decimales +'} )'; */
-                                                    src_client2+='this.__ig1.__fnts_c_et_s.fmt_dec1( tup.' + combi.nom_complet_du_champ + ' , ' + combi.nombre_de_decimales + ' )';
+                                                if(combi.le_champ_dans_la_base.genre_numerique_du_champ === 5){
+                                                    if(combi.nom_complet_du_champ === 'T0_fld_phare_echa'){
+                                                        debugger
+                                                    }
+                                                    src_client2+='                /* cas 10.2.1 */\r\n';
+                                                    src_client2+='                if(tup.' + combi.nom_complet_du_champ + ' === 1){\r\n';
+                                                    src_client2+='                    lst+=\'<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">\' + this.__ig1.les_svg.rond_vert1 + \'</div>\';\r\n';
+                                                    src_client2+='                }else{\r\n';
+                                                    src_client2+='                    lst+=\'<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">\' + this.__ig1.les_svg.rond_rouge1 + \'</div>\';\r\n';
+                                                    src_client2+='                }\r\n';
                                                 }else{
-                                                    src_client2+='this.__ig1.fi2( tup.' + combi.nom_complet_du_champ + ' )';
+                                                    src_client2+='                /* cas 10.2.2 */\r\n';
+                                                    src_client2+='                lst+=\'' + combi.htm_pref + '<span class="' + combi.htm_clas + '" style="' + combi.htm_prop + '">\' + ';
+                                                    if(combi.espece_du_champ === 'DECIMAL'){
+                                                        /* src_client2+='tup.' + combi.nom_complet_du_champ + '.toLocaleString( undefined , {"minimumFractionDigits" : '+combi.nombre_de_decimales +'} )'; */
+                                                        src_client2+='this.__ig1.__fnts_c_et_s.fmt_dec1( tup.' + combi.nom_complet_du_champ + ' , ' + combi.nombre_de_decimales + ' )';
+                                                    }else{
+                                                        src_client2+='this.__ig1.fi2( tup.' + combi.nom_complet_du_champ + ' )';
+                                                    }
+                                                    src_client2+=' + \'</span>' + combi.htm_post + '\';\r\n';
                                                 }
-                                                src_client2+=' + \'</span>' + combi.htm_post + '\';\r\n';
                                             }
                                         }else{
                                             src_client2+='                /* cas 10.2.2 */\r\n';

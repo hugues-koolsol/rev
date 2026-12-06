@@ -1730,7 +1730,7 @@ class __ig1{
         }else{
             l_element=e.target.parentNode;
             let i=50;
-            while(i-- > 0 && l_element.tagName.toLowerCase() !== 'body'){
+            while(i-- > 0 && l_element && l_element.tagName.toLowerCase() !== 'body'){
                 if(l_element.hasAttribute( 'rev_clic1' ) && l_element.getAttribute( 'rev_clic1' ) !== ''){
                     l_action_rev=l_element.getAttribute( 'rev_clic1' );
                     break;

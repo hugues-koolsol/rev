@@ -1461,6 +1461,19 @@ class w_ast_sql_parseur_cst_vers_rev1{
                 }
                 vient_de.pop();
                 break;
+
+            case 'prefix_op_expr' :
+                vient_de.push( 'prefix_op_expr' );
+                if(element.expr.type === 'number_literal' && ( element.operator === '-' || element.operator === '+' ) ){
+                    t='-' + element.expr.text;
+                }else{
+                    return(this.#astsql_le( {"__xst" : __xer ,"__xme" : '<b>' + element.type + ' non traité </b>' + this.__ig1.nl2() + ' '} ));
+                }
+
+                vient_de.pop();
+                break;
+
+
                 
             default:
                 return(this.#astsql_le( {"__xst" : __xer ,"__xme" : '<b>' + element.type + ' non traité </b>' + this.__ig1.nl2() + ' '} ));

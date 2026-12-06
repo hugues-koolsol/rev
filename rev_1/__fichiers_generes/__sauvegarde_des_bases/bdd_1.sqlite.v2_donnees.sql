@@ -15,7 +15,7 @@ C''est le projet qui permet d''initialiser un nouveau projet','0','2000-01-01 00
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_taches offset 0 (606) */
+/*================================================================================ DEBUT BLOC TABLE tbl_taches offset 0 (607) */
 INSERT INTO tbl_taches (  chi_id_tache ,  chx_utilisateur_tache ,  chp_texte_tache ,  che_priorite_tache ,  chd__dtc_tache ,  chd__dtm_tache ,  che__nur_tache ) VALUES
 ('1','1','capturer les erreurs php','99','2000-01-01 00:00:00','2000-01-01 00:00:00.000','0'),
 ('2','1','traiter le cookie initial quand il est incomplet','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
@@ -110,7 +110,7 @@ et mettre un message d''erreur en pile','99','2000-01-01 00:00:00','2000-01-01 0
 ('76','1','bib php dans un autre répertoire','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('77','1','autocapitalize="off" sur les champs input','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('79','1','remettre le bouton paramètres quand on se déconnecte','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
-('80','1','table des bugs','12','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
+('80','1','table des bugs','13','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('81','1','faire une sauvegarde d''un fichier supprimé','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('82','1','supprimer une projet','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('83','1','ajouter les champs 
@@ -219,7 +219,7 @@ gerer_champ_numero_de_revision( champ( `chi__nur_tache` ))
 
 champ_date_modification(`chd__dtm_tache`)
 flag champ_date_modification','99','2000-01-01 00:00:00.000','2025-06-13 17:04:41.468','4'),
-('147','1','date_default_timezone_set en fonction de l''utilisateur','13','2000-01-01 00:00:00.000','2025-07-29 17:40:19.125','1'),
+('147','1','date_default_timezone_set en fonction de l''utilisateur','14','2000-01-01 00:00:00.000','2025-07-29 17:40:19.125','1'),
 ('148','1','dans projet 2, enregistrer les matrices rev
 
 bases
@@ -259,7 +259,7 @@ select * from tbl_sources where chp_nom_source like ''%\_%'' ESCAPE ''\'';','99'
 ('168','1','faire un 
 comme1(%xxx)
 comme2(xxx%)
-comme3(xxx)','14','2025-06-26 11:34:12.549','2025-06-26 11:55:00.122','1'),
+comme3(xxx)','15','2025-06-26 11:34:12.549','2025-06-26 11:55:00.122','1'),
 ('170','1','initialiser ecran standard d''une table','99','2025-06-26 15:40:44.916','2026-02-21 11:43:00.445','0'),
 ('171','1','gérer les menus','99','2025-06-26 17:24:34.522','2025-07-10 16:37:39.788','1'),
 ('172','1','gérer les utilisateurs et les groupes et les métiers','99','2025-06-27 10:13:04.627','2025-06-27 10:25:45.031','1'),
@@ -426,7 +426,7 @@ che_est_tsc_genre
 che_est_tsm_genre','99','2025-09-01 12:50:05.454','2025-09-03 15:51:07.883','0'),
 ('246','1','ajouter un meta libelle lien','99','2025-09-04 10:47:55.252','2025-09-04 17:25:45.403','0'),
 ('247','1','ajouter les tests sur les editions/créations de champs','99','2025-09-04 17:26:41.178','2025-11-07 10:58:08.476','0'),
-('248','1','quand on affecte un numero de genre <100, on le copie dans les autres environnements','15','2025-09-05 08:53:48.856','2025-09-06 10:10:02.768','0'),
+('248','1','quand on affecte un numero de genre <100, on le copie dans les autres environnements','16','2025-09-05 08:53:48.856','2025-09-06 10:10:02.768','0'),
 ('249','1','écran création genre
 
 insérer(
@@ -470,10 +470,10 @@ $a= ''-9223372036854775807'' < ''-9223372036854775808'';
 
 9 223 372 036 854 775 807
   999 999 999 999 999 999
-1 000 000 000 000 000 000','16','2025-09-05 16:44:43.607','2026-01-30 13:48:07.929','0'),
+1 000 000 000 000 000 000','17','2025-09-05 16:44:43.607','2026-01-30 13:48:07.929','0'),
 ('257','1','traiter le integer(2) pour priorité','99','2025-09-06 16:13:30.347','2025-09-09 10:22:31.674','0'),
 ('258','1','est_utilisateur => est_session','99','2025-09-06 17:41:27.816','2025-09-08 07:47:32.581','0'),
-('259','1','ajouter positif dans les genres INTEGER','17','2025-09-08 12:46:55.496','2025-09-08 12:46:55.496','0'),
+('259','1','ajouter positif dans les genres INTEGER','18','2025-09-08 12:46:55.496','2025-09-08 12:46:55.496','0'),
 ('260','1','gérer "mes tâches" avec valeur de session','99','2025-09-09 13:24:16.968','2025-11-05 07:55:51.279','0'),
 ('261','1','générer les requêtes souches','80','2025-09-09 16:03:18.381','2025-12-21 10:24:24.144','0'),
 ('263','1','remplacer __js_des_sql par __liste_des_sql','99','2025-10-01 15:43:10.781','2025-10-04 07:11:13.006','0'),
@@ -727,7 +727,7 @@ NON un nom de dossier ou un nom de fichier suffira','99','2025-11-14 08:45:22.82
 ('337','1','deno','99','2025-12-21 11:50:48.949','2026-01-30 15:38:20.876','0'),
 ('338','1','traiter 
           INSERT OR IGNORE INTO \`tbl_projets\`(
-','18','2026-01-03 12:38:51.325','2026-01-22 12:50:51.814','0'),
+','19','2026-01-03 12:38:51.325','2026-01-22 12:50:51.814','0'),
 ('339','1','sauvegarder la base système du projet 3','99','2026-01-24 17:03:02.699','2026-01-30 07:23:53.863','0'),
 ('340','1','lors du tri des menus dans rev_2 c''est le fichier dans rev_1/fichiers_generes qui est mis à jour','99','2026-01-24 17:14:47.823','2026-01-28 07:33:27.828','0'),
 ('341','1','remplacer les [''xxx''] par [xxx]
@@ -1094,7 +1094,7 @@ et non pas d''un objet ( voir fichier rpps )','99','2026-03-11 09:29:58.500','20
 ('412','1','sélecteur de date','99','2026-03-14 10:08:48.066','2026-03-31 17:42:11.818','0'),
 ('413','1','reprendre ugc
 http://localhost/ugc/ugc_www/
-http://localhost/mysqlreader/app_bbb_sample/tdo_www/','10','2026-03-14 10:14:12.822','2026-04-01 16:58:20.105','1'),
+http://localhost/mysqlreader/app_bbb_sample/tdo_www/','11','2026-03-14 10:14:12.822','2026-04-01 16:58:20.105','1'),
 ('414','1','traiter le champ date aaaa_mm_jj Ø','99','2026-03-14 13:41:33.194','2026-03-17 17:37:23.386','0'),
 ('415','1','traiter le champ heure 8 hh_mm_ss','99','2026-03-14 14:22:42.444','2026-03-17 17:37:27.012','0'),
 ('416','1','voir l''utilité des requetes manuelles','99','2026-03-19 07:35:21.160','2026-03-19 08:31:26.252','0'),
@@ -1630,7 +1630,7 @@ vv_sous_fenetre1.innerHTML=','99','2026-03-31 13:59:48.543','2026-03-31 17:41:54
 
 ','99','2026-03-31 15:44:02.141','2026-05-18 16:50:55.611','0'),
 ('429','1','après avoir cliqué sur le bouton pour compiler une requête, revenir à la sélection du filtre','99','2026-03-31 17:41:45.006','2026-04-01 16:02:44.327','0'),
-('430','1','mettre la table des taches en virtuelle','11','2026-04-01 10:38:17.287','2026-04-01 10:38:17.287','0'),
+('430','1','mettre la table des taches en virtuelle','12','2026-04-01 10:38:17.287','2026-04-01 10:38:17.287','0'),
 ('431','1','non dans le code uniquement
 ajouter des valeurs préférées ( 0.25 , 0.50 , 0.75 , 1.00 )','99','2026-04-03 08:25:31.277','2026-04-22 14:27:35.731','0'),
 ('432','1','utiliser indexedDb du navigateur','80','2026-04-04 09:51:44.238','2026-05-11 11:00:06.136','0'),
@@ -1659,9 +1659,9 @@ AND sql LIKE \''%CREATE virtual%\''','99','2026-04-12 17:48:10.740','2026-05-11 
 ('437','1','téléversement de gros fichiers','99','2026-04-13 07:54:17.849','2026-04-20 08:15:39.479','0'),
 ('438','1','virer che_contient_version_source','99','2026-04-14 08:40:48.064','2026-04-20 10:42:51.871','0'),
 ('439','1','recherche / remplacer dans les sources','99','2026-04-14 08:50:50.799','2026-04-20 10:43:00.151','0'),
-('440','1','naviguer dans les répertoires des sauvegardes','19','2026-04-15 10:55:39.872','2026-04-15 10:55:39.872','0'),
+('440','1','naviguer dans les répertoires des sauvegardes','20','2026-04-15 10:55:39.872','2026-04-15 10:55:39.872','0'),
 ('441','1','externaliser le téléversement et ajouter un paramètre','99','2026-04-20 08:14:52.262','2026-04-20 10:42:47.201','0'),
-('442','1','mesurer la vitesse du réseau et adapter la taille des blocs de téléversement en fonction','20','2026-04-20 10:44:40.682','2026-04-20 10:44:40.682','0'),
+('442','1','mesurer la vitesse du réseau et adapter la taille des blocs de téléversement en fonction','21','2026-04-20 10:44:40.682','2026-04-20 10:44:40.682','0'),
 ('443','1','envoyer un message au client lors de la fin d''un batch','99','2026-04-20 12:25:27.031','2026-05-08 09:12:48.980','0'),
 ('444','1','ajouter un ordre (rang) de la table dans le svg pour la sauvegarde
 par exemple, mettre facture en avant dernier devant prestation car les prestations 
@@ -2164,7 +2164,7 @@ nom_en_session()
 che_est_session_genre
 chp_nom_en_session_genre','99','2026-06-10 16:58:33.212','2026-06-11 11:45:09.424','0'),
 ('506','1','renuméroter les requêtes','99','2026-06-11 11:44:45.610','2026-06-13 15:51:55.705','0'),
-('507','1','paramètres langue ( sans traduction ) et pays ( avec traductions )','9','2026-06-14 08:26:43.716','2026-06-22 09:23:22.427','0'),
+('507','1','paramètres langue ( sans traduction ) et pays ( avec traductions )','10','2026-06-14 08:26:43.716','2026-06-22 09:23:22.427','0'),
 ('508','1','non ajouter un SMALLTEXT
 oui virer LONGTEXT et ajouter le nb de lignes et substr d''affichage dans les meta
 longueur_du_champ(20.200),','99','2026-06-14 09:05:19.379','2026-06-20 15:23:24.323','0'),
@@ -2248,7 +2248,7 @@ Deno.serve({ port: 8080 }, (req) => {
 NON, le paramètre est en rev maintenant','99','2026-06-23 07:58:55.087','2026-06-28 15:41:48.843','0'),
 ('516','1','renuméroter une grandeur','99','2026-06-28 08:55:25.267','2026-06-28 15:40:55.609','0'),
 ('517','1','signaler si un nur est KO avant de l''utiliser','99','2026-06-30 12:40:09.098','2026-06-30 12:40:09.098','1'),
-('518','1','faire une table des log diff quand update','8','2026-06-30 12:40:51.030','2026-10-12 09:15:29.424','1'),
+('518','1','faire une table des log diff quand update','9','2026-06-30 12:40:51.030','2026-10-12 09:15:29.424','1'),
 ('519','1','gérer un champ multi pays, par exemple une liste de pays visités
 non, pas une bonne idée, passer par une table croisée','99','2026-06-30 12:43:16.890','2026-11-14 16:44:46.288','2'),
 ('520','1','ajouter une description ( commentaire ) du champ','99','2026-07-01 09:14:34.906','2026-09-28 09:11:59.423','0'),
@@ -2268,7 +2268,7 @@ indice
 module
 notion
 parcelle
-référence','7','2026-07-07 08:11:33.386','2026-07-07 08:11:33.386','0'),
+référence','8','2026-07-07 08:11:33.386','2026-07-07 08:11:33.386','0'),
 ('526','1','téléversement de dessin','99','2026-07-07 14:41:09.959','2026-07-09 09:42:06.379','0'),
 ('527','1','ajouter un commentaire long par exemple pour le champ
 sequence du modele','99','2026-07-11 15:10:23.485','2026-07-11 16:01:51.741','0'),
@@ -2289,11 +2289,11 @@ sequence du modele','99','2026-07-11 15:10:23.485','2026-07-11 16:01:51.741','0'
 ('534','1','vérouiller ma maj automatique d''un source','99','2026-07-21 10:50:00.079','2026-07-21 14:25:53.981','0'),
 ('535','1','champ filtre pour 0/1','99','2026-07-21 11:24:52.027','2026-07-22 10:37:01.306','0'),
 ('536','1','variable à initialiser dans constructor
-exemple dans genres1, tri_arbre','6','2026-07-22 10:37:58.894','2026-07-22 10:37:58.894','0'),
+exemple dans genres1, tri_arbre','7','2026-07-22 10:37:58.894','2026-07-22 10:37:58.894','0'),
 ('537','1','format_colonne(''text-align: center; max-width: 279px;overflow-wrap: break-word;'')
 cls','99','2026-07-26 16:04:18.482','2026-08-08 08:41:58.123','0'),
 ('538','1','this.__ig1.__fnt1.valeur_interface1(''date_maintenant'')
-cht_fonction_init','5','2026-07-26 18:50:24.209','2026-07-26 18:50:24.209','0'),
+cht_fonction_init','6','2026-07-26 18:50:24.209','2026-07-26 18:50:24.209','0'),
 ('539','1','premier champ lien des jointures_gauches appartient à la table','99','2026-07-27 14:27:54.051','2026-07-27 14:41:11.388','0'),
 ('540','1','tous les champs id ont des noms différents','99','2026-07-27 14:28:23.243','2026-08-02 11:04:34.426','0'),
 ('541','1','ajouter la méthode liste_des_boutons_action1
@@ -2374,7 +2374,7 @@ NON, ça complique inutilement la programmation, plutôt passer par une table cr
 fait dans 4, à reporter dans 1','99','2026-08-09 11:28:20.956','2026-08-11 15:32:35.208','3'),
 ('566','1','bug sur liste_des_cles modeles1_s.js','99','2026-08-09 12:44:45.761','2026-08-09 15:06:08.173','1'),
 ('567','1','déplacer le bouton supprimer','99','2026-08-09 15:06:32.024','2026-08-12 16:39:17.896','0'),
-('568','1','redimentionner une image dans le navigateur','4','2026-08-09 15:22:33.955','2026-08-09 15:22:33.955','3'),
+('568','1','redimentionner une image dans le navigateur','5','2026-08-09 15:22:33.955','2026-08-09 15:22:33.955','3'),
 ('569','1','surligner le menu courant
 pas urgent','80','2026-08-10 14:46:00.005','2026-08-10 14:46:00.005','1'),
 ('570','1','pour les paramètres et les grandeurs, mettre les id à 10000 et 20000','99','2026-08-11 09:35:59.539','2026-08-11 15:32:18.983','1'),
@@ -2388,7 +2388,7 @@ che_usage_source
 en 
 che_est_fragment_source en 0/1','99','2026-08-12 07:42:08.000','2026-08-12 15:57:18.557','1'),
 ('576','1','quand on est sur le projet 1, poufoir faire une requete sur les bases système 2,3,4','99','2026-08-12 09:40:40.099','2026-08-12 15:36:16.771','0'),
-('577','1','vérifier la validité d''une image et faire une mini image','3','2026-08-13 07:48:45.746','2026-08-13 07:48:45.746','1'),
+('577','1','vérifier la validité d''une image et faire une mini image','4','2026-08-13 07:48:45.746','2026-08-13 07:48:45.746','1'),
 ('579','1','remplacer les T0. par des T0_','99','2026-08-13 08:42:01.592','2026-09-28 09:09:56.821','3'),
 ('580','1','déplacer le bouton déconnexion dans la page connexion','99','2026-08-13 10:17:02.512','2026-08-13 10:17:02.512','1'),
 ('582','1','cohérence tbl_sources est_fragment => dossier null','99','2026-08-15 09:03:18.778','2026-11-14 16:38:31.846','0'),
@@ -2400,7 +2400,7 @@ che_est_fragment_source en 0/1','99','2026-08-12 07:42:08.000','2026-08-12 15:57
 par. => tup.','99','2026-08-16 10:11:50.689','2026-08-16 10:59:04.762','3'),
 ('588','1','Faire systématiquement un programme sous liste.','99','2026-08-17 09:47:05.753','2026-08-20 08:17:57.886','2'),
 ('589','1','quand on modifie la formule des champs combinaison, il faut garder le commentaire','99','2026-08-17 10:11:37.744','2026-08-17 12:30:44.402','1'),
-('590','1','pouvoir créer une tâche à partir d''un bouton de l''interface','2','2026-08-17 10:13:46.556','2026-11-21 16:33:03.233','4'),
+('590','1','pouvoir créer une tâche à partir d''un bouton de l''interface','3','2026-08-17 10:13:46.556','2026-11-21 16:33:03.233','4'),
 ('591','1','retirer le paramètre
 this.donnees_retournees
 de l''appel 
@@ -2687,7 +2687,7 @@ END;
 projet 1, autorisations1_c qui fait référence à sources2
 donc projet 4 doit contenir un autorisation3_c à la place d''un autorisations1_c
 
-','1','2026-11-22 17:05:59.435','2026-11-23 08:09:09.686','13'),
+','2','2026-11-22 17:05:59.435','2026-11-23 08:09:09.686','13'),
 ('643','1','ajouter des sons
 
   <br>
@@ -2779,7 +2779,8 @@ function beep() {
 
 
 </script>
-','80','2026-11-25 12:02:35.848','2026-11-25 12:02:35.848','0');
+','80','2026-11-25 12:02:35.848','2026-11-25 12:02:35.848','0'),
+('644','1','bug sur cohérence fonctions_coherence_sql1','99','2026-12-05 11:07:54.149','2026-12-06 17:17:27.805','0');
 /*================================================================================ FIN BLOC TABLE tbl_taches offset 0 */
 
 
@@ -61223,6 +61224,6 @@ sup(this.__ig1.donnees_retournees.chi_id_utilisateur,0)','this.__ig1.donnees_ret
 
 /*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (2) */
 INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
-('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa',NULL,'1898','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
+('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa',NULL,'1905','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
 ('2','admin','$2a$10$xv.rjW4JKTTCufVo1hMVuuLcUwGkGktjC3vXwdw7XhG/kuT.qh5EW',NULL,'20','2','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','1');
 /*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */
