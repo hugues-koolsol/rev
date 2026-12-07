@@ -960,8 +960,9 @@ class __ig1{
                 chi_id_parametre=mat[i + 1][1];
             }else if(mat[i][1] === '__sous_titre_a_afficher' && mat[i][2] === 'f' && mat[i][8] === 1){
                 __sous_titre_a_afficher=mat[i + 1][1];
-            }else if(mat[i][1] === 'methode_sur_click2' && mat[i][2] === 'f' && mat[i][8] === 1){
-                methode_sur_click2=mat[i + 1][1];
+            }else if(mat[i][1] === 'methode_sur_click2' && mat[i][2] === 'f' ){
+                let obj1=this.__rev1.m2t(mat,i);
+                methode_sur_click2=obj1.__xva;
             }
         }
         let __fo1={};
@@ -985,7 +986,8 @@ class __ig1{
             xac+='nom_libelle_dans_parent2(\'' + nom_libelle_dans_parent2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
         }
         if(methode_sur_click2 !== ''){
-            xac+='methode_sur_click2(\'' + methode_sur_click2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
+            //xac+='methode_sur_click2(\'' + methode_sur_click2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
+            xac+='methode_sur_click2(' + methode_sur_click2 + '),';
         }
         xac+='))))';
         this.envoyer_un_colis_au_worker( {"__xac" : xac ,"__xva" : {"__fo1" : {"sous_liste2" : __fo1} ,"__co1" : 'sous_liste2'}} );

@@ -7546,12 +7546,22 @@ class x_ecran_generer_programmes1{
                             src_client2+='            lst += \'<td style="max-width:24em;overflow:hidden;">\';\r\n';
                         }
                         src_client2+='            /* cas 1 */\r\n';
+                        if(c_est_un_premier_champ_de_combinaison !== null){
+                            const pref1=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[0];
+                            if(pref1 && pref1.htm_pref!==''){
+                                src_client2+='            lst+=\'' + pref1.htm_pref.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\';\r\n';
+                            }
+                        }
                         if(fonction_pour_liste1 !== ''){
                             src_client2+='            ' + fonction_pour_liste1 + '\r\n';
                         }else{
                             src_client2+='            lst+=this.__ig1.fi2( tup.' + cle + ').substr( 0 , ' + lng_txt + ' );\r\n';
                         }
                         if(c_est_un_premier_champ_de_combinaison !== null){
+                            const post1=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[0];
+                            if(post1 && post1.htm_post!==''){
+                                src_client2+='            lst+=\'' + post1.htm_post.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\';\r\n';
+                            }
                             for( let j=1 ; j < champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison.length ; j++ ){
                                 let combi=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[j];
                                 src_client2+='            /* cas 2 */\r\n';
@@ -7992,12 +8002,12 @@ class x_ecran_generer_programmes1{
                 src_client2+='                o1+=this.__ig1.la_liste_est_vide();\r\n';
                 src_client2+='            }\r\n';
                 src_client2+='        }\r\n';
+                src_client2+='        if(this.__ig1.__deverminage === 2){\r\n';
+                src_client2+='            o1=\'<div class="yy__4">' + ref_liste_ecran + '</div>\' + o1\r\n';
+                src_client2+='        }\r\n';
                 src_client2+='        return(o1);\r\n';
                 src_client2+='    }\r\n';
                 /*
-                  
-                  
-                  
                 */
             }
         }

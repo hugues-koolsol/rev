@@ -1494,7 +1494,7 @@ class _rev_de_sql_vers_js1{
                 }else if(la_sortie.valeur_du_champ.indexOf( 'session(' ) >= 0){
                     let val=la_sortie.valeur_du_champ;
                     val=val.replace( /session\(chi_id_projet\)/ , '\' + this.__ig1.donnees_retournees.chi_id_projet + \'' );
-                    val=val.replace( /session\(chi_id_utilisateur\)/ , '\\\' + this.__ig1.donnees_retournees.chi_id_utilisateur + \\\'' );
+                    val=val.replace( /session\(chi_id_utilisateur\)/ , '\\\'\' + this.__ig1.donnees_retournees.chi_id_utilisateur + \'\\\'' );
                     liste_des_champs_pour_update3+='            tableau_champs.push( \'`' + la_sortie.non_du_champ_en_bdd + '`' + ' = ' + val + '\' );' + CRLF;
                 }else if(la_sortie.type_de_champ === 'constante'){
                     liste_des_champs_pour_update3+='            tableau_champs.push( \'`' + la_sortie.non_du_champ_en_bdd + '`' + ' = ' + la_sortie.encadrement_variable + la_sortie.valeur_du_champ + la_sortie.encadrement_variable + '\' );' + CRLF;
