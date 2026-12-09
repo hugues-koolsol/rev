@@ -133,12 +133,16 @@ class dossiers1{
     integrer_csv0( mat , d ){
         let chi_id_dossier=0;
         let chi_id_source=0;
+        let avec_ignorer=0;
         let l01=mat.length;
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][1] === 'chi_id_dossier' && mat[i][8] == 1 && mat[i][2] == 'f' && mat[i + 1][2] == 'c'){
                 chi_id_dossier=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === 'chi_id_source' && mat[i][8] == 1 && mat[i][2] == 'f' && mat[i + 1][2] == 'c'){
                 chi_id_source=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][1] === 'avec_ignorer' && mat[i][8] == 1 && mat[i][2] == 'f' && mat[i + 1][2] == 'c'){
+                avec_ignorer=parseInt( mat[i + 1][1] , 10 );
+                
             }
         }
         if(chi_id_dossier > 0 && chi_id_source > 0){
@@ -160,6 +164,7 @@ class dossiers1{
                     cmd+=' la_table(\'' + la_table + '\')';
                     cmd+=' vv_nb_enreg(' + vv_nb_enreg + ')';
                     cmd+=' vv_sauter_enreg(' + vv_sauter_enreg + ')';
+                    cmd+=' avec_ignorer(' + avec_ignorer + ')';
                     cmd+='))))';
                     this.__ig1.envoyer_un_colis_au_worker( {"__xac" : cmd ,"__xva" : {"les_champs" : les_champs}} );
                     return({"__xst" : __xsu});
@@ -367,14 +372,14 @@ class dossiers1{
         }
         document.getElementById( 'vv_correspondance2' ).innerHTML=tab1;
         /* document.getElementById( 'champs_csv' ).innerHTML=o2; */
-        document.getElementById( 'bouton_importer' ).style.display='none';
+        document.getElementById( 'bouton_importer1' ).style.display='none';
         document.getElementById( 'bouton_vider' ).style.display='none';
         document.getElementById( 'vv_nb_enreg' ).style.display='none';
         document.getElementById( 'vv_sauter_enreg' ).style.display='none';
         document.getElementById( 'vv_libelle_nb_enregs' ).style.display='none';
         document.getElementById( 'vv_libelle_sauter_enregs' ).style.display='none';
         if(o1 !== '' && o2 !== ''){
-            document.getElementById( 'bouton_importer' ).style.display='inline-block';
+            document.getElementById( 'bouton_importer1' ).style.display='inline-block';
             document.getElementById( 'bouton_vider' ).style.display='inline-block';
             document.getElementById( 'vv_nb_enreg' ).style.display='inline-block';
             document.getElementById( 'vv_sauter_enreg' ).style.display='inline-block';
@@ -414,14 +419,16 @@ class dossiers1{
             }
         }
         document.getElementById( 'champs_csv' ).innerHTML=o2;
-        document.getElementById( 'bouton_importer' ).style.display='none';
+        document.getElementById( 'bouton_importer1' ).style.display='none';
+        document.getElementById( 'bouton_importer2' ).style.display='none';
         document.getElementById( 'bouton_vider' ).style.display='none';
         document.getElementById( 'vv_nb_enreg' ).style.display='none';
         document.getElementById( 'vv_sauter_enreg' ).style.display='none';
         document.getElementById( 'vv_libelle_nb_enregs' ).style.display='none';
         document.getElementById( 'vv_libelle_sauter_enregs' ).style.display='none';
         if(o1 !== '' && o2 !== ''){
-            document.getElementById( 'bouton_importer' ).style.display='inline-block';
+            document.getElementById( 'bouton_importer1' ).style.display='inline-block';
+            document.getElementById( 'bouton_importer2' ).style.display='inline-block';
             document.getElementById( 'bouton_vider' ).style.display='inline-block';
             document.getElementById( 'vv_nb_enreg' ).style.display='inline-block';
             document.getElementById( 'vv_sauter_enreg' ).style.display='inline-block';
@@ -451,7 +458,7 @@ class dossiers1{
                 }
             }
         }
-        document.getElementById( 'bouton_importer' ).style.display='none';
+        document.getElementById( 'bouton_importer1' ).style.display='none';
         document.getElementById( 'bouton_vider' ).style.display='none';
         document.getElementById( 'vv_nb_enreg' ).style.display='none';
         document.getElementById( 'vv_sauter_enreg' ).style.display='none';
@@ -559,7 +566,7 @@ class dossiers1{
         o1+='</span>';
         o1+='<input type="text" value="0" id="vv_sauter_enreg" maxlength="32" size="5" style="display:none;"/>';
         o1+='<br />';
-        o1+='<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(integrer_csv_sans_entete1(chi_id_source(' + chi_id_source + '),chi_id_dossier(' + chi_id_dossier + '))))" >intégrer ce csv</button>';
+        o1+='<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(integrer_csv_sans_entete1(chi_id_source(' + chi_id_source + '),chi_id_dossier(' + chi_id_dossier + '))))" >intégrer ce csv</button>';
         o1+='<button id="bouton_vider" class="yy_b1 yy__0" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(vider_la_table()))" >vider la table</button>';
         o1+='</td>';
         o1+='</tr>';
@@ -665,7 +672,8 @@ class dossiers1{
         o1+='</span>';
         o1+='<input type="text" value="0" id="vv_sauter_enreg" maxlength="32" size="5" style="display:none;"/>';
         o1+='<br />';
-        o1+='<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(integrer_csv0(chi_id_source(' + chi_id_source + '),chi_id_dossier(' + chi_id_dossier + '))))" >intégrer ce csv</button>';
+        o1+='<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(integrer_csv0(chi_id_source(' + chi_id_source + '),chi_id_dossier(' + chi_id_dossier + '))))" >intégrer ce csv</button>';
+        o1+='<button id="bouton_importer2" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(integrer_csv0(chi_id_source(' + chi_id_source + '),chi_id_dossier(' + chi_id_dossier + '),avec_ignorer(1))))" >intégrer ce csv ignorer</button>';
         o1+='<button id="bouton_vider" class="yy_b1 yy__0" style="display:none;" rev_clic1="m1(n1(' + this.moi + '),f1(vider_la_table()))" >vider la table</button>';
         o1+='</td>';
         o1+='</tr>';

@@ -99,30 +99,54 @@ class dossiers1{
     /*
       =========================== extrait =========================================================================
     */
-    async integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db1 , nombre_d_entrees , nombre_max_d_entrees ){
+    async integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db1 , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer ){
         /* this.__ig1.ma_trace1('tableau_des_enregistrements=',tableau_des_enregistrements, la_table , les_champs); */
         let les_inserts='';
         let sql0='';
         try{
             for( let i=0 ; i < tableau_des_enregistrements.length ; i++ ){
-                les_inserts+='\n(';
-                let l_insert='';
-                for( let j=0 ; j < tableau_des_enregistrements[i].length ; j++ ){
-                    if(tableau_des_enregistrements[i][j] === null){
-                        l_insert+=' NULL ,';
-                    }else{
-                        l_insert+=' \'' + tableau_des_enregistrements[i][j].replace( /\'/g , '\'\'' ) + '\' ,';
+                let ignorer=0;
+                /*
+                  si les données en entrée comportent des foreign keys invalides :
+                  les foreign_keys incorrectes ne sont pas traitées dans le insert ignore
+                  on est obligé de les supprimer manuellement
+                  Le source ci dessous doit être commenté en mode normal
+                */
+                /*#
+                  let exceptions_a_ignorer=['1','2','3','4','37','131','177','255','328','366','386','395','537','663','924','934','964','1014','1046','1053','1069','1073','1092','1122','1166','1167','1204','1315','1324','1329','1383','1385','1421','1440','1461','1466','1467','1486','1498','1527','1548','1550','1554','1558','1570','1590','1598','1625','1652','1715','1716','1760','1770','1780','1811','1845','1883','1912'];
+                  if(exceptions_a_ignorer.includes(tableau_des_enregistrements[i][1])){
+                      ignorer=1;
+                  }
+                */
+                /* fin d'exception */
+                if(ignorer === 1){
+                    continue;
+                }else{
+
+                    les_inserts+='\n(';
+                    let l_insert='';
+                    for( let j=0 ; j < tableau_des_enregistrements[i].length ; j++ ){
+                        if(tableau_des_enregistrements[i][j] === null){
+                            l_insert+=' NULL ,';
+                        }else{
+                            l_insert+=' \'' + tableau_des_enregistrements[i][j].replace( /\'/g , '\'\'' ) + '\' ,';
+                        }
                     }
-                }
-                if(l_insert !== ''){
-                    l_insert=l_insert.substr( 0 , l_insert.length - 1 );
-                    les_inserts+=l_insert;
-                    les_inserts+='),';
+                    if(l_insert !== ''){
+                        l_insert=l_insert.substr( 0 , l_insert.length - 1 );
+                        les_inserts+=l_insert;
+                        les_inserts+='),';
+                    }
                 }
             }
             if(les_inserts !== ''){
                 les_inserts=les_inserts.substr( 0 , les_inserts.length - 1 );
-                sql0='INSERT INTO  ' + la_table + ' (\n' + les_champs.join( ' ,\n' ) + '\n) VALUES ';
+                if(avec_ignorer === 1){
+                    // this.__ig1.ma_trace1("avec_ignorer="+avec_ignorer);
+                    sql0='INSERT OR IGNORE INTO  ' + la_table + ' (\n' + les_champs.join( ' ,\n' ) + '\n) VALUES ';
+                }else{
+                    sql0='INSERT INTO  ' + la_table + ' (\n' + les_champs.join( ' ,\n' ) + '\n) VALUES ';
+                }
                 sql0+=les_inserts;
                 /* this.__ig1.ma_trace1('sql0='+sql0); */
                 let res=await __db1.exec( sql0 );
@@ -617,7 +641,7 @@ class dossiers1{
     /*
       =========================== extrait =========================================================================
     */
-    async asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
+    async asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , avec_ignorer=0 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
         /* let nom_complet_du_fichier='./__fichiers_generes/' + nom_du_fichier; */
         if(__db1 === null){
             /*
@@ -877,7 +901,7 @@ class dossiers1{
                                 if(false){
                                     this.__ig1.ma_trace1(" 1 appel a integrer_des_enregistrements_de_fichier_csv1" , tableau_des_enregistrements );
                                 }
-                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
                                     await file.close();
@@ -896,7 +920,7 @@ class dossiers1{
                                 if(false){
                                     this.__ig1.ma_trace1(" 2 appel a integrer_des_enregistrements_de_fichier_csv1");
                                 }
-                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
                                     await file.close();
@@ -926,7 +950,7 @@ class dossiers1{
             if(false){
                 this.__ig1.ma_trace1(" 3 appel a integrer_des_enregistrements_de_fichier_csv1");
             }
-            let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+            let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
             if(ret2.__xst !== __xsu){
                 await __db_cible.close();
                 await file.close();
@@ -1084,6 +1108,7 @@ class dossiers1{
         let vv_nb_enreg=0;
         let vv_sauter_enreg=0;
         let la_table='';
+        let avec_ignorer=0;
         let l01=mat.length;
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][1] === 'chi_id_dossier' && mat[i][2] === 'f' && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
@@ -1098,6 +1123,9 @@ class dossiers1{
                 vv_nb_enreg=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === 'vv_sauter_enreg' && mat[i][2] === 'f' && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 vv_sauter_enreg=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][1] === 'avec_ignorer' && mat[i][2] === 'f' && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                avec_ignorer=parseInt( mat[i + 1][1] , 10 );
+                
             }
         }
         if(chi_id_dossier > 0 && chi_id_basedd > 0 && chi_id_source > 0 && la_table !== ''){
@@ -1148,7 +1176,7 @@ class dossiers1{
             */
             if(fileInfo.size < 500e3 || vv_nb_enreg > 0 && vv_nb_enreg <= 1000){
                 /* await asynchrone donc synchrone */
-                let ret0=await this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , vv_nb_enreg , true , __db1 );
+                let ret0=await this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , avec_ignorer , vv_nb_enreg , true , __db1 );
                 if(ret0.__xst !== __xsu){
                     return({"__xst" : __xer ,"__xme" : ret0.__xme + '<br /> erreur d\'itégration [' + this.__ig1.nl2() + ']'});
                 }
@@ -1157,7 +1185,7 @@ class dossiers1{
             }else{
                 this.fermer_bdd( this.__ig1.options_generales.base_de_travail , __db1 );
                 /* __db1.close(); */
-                this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , vv_nb_enreg , false , null );
+                this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , avec_ignorer , vv_nb_enreg , false , null );
                 this.__ig1.ma_trace1("ici 000");
                 this.__ig1.donnees_retournees.__xsi[__xal].push( 'l\'import a été lancé en arrière plan' );
                 return({"__xst" : __xsu});
