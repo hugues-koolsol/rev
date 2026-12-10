@@ -107,7 +107,8 @@ class parametres1{
                 "__actif" : tt1224.__xva[i].T0_che_actif_grandeur ,
                 "__couleur_texte" : tt1224.__xva[i].T0_chc_couleur_texte_grandeur ,
                 "__couleur_fond" : tt1224.__xva[i].T0_chc_couleur_fond_grandeur ,
-                "__liste_des_parametres" : []
+                "__liste_des_parametres" : [] ,
+                "__parametre" : chx_parametre_grandeur
             };
             if(tt1224.__xva[i].T0_cht_rev_grandeur !== '0'){
                 let objt=this.__ig1.__rev1.t2m( tt1224.__xva[i].T0_cht_rev_grandeur );

@@ -1339,7 +1339,7 @@ class v_svg_bdd1{
                 return(this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : 'les champs de l\'index n\'ont pas été trouvés'} ));
             }
             let source_sql='';
-            let les_champs='T0_' + primary_key + ' , T1.' + primary_key + ' ';
+            let les_champs='T0.' + primary_key + ' , T1.' + primary_key + ' ';
             for( let i=0 ; i < liste_des_champs.length ; i++ ){
                 les_champs+=', T0.' + liste_des_champs[i].replace( /\'/g , '' );
                 les_champs+=', T1.' + liste_des_champs[i].replace( /\'/g , '' );

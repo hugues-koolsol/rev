@@ -5,6 +5,7 @@
     "__actif": 0,
     "__couleur_texte": "yellow",
     "__couleur_fond": "red",
-    "__liste_des_parametres": []
+    "__liste_des_parametres": [],
+    "__parametre": 10000
   }
 }
