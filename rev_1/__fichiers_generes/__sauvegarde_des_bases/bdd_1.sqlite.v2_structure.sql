@@ -1688,7 +1688,7 @@ CREATE TABLE `tbl_grandeurs`(
             typologie(chp),
             genre(3),
             est_libelle_lien(1),
-            longueur_du_champ(64.2)
+            longueur_du_champ(64.1)
             )
             */
              `chp_cle_grandeur` VARCHAR(64) NOT NULL DEFAULT  NULL
