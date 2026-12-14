@@ -4006,9 +4006,9 @@ class x_ecran_generer_programmes1{
             src_client2+='        this.afficher_le_contenu_sous_pg_modif1( mat , d , le_colis1 );\r\n';
             src_client2+='        \r\n';
             src_client2+='        this.__ig1.repositionner_les_boutons_action( \'vv_ecran_modification_zone_boutons\' );\r\n';
-            src_client2+='        if(this.__ig1.decallage_page_avant_envoi > 0){\r\n';
-            src_client2+='            window.scrollTo( {"top" : this.__ig1.decallage_page_avant_envoi ,"left" : 0} );\r\n';
-            src_client2+='            this.__ig1.decallage_page_avant_envoi=0;\r\n';
+            src_client2+='        if(this.__ig1.__decallage_page_avant_envoi > 0){\r\n';
+            src_client2+='            window.scrollTo( {"top" : this.__ig1.__decallage_page_avant_envoi ,"left" : 0} );\r\n';
+            src_client2+='            this.__ig1.__decallage_page_avant_envoi=0;\r\n';
             src_client2+='        }\r\n';
             src_client2+='        return({"__xst" : __xsu});\r\n';
             src_client2+='    }\r\n';

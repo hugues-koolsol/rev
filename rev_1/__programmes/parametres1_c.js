@@ -407,9 +407,9 @@ class parametres1{
         this.__ig1.maj_title_htm1( 'modification ' + this.DUN_DUNE_ELEMENT_GERE );
         this.afficher_le_contenu_sous_pg_modif1( mat , d , le_colis1 );
         this.__ig1.repositionner_les_boutons_action( 'vv_ecran_modification_zone_boutons' );
-        if(this.__ig1.decallage_page_avant_envoi > 0){
-            window.scrollTo( {"top" : this.__ig1.decallage_page_avant_envoi ,"left" : 0} );
-            this.__ig1.decallage_page_avant_envoi=0;
+        if(this.__ig1.__decallage_page_avant_envoi > 0){
+            window.scrollTo( {"top" : this.__ig1.__decallage_page_avant_envoi ,"left" : 0} );
+            this.__ig1.__decallage_page_avant_envoi=0;
         }
         return({"__xst" : __xsu});
     }
