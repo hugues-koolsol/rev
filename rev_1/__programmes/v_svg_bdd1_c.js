@@ -3964,6 +3964,7 @@ class v_svg_bdd1{
       =============================================================================================================
     */
     exécution_d_une_requete_sql_directement_sur_la_base( mat , d ){
+        document.getElementById('vv_resultat_sql_direct1').innerHTML='';
         let id_bdd_de_la_base_en_cours=0;
         let nom_de_zone='';
         let vv_chi_id_projet=1;

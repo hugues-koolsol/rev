@@ -4,37 +4,9 @@
 
 /*================================================================================ DEBUT BLOC TABLE tbl_projets offset 0 (1) */
 INSERT INTO tbl_projets (  chi_id_projet ,  chp_nom_projet ,  cht_commentaire_projet ,  che__nur_projet ,  chd__dtm_projet ,  chd__dtc_projet ) VALUES
-('3','ref 3','Projet de référence.
+('3','référence 3','Projet de référence.
 C''est le projet qui permet d''initialiser un nouveau projet','0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000');
 /*================================================================================ FIN BLOC TABLE tbl_projets offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_groupes offset 0 (2) */
-INSERT INTO tbl_groupes (  chi_id_groupe ,  chp_nom_groupe ,  chx_parent_groupe ) VALUES
-('1',' dev','1'),
-('2','admin','2');
-/*================================================================================ FIN BLOC TABLE tbl_groupes offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_metiers offset 0 (2) */
-INSERT INTO tbl_metiers (  chi_id_metier ,  chp_nom_metier ,  chx_parent_metier ) VALUES
-('1','dev','1'),
-('2','admin','2');
-/*================================================================================ FIN BLOC TABLE tbl_metiers offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_acces offset 0 (3) */
-INSERT INTO tbl_acces (  chi_id_acces ,  chp_nom_acces ,  chx_groupe_acces ,  chx_metier_acces ,  cht_parametres_acces ,  che_actif_acces ) VALUES
-('0','anonymes','1','2','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"à propos\",\"attributs\":{\"data-chi_id_source\":\"1000\",\"data-chp_nom_source\":\"x_ecran_a_propos1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"17\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"à propos\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"38\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"1000\" data-chp_nom_source=\"x_ecran_a_propos1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"17\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"à propos\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"38\" data-separateur=\"0\">à propos</li>    "}','1'),
-('1','dev_dev','1','1','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"<svg class=\\\"rev_svg_dans_menu1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"-50 -50  100 100\\\"><g style=\\\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\\\" transform=\\\"   \\\"><circle cx=\\\"0\\\" cy=\\\"-10\\\" r=\\\"34\\\"></circle><path d=\\\" M -43 46 C -30 20 30 20 43 46 \\\"></path><circle cx=\\\"-10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><circle cx=\\\"10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><path d=\\\" M -10 0 C -15 10 15 10 10 0\\\"></path><path d=\\\" M 0 -10 V 0\\\"></path><path d=\\\" M -15 -15 H -30\\\"></path><path d=\\\" M 15 -15 H 30\\\"></path><path d=\\\" M -5 -15 c 0 -5 10 -5 10 0\\\"></path></g><path d=\\\" M -50 -50 h 100 v 100 h -100 v -100 \\\" stroke=\\\"rgb(0, 0, 0)\\\" stroke-width=\\\"0\\\" fill=\\\"transparent\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\" transform=\\\"\\\" style=\\\"stroke:black;fill:transparent;stroke-width:0.1;\\\"></path></svg>\",\"attributs\":{\"data-chi_id_source\":\"88\",\"data-chp_nom_source\":\"x_ecran_coordonnees1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"8\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"mes coordonnées\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"10\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":2,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"mes tâches\",\"attributs\":{\"data-chi_id_source\":\"1011\",\"data-chp_nom_source\":\"taches1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"1\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"1\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":3,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"les tâches\",\"attributs\":{\"data-chi_id_source\":\"991\",\"data-chp_nom_source\":\"taches2_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"10\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"les tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"11\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":4,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":8,\"contenu\":\"organisation\",\"attributs\":{\"data-liste_des_menus\":\"1\"},\"separateur\":0},{\"id_interne\":5,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"paramètres\",\"attributs\":{\"data-chi_id_source\":\"1019\",\"data-chp_nom_source\":\"parametres1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"21\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"paramètres\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"49\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":6,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"groupes\",\"attributs\":{\"data-chi_id_source\":\"94\",\"data-chp_nom_source\":\"groupes1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"9\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"groupes\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"9\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":7,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"métier\",\"attributs\":{\"data-chi_id_source\":\"96\",\"data-chp_nom_source\":\"metiers1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"5\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"métier\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"5\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":8,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"accès\",\"attributs\":{\"data-chi_id_source\":\"99\",\"data-chp_nom_source\":\"acces1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"7\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"accès\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"7\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":9,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"utilisateurs\",\"attributs\":{\"data-chi_id_source\":\"101\",\"data-chp_nom_source\":\"utilisateurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"3\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"3\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":10,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"sources\",\"attributs\":{\"data-chi_id_source\":\"1031\",\"data-chp_nom_source\":\"sources3_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"2\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"sources\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"43\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":11,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"autorisations\",\"attributs\":{\"data-chi_id_source\":\"105\",\"data-chp_nom_source\":\"autorisations1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"4\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"autorisations\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"4\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":12,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"menus\",\"attributs\":{\"data-chi_id_source\":\"107\",\"data-chp_nom_source\":\"menus1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"6\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"menus\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"6\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"88\" data-chp_nom_source=\"x_ecran_coordonnees1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"8\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"mes coordonnées\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"10\" data-separateur=\"0\"><svg class=\"rev_svg_dans_menu1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-50 -50  100 100\"><g style=\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\" transform=\"   \"><circle cx=\"0\" cy=\"-10\" r=\"34\"></circle><path d=\" M -43 46 C -30 20 30 20 43 46 \"></path><circle cx=\"-10\" cy=\"-15\" r=\"5\"></circle><circle cx=\"10\" cy=\"-15\" r=\"5\"></circle><path d=\" M -10 0 C -15 10 15 10 10 0\"></path><path d=\" M 0 -10 V 0\"></path><path d=\" M -15 -15 H -30\"></path><path d=\" M 15 -15 H 30\"></path><path d=\" M -5 -15 c 0 -5 10 -5 10 0\"></path></g><path d=\" M -50 -50 h 100 v 100 h -100 v -100 \" stroke=\"rgb(0, 0, 0)\" stroke-width=\"0\" fill=\"transparent\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"\" style=\"stroke:black;fill:transparent;stroke-width:0.1;\"></path></svg></li><li data-chi_id_source=\"1011\" data-chp_nom_source=\"taches1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"1\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"1\" data-separateur=\"0\">mes tâches</li><li data-chi_id_source=\"991\" data-chp_nom_source=\"taches2_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"10\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"les tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"11\" data-separateur=\"0\">les tâches</li><li data-liste_des_menus=\"1\">organisation<ul><li data-chi_id_source=\"1019\" data-chp_nom_source=\"parametres1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"21\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"paramètres\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"49\" data-separateur=\"0\">paramètres</li><li data-chi_id_source=\"94\" data-chp_nom_source=\"groupes1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"9\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"groupes\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"9\" data-separateur=\"0\">groupes</li><li data-chi_id_source=\"96\" data-chp_nom_source=\"metiers1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"5\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"métier\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"5\" data-separateur=\"0\">métier</li><li data-chi_id_source=\"99\" data-chp_nom_source=\"acces1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"7\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"accès\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"7\" data-separateur=\"0\">accès</li><li data-chi_id_source=\"101\" data-chp_nom_source=\"utilisateurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"3\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"3\" data-separateur=\"0\">utilisateurs</li><li data-chi_id_source=\"1031\" data-chp_nom_source=\"sources3_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"2\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"sources\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"43\" data-separateur=\"0\">sources</li><li data-chi_id_source=\"105\" data-chp_nom_source=\"autorisations1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"4\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"autorisations\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"4\" data-separateur=\"0\">autorisations</li><li data-chi_id_source=\"107\" data-chp_nom_source=\"menus1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"6\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"menus\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"6\" data-separateur=\"0\">menus</li></ul></li>    "}','1'),
-('2','admin_admin','2','2','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"<svg class=\\\"rev_svg_dans_menu1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"-50 -50  100 100\\\"><g style=\\\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\\\" transform=\\\"   \\\"><circle cx=\\\"0\\\" cy=\\\"-10\\\" r=\\\"34\\\"></circle><path d=\\\" M -43 46 C -30 20 30 20 43 46 \\\"></path><circle cx=\\\"-10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><circle cx=\\\"10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><path d=\\\" M -10 0 C -15 10 15 10 10 0\\\"></path><path d=\\\" M 0 -10 V 0\\\"></path><path d=\\\" M -15 -15 H -30\\\"></path><path d=\\\" M 15 -15 H 30\\\"></path><path d=\\\" M -5 -15 c 0 -5 10 -5 10 0\\\"></path></g><path d=\\\" M -50 -50 h 100 v 100 h -100 v -100 \\\" stroke=\\\"rgb(0, 0, 0)\\\" stroke-width=\\\"0\\\" fill=\\\"transparent\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\" transform=\\\"\\\" style=\\\"stroke:black;fill:transparent;stroke-width:0.1;\\\"></path></svg>\",\"attributs\":{\"data-chi_id_source\":\"88\",\"data-chp_nom_source\":\"x_ecran_coordonnees1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"11\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"mes coordonnées\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"12\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":2,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"mes tâches\",\"attributs\":{\"data-chi_id_source\":\"1011\",\"data-chp_nom_source\":\"taches1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"12\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"13\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":3,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"acteurs\",\"attributs\":{\"data-chi_id_source\":\"1016\",\"data-chp_nom_source\":\"acteurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"20\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"47\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":4,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":7,\"contenu\":\"admin\",\"attributs\":{\"data-liste_des_menus\":\"1\"},\"separateur\":0},{\"id_interne\":11,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"param1\",\"attributs\":{\"data-chi_id_source\":\"1019\",\"data-chp_nom_source\":\"parametres1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"22\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"param1\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"59\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":5,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"groupes\",\"attributs\":{\"data-chi_id_source\":\"94\",\"data-chp_nom_source\":\"groupes1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"13\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"groupes\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"25\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":6,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"métier\",\"attributs\":{\"data-chi_id_source\":\"96\",\"data-chp_nom_source\":\"metiers1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"14\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"métier\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"27\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":7,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"accès\",\"attributs\":{\"data-chi_id_source\":\"99\",\"data-chp_nom_source\":\"acces1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"15\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"accès\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"29\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":8,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"autorisations\",\"attributs\":{\"data-chi_id_source\":\"105\",\"data-chp_nom_source\":\"autorisations1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"16\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"autorisations\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"31\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":9,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"menus\",\"attributs\":{\"data-chi_id_source\":\"107\",\"data-chp_nom_source\":\"menus1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"18\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"menus\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"33\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":10,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"utilisateurs\",\"attributs\":{\"data-chi_id_source\":\"101\",\"data-chp_nom_source\":\"utilisateurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"19\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"36\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"88\" data-chp_nom_source=\"x_ecran_coordonnees1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"11\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"mes coordonnées\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"12\" data-separateur=\"0\"><svg class=\"rev_svg_dans_menu1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-50 -50  100 100\"><g style=\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\" transform=\"   \"><circle cx=\"0\" cy=\"-10\" r=\"34\"></circle><path d=\" M -43 46 C -30 20 30 20 43 46 \"></path><circle cx=\"-10\" cy=\"-15\" r=\"5\"></circle><circle cx=\"10\" cy=\"-15\" r=\"5\"></circle><path d=\" M -10 0 C -15 10 15 10 10 0\"></path><path d=\" M 0 -10 V 0\"></path><path d=\" M -15 -15 H -30\"></path><path d=\" M 15 -15 H 30\"></path><path d=\" M -5 -15 c 0 -5 10 -5 10 0\"></path></g><path d=\" M -50 -50 h 100 v 100 h -100 v -100 \" stroke=\"rgb(0, 0, 0)\" stroke-width=\"0\" fill=\"transparent\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"\" style=\"stroke:black;fill:transparent;stroke-width:0.1;\"></path></svg></li><li data-chi_id_source=\"1011\" data-chp_nom_source=\"taches1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"12\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"13\" data-separateur=\"0\">mes tâches</li><li data-chi_id_source=\"1016\" data-chp_nom_source=\"acteurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"20\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"47\" data-separateur=\"0\">acteurs</li><li data-liste_des_menus=\"1\">admin<ul><li data-chi_id_source=\"1019\" data-chp_nom_source=\"parametres1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"22\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"param1\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"59\" data-separateur=\"0\">param1</li><li data-chi_id_source=\"94\" data-chp_nom_source=\"groupes1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"13\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"groupes\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"25\" data-separateur=\"0\">groupes</li><li data-chi_id_source=\"96\" data-chp_nom_source=\"metiers1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"14\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"métier\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"27\" data-separateur=\"0\">métier</li><li data-chi_id_source=\"99\" data-chp_nom_source=\"acces1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"15\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"accès\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"29\" data-separateur=\"0\">accès</li><li data-chi_id_source=\"105\" data-chp_nom_source=\"autorisations1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"16\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"autorisations\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"31\" data-separateur=\"0\">autorisations</li><li data-chi_id_source=\"107\" data-chp_nom_source=\"menus1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"18\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"menus\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"33\" data-separateur=\"0\">menus</li><li data-chi_id_source=\"101\" data-chp_nom_source=\"utilisateurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"19\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"36\" data-separateur=\"0\">utilisateurs</li></ul></li>"}','1');
-/*================================================================================ FIN BLOC TABLE tbl_acces offset 0 */
 
 
 /*========================================================================================================================*/
@@ -55,7 +27,7 @@ INSERT INTO tbl_dossiers (  chi_id_dossier ,  chp_nom_dossier ,  chx_parent_doss
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_sources offset 0 (62) */
+/*================================================================================ DEBUT BLOC TABLE tbl_sources offset 0 (79) */
 INSERT INTO tbl_sources (  chi_id_source ,  chp_nom_source ,  cht_rev_source ,  cht_genere_source ,  che_binaire_source ,  chx_dossier_id_source ,  cht_commentaire_source ,  che_autorisation_globale_source ,  cht_condition_rev_source ,  cht_condition_js_source ,  cht_notification_ko_source ,  che_pour_util_source ,  che_est_extrait_source ,  che_est_verrouille_source ,  cht_import_module_rev_source ,  chd__dtm_source ,  chd__dtc_source ,  che__nur_source ) VALUES
 ('77','__serveur.js',NULL,NULL,'0','1',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('78','__serveur.ps1',NULL,NULL,'0','1',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -72,13 +44,13 @@ INSERT INTO tbl_sources (  chi_id_source ,  chp_nom_source ,  cht_rev_source ,  
 ('96','metiers1_c.js',NULL,NULL,'0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('97','metiers1_s.js',NULL,NULL,'0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('98','acces1_s.js',NULL,NULL,'0','2','les accès','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('99','acces1_c.js',NULL,NULL,'0','2','les accès','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('99','acces1_c.js',NULL,NULL,'0','2','les accès','0',NULL,NULL,NULL,'0','0','0','importer(bibliotheque_spécifiée(_tri_arbre1),provenance(''/f0?n0=_tri_arbre1_c.js''))','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('100','_tri_arbre1_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('101','utilisateurs1_c.js',NULL,NULL,'0','2','les utilisteurs','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('102','utilisateurs1_s.js',NULL,NULL,'0','2','les utilisteurs','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('102','utilisateurs1_s.js',NULL,NULL,'0','2','les utilisteurs','0',NULL,NULL,NULL,'0','0','0','importer(bibliotheque_spécifiée(hash,crypte_mot),provenance("https://deno.land/x/bcrypt/mod.ts"))','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('105','autorisations1_c.js',NULL,NULL,'0','2','les autorisations','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('106','autorisations1_s.js',NULL,NULL,'0','2','les autorisations','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('107','menus1_c.js',NULL,NULL,'0','2','les menus','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('107','menus1_c.js',NULL,NULL,'0','2','les menus','0',NULL,NULL,NULL,'0','0','0','importer(bibliotheque_spécifiée(w_ast_js_vers_rev1),provenance(''./f0?n0=w_ast_js_vers_rev1_.js''))','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('108','menus1_s.js',NULL,NULL,'0','2','les menus','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('109','w_ast_js_vers_rev1_.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('110','acorn1_c.js',NULL,NULL,'0','7',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -94,10 +66,1669 @@ INSERT INTO tbl_sources (  chi_id_source ,  chp_nom_source ,  cht_rev_source ,  
 ('1011','taches1_c.js',NULL,NULL,'0','2','mes tâches','0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1012','taches1_s.js',NULL,NULL,'0','2','mes tâches','0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1013','__navigation1_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1014','sources2_c.js',NULL,NULL,'0','2','les sources','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1015','sources2_s.js',NULL,NULL,'0','2','les sources','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1016','acteurs1_c.js',NULL,NULL,'0','2','les acteurs','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1017','acteurs1_s.js',NULL,NULL,'0','2','les acteurs','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1017','projets1_ssss.js','definition_de_classe(
+   nom_classe(projets1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(vacuum_et_checkpoint),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(nom_fichier,concat(''bdd_'',this.__ig1.donnees_retournees.chi_id_projet)),
+            declare_variable(chemin_bdd,concat(plus(this.__ig1.options_generales.chemin_des_bdd,nom_fichier),''.sqlite'')),
+            #( this.__ig1.ma_trace1("chemin_bdd="+chemin_bdd); ),
+            declare_variable(__db,null),
+            essayer(
+               faire(
+                  affecte(
+                     __db,
+                     new(
+                        appelf(
+                           nomf(Database),
+                           p(chemin_bdd),
+                           p(obj(("create",false)))
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            essayer(
+               faire(
+                  declare_variable(cmd,''''),
+                  affectop(''+='',cmd,''VACUUM;''),
+                  affectop(''+='',cmd,''PRAGMA journal_mode = OFF;''),
+                  affectop(''+='',cmd,''PRAGMA wal_checkpoint(FULL);''),
+                  await(appelf(element(__db),nomf(exec),p(cmd)))
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(chemin_fichier_wal,concat(plus(this.__ig1.options_generales.chemin_des_bdd,nom_fichier),''.sqlite-wal'')),
+            declare_variable(chemin_fichier_shm,concat(plus(this.__ig1.options_generales.chemin_des_bdd,nom_fichier),''.sqlite-shm'')),
+            essayer(
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           await(appelf(element(this.__ig1),nomf(is_file),p(chemin_fichier_wal)))
+                        ),
+                        alors(
+                           await(appelf(element(Deno),nomf(remove),p(chemin_fichier_wal)))
+                        )
+                     )
+                  ),
+                  choix(
+                     si(
+                        condition(
+                           await(appelf(element(this.__ig1),nomf(is_file),p(chemin_fichier_shm)))
+                        ),
+                        alors(
+                           await(appelf(element(Deno),nomf(remove),p(chemin_fichier_shm)))
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            essayer(
+               faire(appelf(element(__db),nomf(close),p())),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(creer_le_repertoire_racine),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            #( , this.__ig1.donnees_recues , this.__ig1.donnees_retournees , this.__ig1.options_generales ]{ ),
+            declare_variable(chi_id_projet,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_projet''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              ),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(4)
+                                 ),
+                                 0
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_projet,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(supeg(chi_id_projet,3)),
+                  alors(
+                     declare_variable(repertoire_racine_du_projet,concat(this.__ig1.options_generales.repertoire_racine_de_tous_les_projets,''rev_'',chi_id_projet)),
+                     choix(
+                        si(
+                           condition(
+                              await(appelf(element(this.__ig1),nomf(is_dir),p(repertoire_racine_du_projet)))
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''le répertoire racine de ce projet existe déjà'')))
+                           )
+                        )
+                     ),
+                     essayer(
+                        faire(
+                           await(
+                              appelf(
+                                 element(Deno),
+                                 nomf(mkdir),
+                                 p(repertoire_racine_du_projet),
+                                 p(obj(("mode",0o777)))
+                              )
+                           ),
+                           appelf(
+                              element(this.__ig1.donnees_retournees.__xsi[__xif]),
+                              nomf(push),
+                              p(
+                                 concat(''le dossier a été créé du disque ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                              )
+                           ),
+                           retourner(obj(("__xst",__xsu)))
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              appelf(
+                                 element(this.__ig1.donnees_retournees.__xsi[__xer]),
+                                 nomf(push),
+                                 p(
+                                    concat(''Erreur lors de la création du dossier ['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(
+               obj(
+                  ("__xst",__xer),
+                  (
+                     "__xme",
+                     concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(sauvegarder_la_base_systeme),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_projet,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_projet''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_projet,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(sup(chi_id_projet,0)),
+                  alors(
+                     declare_variable(
+                        m,
+                        await(appelf(nomf(import),p(''./bdds1_s.js'')))
+                     ),
+                     declare_variable(
+                        o,
+                        new(
+                           appelf(
+                              nomf(tableau(nomt(m),p(''bdds1''))),
+                              p(this.__ig1)
+                           )
+                        )
+                     ),
+                     declare_variable(
+                        obj,
+                        await(
+                           appelf(
+                              element(o),
+                              nomf(dump_de_la_base),
+                              p(mat),
+                              p(d),
+                              p(chi_id_projet)
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(obj.__xst,__xsu)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     retourner(obj(("__xst",__xsu)))
+                  )
+               )
+            ),
+            retourner(
+               obj(
+                  ("__xst",__xer),
+                  (
+                     "__xme",
+                     concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(rcopydir),asynchrone(),argument(dir1),argument(dir2)),
+         contenu(
+            #(
+              copie récursive des fichiers et dossiers de revxxx_1 dans revxxx_2
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        await(appelf(element(this.__ig1),nomf(is_dir),p(dir2)))
+                     )
+                  ),
+                  alors(
+                     #( this.__ig1.ma_trace1(dir1,dir2); ),
+                     essayer(
+                        faire(
+                           #( this.__ig1.ma_trace1(''chemin=''+chemin); ),
+                           await(
+                              appelf(
+                                 element(Deno),
+                                 nomf(mkdir),
+                                 p(dir2),
+                                 p(obj(("mode",0o777)))
+                              )
+                           )
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''Erreur lors de la création du dossier ['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               objects,
+               await(appelf(element(this.__ig1),nomf(scandir),p(dir1)))
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(objet,null()),objects)),
+               faire(
+                  choix(
+                     si(
+                        condition(egalstricte(objects[objet].type_element,''d'')),
+                        alors(
+                           declare_variable(
+                              obj,
+                              await(
+                                 appelf(element(this),nomf(rcopydir),p(concat(dir1,''/'',objects[objet].nom)),p(concat(dir2,''/'',objects[objet].nom)))
+                              )
+                           ),
+                           choix(
+                              si(
+                                 condition(diffstricte(obj.__xst,__xsu)),
+                                 alors(
+                                    retourner(
+                                       obj(
+                                          ("__xst",__xer),
+                                          (
+                                             "__xme",
+                                             concat(
+                                                ''Erreur INTERNE lors de la copie du dossier de "'',
+                                                dir1,
+                                                ''/'',
+                                                objects[objet].nom,
+                                                ''" vers "'',
+                                                dir2,
+                                                ''/'',
+                                                object,
+                                                ''" ['',
+                                                appelf(element(this.__ig1),nomf(nl2),p(e)),
+                                                '']''
+                                             )
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     sinon(
+                        alors(
+                           declare_variable(nom1,concat(dir1,''/'',objects[objet].nom)),
+                           declare_variable(fichier1,appelf(element(nom1),nomf(replace),p(/\.\/rev_1/g),p(''''))),
+                           essayer(
+                              faire(
+                                 #( this.__ig1.ma_trace1(dir1 + ''/'' + objects[objet].nom , dir2 + ''/'' + objects[objet].nom ); ),
+                                 await(
+                                    appelf(element(Deno),nomf(copyFile),p(concat(dir1,''/'',objects[objet].nom)),p(concat(dir2,''/'',objects[objet].nom)))
+                                 )
+                              ),
+                              sierreur(
+                                 e,
+                                 faire(
+                                    retourner(
+                                       obj(
+                                          ("__xst",__xer),
+                                          (
+                                             "__xme",
+                                             concat(
+                                                ''Erreur INTERNE lors de la copie du fichier de "'',
+                                                dir1,
+                                                ''/'',
+                                                objects[objet].nom,
+                                                ''" vers "'',
+                                                dir2,
+                                                ''/'',
+                                                objects[objet].nom,
+                                                ''" ['',
+                                                appelf(element(this.__ig1),nomf(nl2),p(e)),
+                                                '']''
+                                             )
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(initialiser_le_clone),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            #(
+              fonction utilisée seulement dans rev_2
+            ),
+            affecte(this.__ig1.donnees_retournees.chi_id_projet,1),
+            choix(
+               si(
+                  condition(diffstricte(this.__ig1.donnees_retournees._CA_,2)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''erreur de création du dossier rev_2 '',appelf(element(this.__ig1),nomf(nl2),p(e)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_reference)))
+            ),
+            declare_variable(criteres_1426,obj(("chi_id_projet",2))),
+            declare_variable(
+               tt1426,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1426),
+                     p(criteres_1426),
+                     p(__db1)
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1( ''tt1426='' , tt1426 ); ),
+            choix(
+               si(
+                  condition(diffstricte(tt1426.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(tt1426.__xme,'' ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            affecte(this.__ig1.donnees_retournees.chi_id_projet,0),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(initialiser_projet_2),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            #(
+              on fabrique un clone du projet 1 sur le projet 2 
+              on commence par supprimer tous les fichiers et dossiers sour frev/rev_2 puis on recrée
+            ),
+            declare_variable(chemin_racine2,''../rev_2''),
+            #( __CHEMIN_ABSOLU_SITE__ . ''rev_2''; ),
+            essayer(
+               faire(
+                  await(
+                     appelf(
+                        element(Deno),
+                        nomf(remove),
+                        p(chemin_racine2),
+                        p(obj(("recursive",true)))
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''erreur de suppression du dossier rev_2 '',appelf(element(this.__ig1),nomf(nl2),p(e)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            essayer(
+               faire(
+                  await(
+                     appelf(
+                        element(Deno),
+                        nomf(mkdir),
+                        p(chemin_racine2),
+                        p(obj(("mode",0o777)))
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''erreur de création du dossier rev_2 '',appelf(element(this.__ig1),nomf(nl2),p(e)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(chemin_racine1,''../rev_1''),
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(rcopydir),
+                     p(chemin_racine1),
+                     p(chemin_racine2),
+                     p(this.__ig1.donnees_retournees)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''la copie récursive des fichiers n\''a pas fonctionné ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(
+               obj(
+                  ("__xst",__xsu),
+                  (
+                     "__xme",
+                     concat(''le projet 2 a été initialisé ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(desactiver1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            affecte(this.__ig1.donnees_retournees.chi_id_projet,0),
+            affecte(this.__ig1.__session_json.__autorisations_serveur,obj()),
+            appelf(element(this.__ig1),nomf(reecrire_fichier_session),p()),
+            await(appelf(element(this.__ig1),nomf(modifier_valeur_session),p(''chi_id_projet''),p(this.__ig1.donnees_retournees.chi_id_projet))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_menus),p(mat),p(d))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_genres),p(mat),p(d))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_sql),p(mat),p(d))),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(activer1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_projet,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_projet''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_projet,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            affecte(this.__ig1.donnees_retournees.chi_id_projet,chi_id_projet),
+            affecte(this.__ig1.__session_json.__autorisations_serveur,obj()),
+            appelf(element(this.__ig1),nomf(reecrire_fichier_session),p()),
+            await(appelf(element(this.__ig1),nomf(modifier_valeur_session),p(''chi_id_projet''),p(this.__ig1.donnees_retournees.chi_id_projet))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_menus),p(mat),p(d))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_genres),p(mat),p(d))),
+            await(appelf(element(this.__ig1),nomf(obtenir_les_sql),p(mat),p(d))),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================== fragment ========================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_et_actions_apres_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(form),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(sup(this.__ig1.donnees_retournees.chi_id_projet,2)),
+                  alors(
+                     #( on va modifier la base 3,4,... ),
+                     declare_variable(chemin_complet_bdd,concat(this.__ig1.options_generales.chemin_des_bdd,''bdd_'',this.__ig1.donnees_retournees.chi_id_projet,''.sqlite'')),
+                     declare_variable(
+                        __db,
+                        new(
+                           appelf(
+                              nomf(Database),
+                              p(chemin_complet_bdd),
+                              p(obj(("create",false)))
+                           )
+                        )
+                     ),
+                     declare_variable(donnees_sql,obj(("n_chp_nom_projet",form.chp_nom_projet),("n_cht_commentaire_projet",form.cht_commentaire_projet),("c_chi_id_projet",this.__ig1.donnees_retournees.chi_id_projet))),
+                     declare_variable(
+                        tt1425,
+                        await(
+                           appelf(
+                              element(this.__ig1),
+                              nomf(sql_iij),
+                              p(1425),
+                              p(donnees_sql),
+                              p(__db)
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(tt1425.__xst,__xsu)),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",tt1425.__xme)))
+                           )
+                        )
+                     ),
+                     await(appelf(element(__db),nomf(close),p()))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_apres_supprimer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(form),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(chemin,concat(''../rev_'',__xva_avant.T0_chi_id_projet)),
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1),nomf(is_dir),p(chemin)))
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xsu)))
+                  )
+               )
+            ),
+            declare_variable(amj,this.__ig1.donnees_retournees.date_heure_serveur),
+            #( yyyy-MM-dd HH:mm:ss.SSS ),
+            declare_variable(
+               chemin_date,
+               concat(
+                  appelf(element(amj),nomf(substr),p(0),p(4)),
+                  ''/'',
+                  appelf(element(amj),nomf(substr),p(5),p(2)),
+                  ''/'',
+                  appelf(element(amj),nomf(substr),p(8),p(2)),
+                  ''/'',
+                  appelf(element(amj),nomf(substr),p(11),p(2)),
+                  ''_'',
+                  appelf(element(amj),nomf(substr),p(14),p(2)),
+                  ''_'',
+                  appelf(element(amj),nomf(substr),p(17),p(2))
+               )
+            ),
+            declare_variable(chemin_absolu_sauvegarde,concat(''../sauvegarde_fichiers/anciens_projets/rev_'',__xva_avant.T0_chi_id_projet,''/'',chemin_date)),
+            declare_variable(
+               repertoire_absolu_sauvegarde,
+               appelf(
+                  element(chemin_absolu_sauvegarde),
+                  nomf(substr),
+                  p(0),
+                  p(appelf(element(chemin_absolu_sauvegarde),nomf(lastIndexOf),p(''/'')))
+               )
+            ),
+            #( this.__ig1.ma_trace1(''repertoire_absolu_sauvegarde=''+repertoire_absolu_sauvegarde); ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        await(appelf(element(this.__ig1),nomf(is_dir),p(repertoire_absolu_sauvegarde)))
+                     )
+                  ),
+                  alors(
+                     essayer(
+                        faire(
+                           await(
+                              appelf(
+                                 element(Deno),
+                                 nomf(mkdir),
+                                 p(repertoire_absolu_sauvegarde),
+                                 p(obj(("mode",0o777),("recursive",true)))
+                              )
+                           )
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''erreur de création du répertoire "'',repertoire_absolu_sauvegarde,''" '',appelf(element(this.__ig1),nomf(nl2),p(e)))
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( copie de rev_nnn dans la sauvegarde ),
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(rcopydir),
+                     p(chemin),
+                     p(chemin_absolu_sauvegarde),
+                     p(this.__ig1.donnees_retournees)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''la copie récursive des fichiers n\''a pas fonctionné ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( suppression de l''ancien dossier rev_nnn ),
+            essayer(
+               faire(
+                  #( this.__ig1.ma_trace1(''\n\n*******\nchemin=''+chemin+''\nchemin_absolu_sauvegarde''+chemin_absolu_sauvegarde); ),
+                  await(
+                     appelf(
+                        element(Deno),
+                        nomf(remove),
+                        p(chemin),
+                        p(obj(("recursive",true)))
+                     )
+                  ),
+                  retourner(obj(("__xst",__xsu)))
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''erreur de renommage du fichier "'',
+                                 chemin,
+                                 ''" vers "'',
+                                 chemin_absolu_sauvegarde,
+                                 ''"'',
+                                 appelf(element(this.__ig1),nomf(nl2),p(e))
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(action_apres_creer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(nouvel_id),
+            argument(form),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(chp_nom_projet,form.chp_nom_projet),
+            #(
+              =============================================================================================
+              on peut créer la nouvelle base de description du projet
+              =============================================================================================
+            ),
+            declare_variable(chemin_base_systeme_du_projet,concat(''./__bases_de_donnees/bdd_'',nouvel_id,''.sqlite'')),
+            choix(
+               si(
+                  condition(
+                     await(appelf(element(this.__ig1),nomf(is_file),p(chemin_base_systeme_du_projet)))
+                  ),
+                  alors(
+                     #(
+                       pourquoi ce fichier existe ?
+                     ),
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''le fichier la base de donnée du projet existe déjà ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(chemin,concat(''../rev_'',nouvel_id)),
+            #(
+              on tente de créer le répertoire racine
+            ),
+            declare_variable(reprendre_les_fido,false),
+            declare_variable(une_erreur,false),
+            #( this.__ig1.ma_trace1( ''chemin='' + chemin ); ),
+            choix(
+               si(
+                  condition(
+                     await(appelf(element(this.__ig1),nomf(is_dir),p(chemin)))
+                  ),
+                  alors(
+                     appelf(
+                        element(this.__ig1.donnees_retournees.__xsi[__xal]),
+                        nomf(push),
+                        p(
+                           concat(''le dossier racine existe déjà, il faudra éventuellement reprendre ses fichiers et dossiers ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                        )
+                     ),
+                     affecte(reprendre_les_fido,true)
+                  )
+               ),
+               sinon(
+                  alors(
+                     essayer(
+                        faire(
+                           #( this.__ig1.ma_trace1(''chemin=''+chemin); ),
+                           await(
+                              appelf(
+                                 element(Deno),
+                                 nomf(mkdir),
+                                 p(chemin),
+                                 p(obj(("mode",0o777)))
+                              )
+                           ),
+                           appelf(
+                              element(this.__ig1.donnees_retournees.__xsi[__xif]),
+                              nomf(push),
+                              p(
+                                 concat(''le dossier a été créé du disque ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                              )
+                           )
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''Erreur lors de la création du dossier ['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(chemin_base_modele,''./__bases_de_donnees/bdd_3.sqlite''),
+            choix(
+               si(
+                  condition(
+                     await(appelf(element(this.__ig1),nomf(is_file),p(chemin_base_modele)))
+                  ),
+                  alors(
+                     #( this.__ig1.ma_trace1( ''OK'' ); )
+                  )
+               ),
+               sinon(
+                  alors(
+                     declare_constante(currentWorkingDirectory,appelf(element(Deno),nomf(cwd),p())),
+                     appelf(element(this.__ig1),nomf(ma_trace1),p(''KOKO''),p(currentWorkingDirectory))
+                  )
+               )
+            ),
+            #(
+              on crée un clone de la base système du projet 3 qui contiendra tout le projet nnn
+              insérer :
+              le dossier racine qui pointe sur lui même
+              le projet 
+            ),
+            essayer(
+               faire(
+                  await(appelf(element(Deno),nomf(copyFile),p(chemin_base_modele),p(chemin_base_systeme_du_projet)))
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     appelf(element(this.__ig1),nomf(ma_trace1),p(''e=''),p(e)),
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''Erreur lors de la création(copie) de la base système ['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db_nouvelle,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(nouvel_id)))
+            ),
+            declare_variable(
+               criteres_1394,
+               obj(
+                  #(  ),
+                  ("c_chi_id_projet",3),
+                  ("n_chi_id_projet",nouvel_id),
+                  ("n_chp_nom_projet",chp_nom_projet)
+               )
+            ),
+            declare_variable(
+               tt1394,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1394),
+                     p(criteres_1394),
+                     p(__db_nouvelle)
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1(''tt1394='',tt1394); ),
+            choix(
+               si(
+                  condition(diffstricte(tt1394.__xst,__xsu)),
+                  alors(
+                     await(appelf(element(__db_nouvelle),nomf(close),p())),
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''le numéro de projet n\''a pas pu être changé dans la nouvelle base système ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            await(appelf(element(__db_nouvelle),nomf(close),p())),
+            declare_variable(chemin_3,''../rev_3''),
+            declare_variable(chemin_nouveau,concat(''../rev_'',nouvel_id)),
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(rcopydir),
+                     p(chemin_3),
+                     p(chemin_nouveau),
+                     p(this.__ig1.donnees_retournees)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''la copie récursive des fichiers n\''a pas fonctionné ['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(page_creer1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            #(#
+              page optionnelle si on veut vérifier quelque chose avant de créer un projet
+              dans ce cas, dans le lien de la page, il faudra remplacer :
+                   m1(n1(''+this.moi+''),f1(page_creer1()))
+              par :
+              pm1( m1(n1(''+this.moi+''),f1(page_creer1())) )
+            ),
+            declare_constante(nom_du_fichier_db,''bdd_1.sqlite''),
+            declare_constante(chemin_du_fichier_bdd,concat(''./__programmes/'',nom_du_fichier_db)),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_reference)))
+            ),
+            declare_variable(
+               tt1393,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1393),
+                     p(obj()),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1393.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1393.__xme)))
+                  )
+               )
+            ),
+            declare_constante(nouveau_numero_projet,plus(tt1393[__xva][0].T0_chi_id_projet,1)),
+            #( this.__ig1.ma_trace1(''nouveau_numero_projet='',nouveau_numero_projet); ),
+            declare_constante(chemin_base_systeme_du_projet,concat(''./__bases_de_donnees/bdd_'',nouveau_numero_projet,''.sqlite'')),
+            #( this.__ig1.ma_trace1(''chemin_base_systeme_du_projet='',chemin_base_systeme_du_projet) ),
+            essayer(
+               faire(
+                  declare_constante(
+                     stats,
+                     await(appelf(element(Deno),nomf(lstat),p(chemin_base_systeme_du_projet)))
+                  ),
+                  choix(
+                     si(
+                        condition(ou(egalstricte(stats.isFile,true),egalstricte(stats.isDirectory,true),egalstricte(stats.isSymlink,true))),
+                        alors(
+                           retourner(
+                              obj(
+                                 ("__xst",__xer),
+                                 (
+                                    "__xme",
+                                    concat(
+                                       ''la base de donnée système "bdd_'',
+                                       nouveau_numero_projet,
+                                       ''" existe donc le projet ne peut être créé. ['',
+                                       appelf(element(this.__ig1),nomf(nl2),p()),
+                                       '']''
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     #(
+                       c''est ok, la base système est inexistante
+                     )
+                  )
+               )
+            ),
+            affecte(tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''nouveau_numero_projet'')),nouveau_numero_projet),
+            retourner(obj(("__xst",__xsu)))
+         )
+      )
+   )
+)','class projets1{
+    /*
+      =============================================================================================================
+    */
+    async vacuum_et_checkpoint( mat , d ){
+        let nom_fichier=''bdd_'' + this.__ig1.donnees_retournees.chi_id_projet;
+        let chemin_bdd=(this.__ig1.options_generales.chemin_des_bdd + nom_fichier) + ''.sqlite'';
+        /* this.__ig1.ma_trace1("chemin_bdd="+chemin_bdd); */
+        let __db=null;
+        try{
+            __db=new Database( chemin_bdd , {"create" : false} );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        try{
+            let cmd='''';
+            cmd+=''VACUUM;'';
+            cmd+=''PRAGMA journal_mode = OFF;'';
+            cmd+=''PRAGMA wal_checkpoint(FULL);'';
+            await __db.exec( cmd );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        let chemin_fichier_wal=(this.__ig1.options_generales.chemin_des_bdd + nom_fichier) + ''.sqlite-wal'';
+        let chemin_fichier_shm=(this.__ig1.options_generales.chemin_des_bdd + nom_fichier) + ''.sqlite-shm'';
+        try{
+            if((await this.__ig1.is_file( chemin_fichier_wal ))){
+                await Deno.remove( chemin_fichier_wal );
+            }
+            if((await this.__ig1.is_file( chemin_fichier_shm ))){
+                await Deno.remove( chemin_fichier_shm );
+            }
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        try{
+            __db.close();
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        /*
+          
+        */
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async creer_le_repertoire_racine( mat , d ){
+        /* , this.__ig1.donnees_recues , this.__ig1.donnees_retournees , this.__ig1.options_generales ]{ */
+        let chi_id_projet=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_projet''
+                   && mat[i][2] === ''f''
+                   && mat[i][8] === 1
+                   && mat[i + 1][2] === ''c''
+                   && mat[i + 1][4] === 0
+            ){
+                chi_id_projet=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(chi_id_projet >= 3){
+            let repertoire_racine_du_projet=this.__ig1.options_generales.repertoire_racine_de_tous_les_projets + ''rev_'' + chi_id_projet;
+            if((await this.__ig1.is_dir( repertoire_racine_du_projet ))){
+                return({"__xst" : __xer ,"__xme" : ''le répertoire racine de ce projet existe déjà''});
+            }
+            try{
+                await Deno.mkdir( repertoire_racine_du_projet , {"mode" : 0o777} );
+                this.__ig1.donnees_retournees.__xsi[__xif].push( ''le dossier a été créé du disque ['' + this.__ig1.nl2() + '']'' );
+                return({"__xst" : __xsu});
+            }catch(e){
+                this.__ig1.donnees_retournees.__xsi[__xer].push( ''Erreur lors de la création du dossier ['' + this.__ig1.nl2( e ) + '']'' );
+            }
+        }
+        return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+    }
+    /*
+      =============================================================================================================
+    */
+    async sauvegarder_la_base_systeme( mat , d ){
+        let chi_id_projet=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_projet'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_projet=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(chi_id_projet > 0){
+            let m=await import( ''./bdds1_s.js'' );
+            let o=new m[''bdds1'']( this.__ig1 );
+            let obj=await o.dump_de_la_base( mat , d , chi_id_projet );
+            if(obj.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+            }
+            return({"__xst" : __xsu});
+        }
+        return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+    }
+    /*
+      =============================================================================================================
+    */
+    async rcopydir( dir1 , dir2 ){
+        /*
+          copie récursive des fichiers et dossiers de revxxx_1 dans revxxx_2
+        */
+        if(!(await this.__ig1.is_dir( dir2 ))){
+            /* this.__ig1.ma_trace1(dir1,dir2); */
+            try{
+                /* this.__ig1.ma_trace1(''chemin=''+chemin); */
+                await Deno.mkdir( dir2 , {"mode" : 0o777} );
+            }catch(e){
+                return({"__xst" : __xer ,"__xme" : ''Erreur lors de la création du dossier ['' + this.__ig1.nl2( e ) + '']''});
+            }
+        }
+        let objects=await this.__ig1.scandir( dir1 );
+        for(let objet in objects){
+            if(objects[objet].type_element === ''d''){
+                let obj=await this.rcopydir( dir1 + ''/'' + objects[objet].nom , dir2 + ''/'' + objects[objet].nom );
+                if(obj.__xst !== __xsu){
+                    return({
+                            "__xst" : __xer ,
+                            "__xme" : ''Erreur INTERNE lors de la copie du dossier de "'' + dir1 + ''/'' + objects[objet].nom + ''" vers "'' + dir2 + ''/'' + object + ''" ['' + this.__ig1.nl2( e ) + '']''
+                        });
+                }
+            }else{
+                let nom1=dir1 + ''/'' + objects[objet].nom;
+                let fichier1=nom1.replace( /\.\/rev_1/g , '''' );
+                try{
+                    /* this.__ig1.ma_trace1(dir1 + ''/'' + objects[objet].nom , dir2 + ''/'' + objects[objet].nom ); */
+                    await Deno.copyFile( dir1 + ''/'' + objects[objet].nom , dir2 + ''/'' + objects[objet].nom );
+                }catch(e){
+                    return({
+                            "__xst" : __xer ,
+                            "__xme" : ''Erreur INTERNE lors de la copie du fichier de "'' + dir1 + ''/'' + objects[objet].nom + ''" vers "'' + dir2 + ''/'' + objects[objet].nom + ''" ['' + this.__ig1.nl2( e ) + '']''
+                        });
+                }
+            }
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async initialiser_le_clone( mat , d ){
+        /*
+          fonction utilisée seulement dans rev_2
+        */
+        this.__ig1.donnees_retournees.chi_id_projet=1;
+        if(this.__ig1.donnees_retournees._CA_ !== 2){
+            return({"__xst" : __xer ,"__xme" : ''erreur de création du dossier rev_2 '' + this.__ig1.nl2( e )});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_reference );
+        let criteres_1426={"chi_id_projet" : 2};
+        let tt1426=await this.__ig1.sql_iij( 1426 , criteres_1426 , __db1 );
+        /* this.__ig1.ma_trace1( ''tt1426='' , tt1426 ); */
+        if(tt1426.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1426.__xme + '' ['' + this.__ig1.nl2() + '']''});
+        }
+        this.__ig1.donnees_retournees.chi_id_projet=0;
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async initialiser_projet_2( mat , d ){
+        /*
+          on fabrique un clone du projet 1 sur le projet 2 
+          on commence par supprimer tous les fichiers et dossiers sour frev/rev_2 puis on recrée
+        */
+        let chemin_racine2=''../rev_2'';
+        /* __CHEMIN_ABSOLU_SITE__ . ''rev_2''; */
+        try{
+            await Deno.remove( chemin_racine2 , {"recursive" : true} );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : ''erreur de suppression du dossier rev_2 '' + this.__ig1.nl2( e )});
+        }
+        try{
+            await Deno.mkdir( chemin_racine2 , {"mode" : 0o777} );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : ''erreur de création du dossier rev_2 '' + this.__ig1.nl2( e )});
+        }
+        let chemin_racine1=''../rev_1'';
+        let obj=await this.rcopydir( chemin_racine1 , chemin_racine2 , this.__ig1.donnees_retournees );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''la copie récursive des fichiers n\''a pas fonctionné ['' + this.__ig1.nl2() + '']''});
+        }
+        return({"__xst" : __xsu ,"__xme" : ''le projet 2 a été initialisé ['' + this.__ig1.nl2() + '']''});
+    }
+    /*
+      =============================================================================================================
+    */
+    async desactiver1( mat , d ){
+        this.__ig1.donnees_retournees.chi_id_projet=0;
+        this.__ig1.__session_json.__autorisations_serveur={};
+        this.__ig1.reecrire_fichier_session();
+        await this.__ig1.modifier_valeur_session( ''chi_id_projet'' , this.__ig1.donnees_retournees.chi_id_projet );
+        await this.__ig1.obtenir_les_menus( mat , d );
+        await this.__ig1.obtenir_les_genres( mat , d );
+        await this.__ig1.obtenir_les_sql( mat , d );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async activer1( mat , d ){
+        let chi_id_projet=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_projet'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_projet=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        this.__ig1.donnees_retournees.chi_id_projet=chi_id_projet;
+        this.__ig1.__session_json.__autorisations_serveur={};
+        this.__ig1.reecrire_fichier_session();
+        await this.__ig1.modifier_valeur_session( ''chi_id_projet'' , this.__ig1.donnees_retournees.chi_id_projet );
+        await this.__ig1.obtenir_les_menus( mat , d );
+        await this.__ig1.obtenir_les_genres( mat , d );
+        await this.__ig1.obtenir_les_sql( mat , d );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =========================== fragment ========================================================================
+    */
+    async tests_et_actions_apres_modifier( mat , d , form , __xva_avant , __db1 ){
+        if(this.__ig1.donnees_retournees.chi_id_projet > 2){
+            /* on va modifier la base 3,4,... */
+            let chemin_complet_bdd=this.__ig1.options_generales.chemin_des_bdd + ''bdd_'' + this.__ig1.donnees_retournees.chi_id_projet + ''.sqlite'';
+            let __db=new Database( chemin_complet_bdd , {"create" : false} );
+            let donnees_sql={
+                "n_chp_nom_projet" : form.chp_nom_projet ,
+                "n_cht_commentaire_projet" : form.cht_commentaire_projet ,
+                "c_chi_id_projet" : this.__ig1.donnees_retournees.chi_id_projet
+            };
+            let tt1425=await this.__ig1.sql_iij( 1425 , donnees_sql , __db );
+            if(tt1425.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : tt1425.__xme});
+            }
+            await __db.close();
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async actions_apres_supprimer( mat , d , form , __xva_avant , __db1 ){
+        let chemin=''../rev_'' + __xva_avant.T0_chi_id_projet;
+        if(!this.__ig1.is_dir( chemin )){
+            return({"__xst" : __xsu});
+        }
+        let amj=this.__ig1.donnees_retournees.date_heure_serveur;
+        /* yyyy-MM-dd HH:mm:ss.SSS */
+        let chemin_date=amj.substr( 0 , 4 ) + ''/'' + amj.substr( 5 , 2 ) + ''/'' + amj.substr( 8 , 2 ) + ''/'' + amj.substr( 11 , 2 ) + ''_'' + amj.substr( 14 , 2 ) + ''_'' + amj.substr( 17 , 2 );
+        let chemin_absolu_sauvegarde=''../sauvegarde_fichiers/anciens_projets/rev_'' + __xva_avant.T0_chi_id_projet + ''/'' + chemin_date;
+        let repertoire_absolu_sauvegarde=chemin_absolu_sauvegarde.substr( 0 , chemin_absolu_sauvegarde.lastIndexOf( ''/'' ) );
+        /* this.__ig1.ma_trace1(''repertoire_absolu_sauvegarde=''+repertoire_absolu_sauvegarde); */
+        if(!(await this.__ig1.is_dir( repertoire_absolu_sauvegarde ))){
+            try{
+                await Deno.mkdir( repertoire_absolu_sauvegarde , {"mode" : 0o777 ,"recursive" : true} );
+            }catch(e){
+                return({"__xst" : __xer ,"__xme" : ''erreur de création du répertoire "'' + repertoire_absolu_sauvegarde + ''" '' + this.__ig1.nl2( e )});
+            }
+        }
+        /* copie de rev_nnn dans la sauvegarde */
+        let obj=await this.rcopydir( chemin , chemin_absolu_sauvegarde , this.__ig1.donnees_retournees );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''la copie récursive des fichiers n\''a pas fonctionné ['' + this.__ig1.nl2() + '']''});
+        }
+        /* suppression de l''ancien dossier rev_nnn */
+        try{
+            /* this.__ig1.ma_trace1(''\n\n*******\nchemin=''+chemin+''\nchemin_absolu_sauvegarde''+chemin_absolu_sauvegarde); */
+            await Deno.remove( chemin , {"recursive" : true} );
+            return({"__xst" : __xsu});
+        }catch(e){
+            return({
+                    "__xst" : __xer ,
+                    "__xme" : ''erreur de renommage du fichier "'' + chemin + ''" vers "'' + chemin_absolu_sauvegarde + ''"'' + this.__ig1.nl2( e )
+                });
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async action_apres_creer( mat , d , nouvel_id , form , __db1 ){
+        let chp_nom_projet=form.chp_nom_projet;
+        /*
+          =====================================================================================================
+          on peut créer la nouvelle base de description du projet
+          =====================================================================================================
+        */
+        let chemin_base_systeme_du_projet=''./__bases_de_donnees/bdd_'' + nouvel_id + ''.sqlite'';
+        if((await this.__ig1.is_file( chemin_base_systeme_du_projet ))){
+            /*
+              pourquoi ce fichier existe ?
+            */
+            return({"__xst" : __xer ,"__xme" : ''le fichier la base de donnée du projet existe déjà ['' + this.__ig1.nl2() + '']''});
+        }
+        let chemin=''../rev_'' + nouvel_id;
+        /*
+          on tente de créer le répertoire racine
+        */
+        let reprendre_les_fido=false;
+        let une_erreur=false;
+        /* this.__ig1.ma_trace1( ''chemin='' + chemin ); */
+        if((await this.__ig1.is_dir( chemin ))){
+            this.__ig1.donnees_retournees.__xsi[__xal].push( ''le dossier racine existe déjà, il faudra éventuellement reprendre ses fichiers et dossiers ['' + this.__ig1.nl2() + '']'' );
+            reprendre_les_fido=true;
+        }else{
+            try{
+                /* this.__ig1.ma_trace1(''chemin=''+chemin); */
+                await Deno.mkdir( chemin , {"mode" : 0o777} );
+                this.__ig1.donnees_retournees.__xsi[__xif].push( ''le dossier a été créé du disque ['' + this.__ig1.nl2() + '']'' );
+            }catch(e){
+                return({"__xst" : __xer ,"__xme" : ''Erreur lors de la création du dossier ['' + this.__ig1.nl2( e ) + '']''});
+            }
+        }
+        let chemin_base_modele=''./__bases_de_donnees/bdd_3.sqlite'';
+        if((await this.__ig1.is_file( chemin_base_modele ))){
+            /* this.__ig1.ma_trace1( ''OK'' ); */
+        }else{
+            const currentWorkingDirectory=Deno.cwd();
+            this.__ig1.ma_trace1( ''KOKO'' , currentWorkingDirectory );
+        }
+        /*
+          on crée un clone de la base système du projet 3 qui contiendra tout le projet nnn
+          insérer :
+          le dossier racine qui pointe sur lui même
+          le projet 
+        */
+        try{
+            await Deno.copyFile( chemin_base_modele , chemin_base_systeme_du_projet );
+        }catch(e){
+            this.__ig1.ma_trace1( ''e='' , e );
+            return({"__xst" : __xer ,"__xme" : ''Erreur lors de la création(copie) de la base système ['' + this.__ig1.nl2( e ) + '']''});
+        }
+        let __db_nouvelle=await this.__ig1.ouvrir_bdd( nouvel_id );
+        let criteres_1394={
+             /*  */
+            "c_chi_id_projet" : 3 ,
+            "n_chi_id_projet" : nouvel_id ,
+            "n_chp_nom_projet" : chp_nom_projet
+        };
+        let tt1394=await this.__ig1.sql_iij( 1394 , criteres_1394 , __db_nouvelle );
+        /* this.__ig1.ma_trace1(''tt1394='',tt1394); */
+        if(tt1394.__xst !== __xsu){
+            await __db_nouvelle.close();
+            return({"__xst" : __xer ,"__xme" : ''le numéro de projet n\''a pas pu être changé dans la nouvelle base système ['' + this.__ig1.nl2() + '']''});
+        }
+        await __db_nouvelle.close();
+        let chemin_3=''../rev_3'';
+        let chemin_nouveau=''../rev_'' + nouvel_id;
+        let obj=await this.rcopydir( chemin_3 , chemin_nouveau , this.__ig1.donnees_retournees );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''la copie récursive des fichiers n\''a pas fonctionné ['' + this.__ig1.nl2( e ) + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async page_creer1( mat , d ){
+        /*#
+          page optionnelle si on veut vérifier quelque chose avant de créer un projet
+          dans ce cas, dans le lien de la page, il faudra remplacer :
+               m1(n1(''+this.moi+''),f1(page_creer1()))
+          par :
+          pm1( m1(n1(''+this.moi+''),f1(page_creer1())) )
+        */
+        const nom_du_fichier_db=''bdd_1.sqlite'';
+        const chemin_du_fichier_bdd=''./__programmes/'' + nom_du_fichier_db;
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_reference );
+        let tt1393=await this.__ig1.sql_iij( 1393 , {} , __db1 );
+        if(tt1393.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1393.__xme});
+        }
+        const nouveau_numero_projet=tt1393[__xva][0].T0_chi_id_projet + 1;
+        /* this.__ig1.ma_trace1(''nouveau_numero_projet='',nouveau_numero_projet); */
+        const chemin_base_systeme_du_projet=''./__bases_de_donnees/bdd_'' + nouveau_numero_projet + ''.sqlite'';
+        /* this.__ig1.ma_trace1(''chemin_base_systeme_du_projet='',chemin_base_systeme_du_projet) */
+        try{
+            const stats=await Deno.lstat( chemin_base_systeme_du_projet );
+            if(stats.isFile === true || stats.isDirectory === true || stats.isSymlink === true){
+                return({
+                        "__xst" : __xer ,
+                        "__xme" : ''la base de donnée système "bdd_'' + nouveau_numero_projet + ''" existe donc le projet ne peut être créé. ['' + this.__ig1.nl2() + '']''
+                    });
+            }
+        }catch(e){
+            /*
+              c''est ok, la base système est inexistante
+            */
+        }
+        this.__ig1.donnees_retournees[__xva][''nouveau_numero_projet'']=nouveau_numero_projet;
+        return({"__xst" : __xsu});
+    }
+}','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1018','__televersement1_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1019','parametres1_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1020','parametres1_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0','importer(bibliotheque_spécifiée(Database),provenance("https://deno.land/x/sqlite3/mod.ts"))','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -105,3126 +1736,18 @@ INSERT INTO tbl_sources (  chi_id_source ,  chp_nom_source ,  cht_rev_source ,  
 ('1022','grandeurs1_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1023','grandeurs2_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1024','grandeurs2_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1025','acces2_c.js',NULL,'class acces2{
-    /*
-      ref_liste_ecran=1219;
-      ref_select=;
-      ref_insert=;
-      ref_update=;
-      ref_delete=;
-      pour_sous_liste_uniquement=1;
-    */
-    moi=''acces2'';
-    DUN_DUNE_ELEMENT_GERE=''d\''un accès'';
-    LISTE_DES_ELEMENTS_GERES=''liste des accès'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "sous_liste2" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T0_chi_id_acces" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chp_nom_acces" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_che_actif_acces" : {"nom" : ''actif'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5} ,
-            "T0_chx_groupe_acces" : {"nom" : ''id groupe'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T1_chp_nom_groupe" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chx_metier_acces" : {"nom" : ''id métier'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T2_chp_nom_metier" : {"nom" : ''[n] id métier'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    vv_ecran_liste_boutons_avant='''';
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres[''sous_liste2'']){
-                this.filtres[''sous_liste2''][i]=jso[i]??this.tableau_des_filtres[''sous_liste2''][i].défaut;
-            }
-        }else{
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }
-        /*
-          this.vv_ecran_liste_boutons_avant+=''<div class="yy_svg1 yy__xif" rev_clic1="m1(n1(''+this.moi+''),f1(page_creer1()))" title="création''+this.DUN_DUNE_ELEMENT_GERE +''" >'' + this.__ig1.les_svg.nouveau_document + ''</div>'';
-        */
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-      ===================== utilisé pour afficher une sous liste dans une page modifier ou creer ==================
-    */
-    sous_liste2( mat , d , le_colis1 ){
-        return(this.__ig1.generique_sous_liste2( mat , d , le_colis1 , this.moi ));
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_sous_liste2( mat , d , le_colis1 ){
-        let o1='''';
-        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
-        o1+=obj2.html2;
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
-            let la_methode='''';
-            let contient_une_methode=false;
-            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
-                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
-                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
-                la_methode='''' + methode_sur_click2;
-                contient_une_methode=true;
-            }else{
-                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
-            }
-            let lst='''';
-            for(let i in le_colis1.__xva[''sous_liste2''].__xva){
-                let tup=le_colis1.__xva[''sous_liste2''].__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td style="text-wrap-mode: nowrap;">'';
-                let parametres='''';
-                parametres+=la_methode;
-                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
-                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
-                parametres+='' id2('' + tup.T0_chi_id_acces + '')'';
-                let libelle2='''';
-                libelle2+=''('' + tup.T0_chi_id_acces + '') '';
-                libelle2+=tup.T0_chp_nom_acces ? ( '' , '' + this.__ig1.fi2( tup.T0_chp_nom_acces ) ) : ( '''' );
-                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
-                parametres+='')))'';
-                lst+=''  <div class="yy_b1 yy__2" rev_clic1="'' + parametres + ''">=&gt;</div>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chi_id_acces );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                if(tup.T0_che_actif_acces === 0){
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                /* cas liste2 5.4 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T0_chp_nom_acces ) + ''</span>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 6.2 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_groupe_acces ) + '') '';
-                /* cas liste2 6.4 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T1_chp_nom_groupe ) + ''</span>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 6.2 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_metier_acces ) + '') '';
-                /* cas liste2 6.4 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T2_chp_nom_metier ) + ''</span>'';
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_acces */''<th>id</th>'';
-                o1+=/* combinaison */''<th>actif / nom</th>'';
-                o1+=/* combinaison */''<th>groupe</th>'';
-                o1+=/* combinaison */''<th>métier</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{acces2 as acces2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1026','acces2_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class acces2{
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async sous_liste2( mat , d ){
-        let contexte='''';
-        let nom_de_variable=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''methode_sur_click2'' && mat[i][2] === ''f''){
-                for( let j=i + 1 ; j < l01 ; j=mat[j][12] ){
-                    if(mat[j][1] === ''f1'' && mat[j][2] === ''f''){
-                        for( let k=j + 1 ; k < l01 ; k=mat[k][12] ){
-                            if(mat[k][1] === ''nom_du_contexte'' && mat[k][2] === ''f''){
-                                contexte=''nom_du_contexte'';
-                                for( let l=k + 1 ; l < l01 ; l=mat[l][12] ){
-                                    if(mat[l][1] === ''nom_de_variable'' && mat[l][2] === ''f'' && mat[l][8] === 1 && mat[l + 1][2] === ''c''){
-                                        nom_de_variable=parseInt( mat[l + 1][1] , 10 );
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
-        const __nbMax=40;
-        let __num_page=0;
-        let liste2={};
-        let criteres_xxxx={};
-        criteres_xxxx[''quantitee'']=__nbMax;
-        if(true || contexte === ''nom_du_contexte''){
-            /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
-            liste2=await this.__ig1.generique_sous_liste2( mat , d , 1219 , criteres_xxxx , __nbMax , __db1 );
-        }
-        if(liste2.__xst === __xsu){
-            /* faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
-            /* voir par exemple dossiers1_s.js */
-        }
-        return liste2;
-    }
-    /*
-      =============================================================================================================
-    */
-    async liste1( mat , d ){
-        return(await this.filtre1( mat , d ));
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''acces2'';
-    __ig1=null;
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{acces2 as acces2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1027','autorisations2_c.js',NULL,'class autorisations2{
-    /*
-      ref_liste_ecran=1220;
-      ref_select=;
-      ref_insert=;
-      ref_update=;
-      ref_delete=;
-      pour_sous_liste_uniquement=1;
-    */
-    moi=''autorisations2'';
-    DUN_DUNE_ELEMENT_GERE=''d\''une autorisation'';
-    LISTE_DES_ELEMENTS_GERES=''liste des autorisations'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "sous_liste2" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T2_chp_nom_source" : {"nom" : ''nom source'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T1_chp_nom_acces" : {"nom" : ''nom accès'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chx_source_autorisation" : {"nom" : ''id source'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chx_acces_autorisation" : {"nom" : ''id accès'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_che_pour_sous_liste_autorisation" : {"nom" : ''pour s/liste'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5} ,
-            "T0_chi_id_autorisation" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    vv_ecran_liste_boutons_avant='''';
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres.sous_liste2){
-                this.filtres.sous_liste2[i]=jso[i]??this.tableau_des_filtres.sous_liste2[i].défaut;
-            }
-        }else{
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }
-        /*
-          this.vv_ecran_liste_boutons_avant+=''<div class="yy_svg1 yy__xif" rev_clic1="m1(n1(''+this.moi+''),f1(page_creer1()))" title="création''+this.DUN_DUNE_ELEMENT_GERE +''" >'' + this.__ig1.les_svg.nouveau_document + ''</div>'';
-        */
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-      ===================== utilisé pour afficher une sous liste dans une page modifier ou creer ==================
-    */
-    sous_liste2( mat , d , le_colis1 ){
-        return(this.__ig1.generique_sous_liste2( mat , d , le_colis1 , this.moi ));
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_sous_liste2( mat , d , le_colis1 ){
-        let o1='''';
-        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
-        o1+=obj2.html2;
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
-            let la_methode='''';
-            let contient_une_methode=false;
-            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
-                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
-                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
-                la_methode='''' + methode_sur_click2;
-                contient_une_methode=true;
-            }else{
-                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
-            }
-            let lst='''';
-            for(let i in le_colis1.__xva.sous_liste2.__xva){
-                let tup=le_colis1.__xva.sous_liste2.__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td style="text-wrap-mode: nowrap;">'';
-                let parametres='''';
-                parametres+=la_methode;
-                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
-                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
-                parametres+='' id2('' + tup.T0_chi_id_autorisation + '')'';
-                let libelle2='''';
-                libelle2+=''('' + tup.T0_chi_id_autorisation + '') '';
-                libelle2+=''       / '' + this.__ig1.fi2( tup.T2_chp_nom_source );
-                libelle2+=''       / '' + this.__ig1.fi2( tup.T1_chp_nom_acces );
-                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
-                parametres+='')))'';
-                lst+=''  <div class="yy_b1 yy__2" rev_clic1="'' + parametres + ''">=&gt;</div>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas liste2 4.2 */
-                lst+=this.__ig1.fi2( tup.T0_chi_id_autorisation );
-                lst+=''</td>'';
-                /*
-                */
-                /* combinaison */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 4.1 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_source_autorisation ) + '') '';
-                /* cas liste2 5.1 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T2_chp_nom_source ) + ''</span>'';
-                lst+=''</td>'';
-                /*
-                */
-                /* combinaison */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 4.1 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_acces_autorisation ) + '') '';
-                /* cas liste2 5.1 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T1_chp_nom_acces ) + ''</span>'';
-                lst+=''</td>'';
-                /*
-                */
-                /* cas liste2 3.0 */
-                lst+=''<td style="text-align:center;">'';
-                if(tup.T0_che_pour_sous_liste_autorisation === 0){
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_autorisation */''<th>id</th>'';
-                o1+=/* combinaison */''<th>source</th>'';
-                o1+=/* combinaison */''<th>accès</th>'';
-                o1+=/* che_pour_sous_liste_autorisation */''<th>pour s/liste</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{autorisations2 as autorisations2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1028','autorisations2_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class autorisations2{
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async sous_liste2( mat , d ){
-        let contexte='''';
-        let nom_de_variable=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''methode_sur_click2'' && mat[i][2] === ''f''){
-                for( let j=i + 1 ; j < l01 ; j=mat[j][12] ){
-                    if(mat[j][1] === ''f1'' && mat[j][2] === ''f''){
-                        for( let k=j + 1 ; k < l01 ; k=mat[k][12] ){
-                            if(mat[k][1] === ''nom_du_contexte'' && mat[k][2] === ''f''){
-                                contexte=''nom_du_contexte'';
-                                for( let l=k + 1 ; l < l01 ; l=mat[l][12] ){
-                                    if(mat[l][1] === ''nom_de_variable'' && mat[l][2] === ''f'' && mat[l][8] === 1 && mat[l + 1][2] === ''c''){
-                                        nom_de_variable=parseInt( mat[l + 1][1] , 10 );
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
-        const __nbMax=40;
-        let __num_page=0;
-        let liste2={};
-        let criteres_xxxx={};
-        criteres_xxxx[''quantitee'']=__nbMax;
-        if(true || contexte === ''nom_du_contexte''){
-            /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
-            liste2=await this.__ig1.generique_sous_liste2( mat , d , 1220 , criteres_xxxx , __nbMax , __db1 );
-        }
-        if(liste2.__xst === __xsu){
-            /* faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
-            /* voir par exemple dossiers1_s.js */
-        }
-        return liste2;
-    }
-    /*
-      =============================================================================================================
-    */
-    async liste1( mat , d ){
-        return(await this.filtre1( mat , d ));
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''autorisations2'';
-    __ig1=null;
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{autorisations2 as autorisations2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1029','groupes2_c.js',NULL,'class groupes2{
-    /*
-      ref_liste_ecran=1216;
-      ref_select=;
-      ref_insert=;
-      ref_update=;
-      ref_delete=;
-      pour_sous_liste_uniquement=1;
-    */
-    moi=''groupes2'';
-    DUN_DUNE_ELEMENT_GERE=''d\''un groupe'';
-    LISTE_DES_ELEMENTS_GERES=''liste des groupes'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "sous_liste2" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T0_chi_id_groupe" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chp_nom_groupe" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chx_parent_groupe" : {"nom" : ''id parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T1_chp_nom_groupe" : {"nom" : ''groupe parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres.sous_liste2){
-                this.filtres.sous_liste2[i]=jso[i]??this.tableau_des_filtres.sous_liste2[i].défaut;
-            }
-        }else{
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_sous_liste2( mat , d , le_colis1 ){
-        let o1='''';
-        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
-        o1+=obj2.html2;
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
-            let la_methode='''';
-            let contient_une_methode=false;
-            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
-                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
-                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
-                la_methode='''' + methode_sur_click2;
-                contient_une_methode=true;
-            }else{
-                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
-            }
-            let lst='''';
-            for(let i in le_colis1.__xva.sous_liste2.__xva){
-                let tup=le_colis1.__xva.sous_liste2.__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td style="text-wrap-mode: nowrap;">'';
-                let parametres='''';
-                parametres+=la_methode;
-                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
-                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
-                parametres+='' id2('' + tup.T0_chi_id_groupe + '')'';
-                let libelle2='''';
-                libelle2+=''('' + tup.T0_chi_id_groupe + '') '';
-                libelle2+=tup.T0_chp_nom_groupe ? ( '' , '' + this.__ig1.fi2( tup.T0_chp_nom_groupe ) ) : ( '''' );
-                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
-                parametres+='')))'';
-                lst+=''  <button class="yy_b1 yy__2" rev_clic1="'' + parametres + ''">=&gt;</button>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas liste2 4.2 */
-                lst+=this.__ig1.fi2( tup.T0_chi_id_groupe );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chp_nom_groupe );
-                lst+=''</td>'';
-                /*
-                */
-                /* combinaison */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 4.1 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_parent_groupe ) + '') '';
-                /* cas liste2 5.1 */
-                lst+='' <span class="" style="">'' + this.__ig1.fi2( tup.T1_chp_nom_groupe ) + ''</span>'';
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_groupe */''<th>id</th>'';
-                o1+=/* chp_nom_groupe */''<th>nom</th>'';
-                o1+=/* combinaison */''<th>groupe parent</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{groupes2 as groupes2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1030','groupes2_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class groupes2{
-    /*
-      =========================== extrait =========================================================================
-    */
-    ajoute_criteres_sous_liste2( criteres_xxxx ){
-        criteres_xxxx[''groupe_a_exclure'']=''-1'';
-        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
-            /* on peut sélectionner le groupe admin comme parent */
-            criteres_xxxx[''groupe_a_exclure'']=''0,1'';
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    async sous_liste2( mat , d ){
-        let contexte='''';
-        let nom_de_variable=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''methode_sur_click2'' && mat[i][2] === ''f''){
-                for( let j=i + 1 ; j < l01 ; j=mat[j][12] ){
-                    if(mat[j][1] === ''f1'' && mat[j][2] === ''f''){
-                        for( let k=j + 1 ; k < l01 ; k=mat[k][12] ){
-                            if(mat[k][1] === ''nom_du_contexte'' && mat[k][2] === ''f''){
-                                contexte=''nom_du_contexte'';
-                                for( let l=k + 1 ; l < l01 ; l=mat[l][12] ){
-                                    if(mat[l][1] === ''nom_de_variable'' && mat[l][2] === ''f'' && mat[l][8] === 1 && mat[l + 1][2] === ''c''){
-                                        nom_de_variable=parseInt( mat[l + 1][1] , 10 );
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
-        const __nbMax=40;
-        let __num_page=0;
-        let liste2={};
-        let criteres_xxxx={};
-        criteres_xxxx[''quantitee'']=__nbMax;
-        this.ajoute_criteres_sous_liste2( criteres_xxxx );
-        if(this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
-            for(let i in this.__ig1.donnees_recues.__xva.__complements_sous_liste){
-                criteres_xxxx[i]=this.__ig1.donnees_recues.__xva.__complements_sous_liste[i];
-            }
-        }
-        if(true || contexte === ''nom_du_contexte''){
-            /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
-            liste2=await this.__ig1.generique_sous_liste2( mat , d , 1216 , criteres_xxxx , __nbMax , __db1 );
-        }
-        if(liste2.__xst === __xsu){
-            /* faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
-            /* voir par exemple dossiers1_s.js */
-        }
-        return liste2;
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''groupes2'';
-    __ig1=null;
-    __variables_module={};
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{groupes2 as groupes2};','0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1031','sources3_c.js',NULL,'class sources3{
-    /*
-      ref_liste_ecran=2011;
-      ref_select=2012;
-      ref_insert=;
-      ref_update=;
-      ref_delete=2015;
-    */
-    moi=''sources3'';
-    DUN_DUNE_ELEMENT_GERE=''d\''un source'';
-    LISTE_DES_ELEMENTS_GERES=''liste des sources'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "liste1" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T0_chp_nom_source" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source2" : {"nom" : ''id >'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source3" : {"nom" : ''id <='' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_che_binaire_source" : {"nom" : ''binaire'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5} ,
-            "T0_che_autorisation_globale_source" : {"nom" : ''autorisation globale'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    vv_ecran_liste_boutons_avant='''';
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi + ''_liste1'' );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres[''liste1'']){
-                this.filtres[''liste1''][i]=jso[i]??this.tableau_des_filtres[''liste1''][i].défaut;
-            }
-        }
-        /*
-          this.vv_ecran_liste_boutons_avant+=''<div class="yy_svg1 yy__xif" data-rev_click="m1(n1(''+this.moi+''),f1(page_creer1()))" title="création''+this.DUN_DUNE_ELEMENT_GERE +''" >'' + this.__ig1.les_svg.nouveau_document + ''</div>'';
-        */
-    }
-    /*
-      =============================================================================================================
-    */
-    page_confirmation_supprimer1( mat , d , le_colis1=null ){
-        if(!le_colis1.__xva.hasOwnProperty( ''page_confirmation_supprimer1'' )){
-            return(this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''cet élément n\''a pas été trouvé''} ));
-        }
-        let tup=le_colis1.__xva.page_confirmation_supprimer1.__xva[0];
-        if(tup.T0_chi_id_source === undefined){
-            return({"__xst" : __xer ,"__xme" : "Attention, le champ T0_chi_id_source n''est pas en sortie dans la requête select "});
-        }
-        this.__ig1.afficher_le_titre_des_zones( ''vv_ecran_suppression'' , ''entree_module'' , this.DUN_DUNE_ELEMENT_GERE , tup.T0_chi_id_source , this.moi , ''chi_id_source'' );
-        let o1='''';
-        /*
-          =====================================================================================================
-        */
-        o1+=''      <input type="hidden" id="chi_id_source" value="'' + tup.T0_chi_id_source + ''" />'';
-        /*
-          =====================================================================================================
-        */
-        let cmd='''';
-        cmd+=''liste1('';
-        for(let i in this.tableau_des_filtres[''liste1'']){
-            if(this.filtres[''liste1''][i] !== ''''){
-                cmd+=i + ''(\'''' + this.__ig1.fi2( this.filtres[''liste1''][i] ) + ''\'')'';
-            }
-        }
-        cmd+='')'';
-        let obj2=this.__ig1.__rev1.rev_tm( cmd );
-        let jso=JSON.stringify( obj2.__xva );
-        o1+=''      <input type="hidden" id="__mat_liste_si_ok" value="'' + this.__ig1.fi2( jso ) + ''" />'';
-        document.getElementById( ''vv_ecran_suppression_zone_contenu'' ).innerHTML=o1;
-        this.__ig1.maj_title_htm1( ''suppression '' + this.DUN_DUNE_ELEMENT_GERE );
-        if(this.__ig1.stockage_local[''parametres''][''__deverminage''][''valeur''] > 0){
-            this.__ig1.maj_hash( mat , 0 );
-        }
-        
-        this.__ig1.repositionner_les_boutons_action( ''vv_ecran_suppression_zone_boutons'' );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    filtre1( mat , d , le_colis1=null ){
-        let a=document.getElementById( ''vv_ecran_liste_zone_contenu'' );
-        if(a === null){
-            return(this.liste1( mat , d , le_colis1 ));
-        }
-        let tt=this.zones_liste1( le_colis1 );
-        document.getElementById( ''vv_ecran_liste_zone_contenu'' ).innerHTML=tt.o1;
-        this.vv_ecran_liste_zones_navigation1( le_colis1 , this.vv_ecran_liste_boutons_avant );
-        
-        let lst=document.getElementById( ''vv_filtre1'' ).querySelectorAll( "input" );
-        this.filtres={};
-        for( let i=0 ; i < lst.length ; i++ ){
-            if(lst[i].id){
-                this.filtres[lst[i].id]=lst[i].value;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa === null){
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }else{
-            let jso=JSON.parse( aa );
-            jso[''filtres'']=this.filtres;
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( jso ) );
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    raz_champ_filtre_grandeurs0( mat , d ){
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            this.filtres[''liste1''][mat[i][1]]='''';
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_filtres1( mat , d , le_colis1 ){
-        this.__ig1.__fnt1.zones_filtres0( mat , d , le_colis1 , this , false , ''grandeurs2'' );
-    }
-    /*
-      =============================================================================================================
-    */
-    aller_a_la_page( mat , d , ref_zone=null , num_page=null , est_table_virtuelle=false , de_13='''' ){
-        return(this.__ig1.aller_a_la_page( mat , d , this.moi , ''liste1'' , this.filtres , ref_zone , num_page , est_table_virtuelle , de_13 ));
-    }
-    /*
-      =============================================================================================================
-    */
-    supprimer1( mat , d , le_colis1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    creer1( mat , d , le_colis1 ){
-        /* redirection vers modification */
-        if(le_colis1 && le_colis1.__xva.hasOwnProperty( ''page_modification1'' )){
-            this.page_modification1( mat , d , le_colis1 );
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    liste1( mat , d , le_colis1=null ){
-        if(le_colis1 === null || !le_colis1.__xva.hasOwnProperty( ''liste1'' )){
-            if(le_colis1.__xva.hasOwnProperty( ''__nbEnregs'' )){
-            }else{
-                this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : ''il manque les données pour la liste de '' + this.moi} );
-                this.__ig1.affiche_les_messages();
-                return({"__xst" : __xsu});
-            }
-        }
-        let o1='''';
-        let initialisation_fait=false;
-        let a=document.getElementById( ''vv_titre_de_la_page'' );
-        if(a === null){
-            this.__ig1.initialisation_des_zones( this.moi , ''chi_id_source'' );
-            initialisation_fait=true;
-        }
-        a=document.getElementById( ''vv_titre_de_la_page'' );
-        if(a.innerHTML === this.LISTE_DES_ELEMENTS_GERES && a.getAttribute( ''data-contexte'' ) === this.moi){
-        }else{
-            if(initialisation_fait === false){
-                this.__ig1.initialisation_des_zones( this.moi , ''chi_id_source'' );
-                a=document.getElementById( ''vv_titre_de_la_page'' );
-            }
-            a.innerHTML=this.LISTE_DES_ELEMENTS_GERES;
-            this.__ig1.afficher_les_zones( ''vv_ecran_liste'' );
-        }
-        this.zones_filtres1( mat , d , le_colis1 );
-        this.__ig1.vv_ecran_liste_zones_navigation1( le_colis1 , this.vv_ecran_liste_boutons_avant , ''liste1'' );
-        document.getElementById( ''vv_ecran_liste_zone_contenu'' ).innerHTML=this.zones_liste1( le_colis1 );
-        
-        this.__ig1.maj_hash( mat , 0 );
-        this.__ig1.maj_title_htm1( this.LISTE_DES_ELEMENTS_GERES );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    liste_des_boutons_action1( tup , le_colis1 ){
-        let lst='''';
-        lst+=''<div style="display:inline-flex;">'';
-        lst+=''<div class="yy_svg1 yy__2" data-rev_click="pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_source('' + tup.T0_chi_id_source + '')))))">'' + this.__ig1.les_svg.poubelle + ''</div>'';
-        /*
-          lst+=''<div class="yy_svg1 yy__3" data-rev_click="pm1(m1(n1(''+this.moi+''),f1(page_modification1(chi_id_source('' + tup.T0_chi_id_source + '')))))">''+this.__ig1.les_svg.editer+''</div>'';
-        */
-        /*
-          lst+=''<div class="yy_svg1 yy__4" data-rev_click="pm1(m1(n1(''+this.moi+''),f1(page_duplication1(chi_id_source('' + tup.T0_chi_id_source + '')))))">''+this.__ig1.les_svg.dupliquer+''</div>'';
-        */
-        lst+=''</div>'';
-        return lst;
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_liste1( le_colis1 ){
-        let o1='''';
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''liste1'' )){
-            let lst='''';
-            for(let i in le_colis1.__xva[''liste1''].__xva){
-                let tup=le_colis1.__xva[''liste1''].__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td>'';
-                lst+=this.liste_des_boutons_action1( tup , le_colis1 );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=''<span data-chi_id_source="'' + this.__ig1.fi2( tup.T0_chi_id_source ) + ''">'' + this.__ig1.fi2( tup.T0_chi_id_source ) + ''</span>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas 3.4 */
-                lst+=this.__ig1.fi2( tup.T0_chp_nom_source );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas 5 */
-                if(tup.T0_che_binaire_source === 0){
-                    lst+=''<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="max-width:24em;overflow:hidden;">'';
-                /* cas 1 */
-                lst+=this.__ig1.fi2( tup.T0_cht_commentaire_source ).substr( 0 , 200 );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas 5 */
-                if(tup.T0_che_autorisation_globale_source === 0){
-                    lst+=''<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_source */''<th>id</th>'';
-                o1+=/* chp_nom_source */''<th>nom</th>'';
-                o1+=/* che_binaire_source */''<th>binaire</th>'';
-                o1+=/* cht_commentaire_source */''<th>commentaire</th>'';
-                o1+=/* che_autorisation_globale_source */''<th>autorisation globale</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        return o1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{sources3 as sources3};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1032','sources3_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class sources3{
-    /*
-      =============================================================================================================
-    */
-    async test_avant_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_apres_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async supprimer1( mat , d ){
-        let nom_formulaire=this.__ig1.donnees_recues.__xva[''__co1''];
-        let form=this.__ig1.donnees_recues.__xva[''__fo1''][nom_formulaire];
-        /*  */
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_2012={
-             /*  */
-            "T0_chi_id_source" : form.chi_id_source
-        };
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , criteres_2012 , __db1 );
-        if(tt2012.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2012.__xme});
-        }
-        /*  */
-        let tas=await this.test_avant_supprimer( mat , d , form , tt2012.__xva[0] , __db1 );
-        if(tas.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tas.__xme});
-        }
-        let criteres_2015={
-             /*  */
-            "chi_id_source" : form.chi_id_source
-        };
-        let tt2015=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        DELETE FROM b1.tbl_sources
-        WHERE `chi_id_source` = :chi_id_source ;
-        */
-        /*sql_inclure_fin*/ 2015 , criteres_2015 , __db1 );
-        /*  */
-        if(tt2015.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2015.__xme});
-        }
-        let __aavc=await this.actions_apres_supprimer( mat , d , form , tt2012.__xva[0] , __db1 );
-        if(__aavc.__xst === __xer){
-            return({"__xst" : __xer ,"__xme" : __aavc.__xme});
-        }
-        /*  */
-        if(form.__mat_liste_si_ok !== ''''){
-            let mat1=JSON.parse( form.__mat_liste_si_ok );
-            await this.filtre1( mat1 , 1 , __db1 );
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async page_confirmation_supprimer1( mat , d ){
-        let chi_id_source=0;
-        const l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_source'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chi_id_source=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_source === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let critere_2012={"T0_chi_id_source" : chi_id_source};
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , critere_2012 , __db1 );
-        this.__ig1.donnees_retournees.__xva[''page_confirmation_supprimer1'']=tt2012;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async filtre1( mat , d , __db1=null ){
-        const l01=mat.length;
-        let option_de_13='''';
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''de_13'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                option_de_13=''de_13('' + mat[i + 1][1] + '')'';
-            }
-        }
-        const __nbMax=40;
-        let __num_page=0;
-        const formulaire=this.__ig1.__fnt1.debut_filtre1( mat , d , ''liste1'' );
-        if(!formulaire.hasOwnProperty( ''__num_page'' ) || !this.__ig1.est_num( formulaire.__num_page )){
-            __num_page=0;
-        }else{
-            __num_page=parseInt( formulaire.__num_page , 10 );
-        }
-        let __debut=__num_page * __nbMax;
-        let criteres_2011={
-             /*  */
-            "quantitee" : __nbMax ,
-            "debut" : __debut
-        };
-        for(let i in formulaire){
-            if(i !== ''__num_page''){
-                criteres_2011[i]=formulaire[i];
-            }
-        }
-        if(this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
-            for(let i in this.__ig1.donnees_recues.__xva.__complements_sous_liste){
-                criteres_2011[i]=this.__ig1.donnees_recues.__xva.__complements_sous_liste[i];
-            }
-        }
-        if(__db1 === null){
-            __db1=await this.__ig1.ouvrir_bdd( 1 );
-        }
-        let tt2011=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`che_binaire_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source`
-         FROM b1.tbl_sources T0
-        WHERE (`T0`.`chp_nom_source` LIKE :T0_chp_nom_source
-           AND `T0`.`chi_id_source` = :T0_chi_id_source
-           AND `T0`.`chi_id_source` > :T0_chi_id_source2
-           AND `T0`.`chi_id_source` <= :T0_chi_id_source3
-           AND `T0`.`che_binaire_source` = :T0_che_binaire_source
-           AND `T0`.`che_autorisation_globale_source` = :T0_che_autorisation_globale_source
-           AND `T0`.`che_pour_util_source` IN (:T0_che_pour_util_source)) 
-        ORDER BY `T0`.`chi_id_source` DESC  
-        LIMIT :quantitee OFFSET :debut 
-        ;
-        */
-        /*sql_inclure_fin*/ 2011 , criteres_2011 , __db1 );
-        if(tt2011.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2011.__xme});
-        }
-        if(tt2011.__xst === __xsu && tt2011.__xva.length === 0 && __debut > 0){
-            /*
-              si la liste est vide et que la page en cours est > 0 alors on essaie à partir de la page 0
-            */
-            __debut=0;
-            __num_page=0;
-            criteres_2011[''debut'']=__debut;
-            tt2011=await this.__ig1.sql_iij(
-            /*sql_inclure_deb*/ /*#
-            SELECT 
-            `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`che_binaire_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source`
-             FROM b1.tbl_sources T0
-            WHERE (`T0`.`chp_nom_source` LIKE :T0_chp_nom_source
-               AND `T0`.`chi_id_source` = :T0_chi_id_source
-               AND `T0`.`chi_id_source` > :T0_chi_id_source2
-               AND `T0`.`chi_id_source` <= :T0_chi_id_source3
-               AND `T0`.`che_binaire_source` = :T0_che_binaire_source
-               AND `T0`.`che_autorisation_globale_source` = :T0_che_autorisation_globale_source
-               AND `T0`.`che_pour_util_source` IN (:T0_che_pour_util_source)) 
-            ORDER BY `T0`.`chi_id_source` DESC  
-            LIMIT :quantitee OFFSET :debut 
-            ;
-            */
-            /*sql_inclure_fin*/ 2011 , criteres_2011 , __db1 );
-        }
-        this.__ig1.donnees_retournees.__xva[''__nbMax'']=__nbMax;
-        this.__ig1.donnees_retournees.__xva[''__debut'']=__debut;
-        this.__ig1.donnees_retournees.__xva[''__num_page'']=__num_page;
-        this.__ig1.donnees_retournees.__xac=''pm1(m1(n1('' + this.moi + ''),f1(liste1('' + option_de_13;
-        for(let i in formulaire){
-            this.__ig1.donnees_retournees[__xac]+=this.__ig1.__fnt1.critere_liste( formulaire , i );
-        }
-        this.__ig1.donnees_retournees.__xac+=''))))'';
-        this.__ig1.donnees_retournees.__xva[''liste1'']=tt2011;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async liste1( mat , d ){
-        return(await this.filtre1( mat , d ));
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''sources3'';
-    __ig1=null;
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{sources3 as sources3};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1033','sources4_c.js',NULL,'class sources4{
-    /*
-      ref_liste_ecran=2011;
-      ref_select=;
-      ref_insert=;
-      ref_update=;
-      ref_delete=;
-      pour_sous_liste_uniquement=1;
-    */
-    moi=''sources4'';
-    DUN_DUNE_ELEMENT_GERE=''d\''un source'';
-    LISTE_DES_ELEMENTS_GERES=''liste des sources'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "sous_liste2" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T0_chp_nom_source" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source2" : {"nom" : ''id >'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chi_id_source3" : {"nom" : ''id <='' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_che_binaire_source" : {"nom" : ''binaire'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5} ,
-            "T0_che_autorisation_globale_source" : {"nom" : ''autorisation globale'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false ,"genre" : 5}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    vv_ecran_liste_boutons_avant='''';
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres[''sous_liste2'']){
-                this.filtres[''sous_liste2''][i]=jso[i]??this.tableau_des_filtres[''sous_liste2''][i].défaut;
-            }
-        }else{
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }
-        /*
-          this.vv_ecran_liste_boutons_avant+=''<div class="yy_svg1 yy__xif" data-rev_click="m1(n1(''+this.moi+''),f1(page_creer1()))" title="création''+this.DUN_DUNE_ELEMENT_GERE +''" >'' + this.__ig1.les_svg.nouveau_document + ''</div>'';
-        */
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_sous_liste2( mat , d , le_colis1 ){
-        let o1='''';
-        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
-        o1+=obj2.html2;
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
-            let la_methode='''';
-            let contient_une_methode=false;
-            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
-                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
-                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
-                la_methode='''' + methode_sur_click2;
-                contient_une_methode=true;
-            }else{
-                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
-            }
-            let lst='''';
-            for(let i in le_colis1.__xva[''sous_liste2''].__xva){
-                let tup=le_colis1.__xva[''sous_liste2''].__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td style="text-wrap-mode: nowrap;">'';
-                let parametres='''';
-                parametres+=la_methode;
-                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
-                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
-                parametres+='' id2('' + tup.T0_chi_id_source + '')'';
-                let libelle2='''';
-                libelle2+=''('' + tup.T0_chi_id_source + '') '';
-                libelle2+=tup.T0_chp_nom_source ? ( '' , '' + this.__ig1.fi2( tup.T0_chp_nom_source ) ) : ( '''' );
-                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
-                parametres+='')))'';
-                lst+=''  <div class="yy_b1 yy__2" data-rev_click="'' + parametres + ''">=&gt;</div>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chi_id_source );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chp_nom_source );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                if(tup.T0_che_binaire_source === 0){
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="max-width:24em;overflow:hidden;">'';
-                lst+=this.__ig1.fi2( tup.T0_cht_commentaire_source ).substr( 0 , 200 );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                if(tup.T0_che_autorisation_globale_source === 0){
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_rouge1 + ''</div>'';
-                }else{
-                    lst+=''<div style="height:var(--t_police);width:var(--t_police);margin:0 auto;display:inline-block;">'' + this.__ig1.les_svg.rond_vert1 + ''</div>'';
-                }
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_source */''<th>id</th>'';
-                o1+=/* chp_nom_source */''<th>nom</th>'';
-                o1+=/* che_binaire_source */''<th>binaire</th>'';
-                o1+=/* cht_commentaire_source */''<th>commentaire</th>'';
-                o1+=/* che_autorisation_globale_source */''<th>autorisation globale</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{sources4 as sources4};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1034','sources4_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class sources4{
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_apres_page_modifications( mat , d , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async tests_et_actions_apres_modifier( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_et_tests_avant_modifier( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async test_avant_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async actions_apres_supprimer( mat , d , form , __xva_avant , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async tests_avant_creer( mat , d , form , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async action_apres_creer( mat , d , nouvel_id , form , __db1 ){
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async page_voir1( mat , d ){
-        let chi_id_source=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_source''
-                   && mat[i][2] === ''f''
-                   && mat[i][8] === 1
-                   && mat[i + 1][2] === ''c''
-                   && mat[i + 1][4] === 0
-            ){
-                chi_id_source=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_source === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let critere_2012={"T0_chi_id_source" : chi_id_source};
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , critere_2012 , __db1 );
-        this.__ig1.donnees_retournees[__xva][''page_voir1'']=tt2012;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async supprimer1( mat , d ){
-        let nom_formulaire=this.__ig1.donnees_recues[__xva][''__co1''];
-        let form=this.__ig1.donnees_recues[__xva][''__fo1''][nom_formulaire];
-        /*  */
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_2012={
-             /*  */
-            "T0_chi_id_source" : form[''chi_id_source'']
-        };
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , criteres_2012 , __db1 );
-        if(tt2012.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2012.__xme});
-        }
-        /*  */
-        let tas=await this.test_avant_supprimer( mat , d , form , tt2012[__xva][0] , __db1 );
-        if(tas.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tas.__xme});
-        }
-        let criteres_2015={
-             /*  */
-            "chi_id_source" : form[''chi_id_source'']
-        };
-        let tt2015=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        DELETE FROM b1.tbl_sources
-        WHERE `chi_id_source` = :chi_id_source ;
-        */
-        /*sql_inclure_fin*/ 2015 , criteres_2015 , __db1 );
-        /*  */
-        if(tt2015.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2015.__xme});
-        }
-        let aac=await this.actions_apres_supprimer( mat , d , form , tt2012[__xva][0] , __db1 );
-        if(aac.__xst === __xer){
-            return({"__xst" : __xer ,"__xme" : aac.__xme});
-        }
-        /*  */
-        if(form[''__mat_liste_si_ok''] !== ''''){
-            let mat1=JSON.parse( form[''__mat_liste_si_ok''] );
-            await this.filtre1( mat1 , 1 , __db1 );
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async page_confirmation_supprimer1( mat , d ){
-        let chi_id_source=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_source''
-                   && mat[i][2] === ''f''
-                   && mat[i][8] === 1
-                   && mat[i + 1][2] === ''c''
-                   && mat[i + 1][4] === 0
-            ){
-                chi_id_source=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_source === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let critere_2012={"T0_chi_id_source" : chi_id_source};
-        let tt2012=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source` , `T0`.`che_pour_util_source`
-         FROM b1.tbl_sources T0
-        WHERE `T0`.`chi_id_source` = :T0_chi_id_source
-        ;
-        */
-        /*sql_inclure_fin*/ 2012 , critere_2012 , __db1 );
-        this.__ig1.donnees_retournees[__xva][''page_confirmation_supprimer1'']=tt2012;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async filtre1( mat , d , __db1=null ){
-        let l01=mat.length;
-        let option_de_13='''';
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''de_13'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                option_de_13=''de_13('' + mat[i + 1][1] + '')'';
-            }
-        }
-        const __nbMax=40;
-        let __num_page=0;
-        let formulaire=this.__ig1.__fnt1.debut_filtre1( mat , d , this.fonction_liste );
-        if(!formulaire.hasOwnProperty( ''__num_page'' ) || !this.__ig1.est_num( formulaire.__num_page )){
-            __num_page=0;
-        }else{
-            __num_page=parseInt( formulaire.__num_page , 10 );
-        }
-        let __debut=__num_page * __nbMax;
-        let criteres_2011={
-             /*  */
-            "quantitee" : __nbMax ,
-            "debut" : __debut
-        };
-        for(let i in formulaire){
-            if(i !== ''__num_page''){
-                criteres_2011[i]=formulaire[i];
-            }
-        }
-        if(this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
-            for(let i in this.__ig1.donnees_recues.__xva.__complements_sous_liste){
-                criteres_2011[i]=this.__ig1.donnees_recues.__xva.__complements_sous_liste[i];
-            }
-        }
-        if(__db1 === null){
-            __db1=await this.__ig1.ouvrir_bdd( 1 );
-        }
-        let tt2011=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`che_binaire_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source`
-         FROM b1.tbl_sources T0
-        WHERE (`T0`.`chp_nom_source` LIKE :T0_chp_nom_source
-           AND `T0`.`chi_id_source` = :T0_chi_id_source
-           AND `T0`.`chi_id_source` > :T0_chi_id_source2
-           AND `T0`.`chi_id_source` <= :T0_chi_id_source3
-           AND `T0`.`che_binaire_source` = :T0_che_binaire_source
-           AND `T0`.`che_autorisation_globale_source` = :T0_che_autorisation_globale_source
-           AND `T0`.`che_pour_util_source` IN (:T0_che_pour_util_source)) 
-        ORDER BY `T0`.`chi_id_source` DESC  
-        LIMIT :quantitee OFFSET :debut 
-        ;
-        */
-        /*sql_inclure_fin*/ 2011 , criteres_2011 , __db1 );
-        if(tt2011.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt2011.__xme});
-        }
-        if(tt2011.__xst === __xsu && tt2011.__xva.length === 0 && __debut > 0){
-            /*
-              si la liste est vide et que la page en cours est > 0 alors on essaie à partir de la page 0
-            */
-            __debut=0;
-            __num_page=0;
-            criteres_2011[''debut'']=__debut;
-            tt2011=await this.__ig1.sql_iij(
-            /*sql_inclure_deb*/ /*#
-            SELECT 
-            `T0`.`chi_id_source` , `T0`.`chp_nom_source` , `T0`.`che_binaire_source` , `T0`.`cht_commentaire_source` , `T0`.`che_autorisation_globale_source`
-             FROM b1.tbl_sources T0
-            WHERE (`T0`.`chp_nom_source` LIKE :T0_chp_nom_source
-               AND `T0`.`chi_id_source` = :T0_chi_id_source
-               AND `T0`.`chi_id_source` > :T0_chi_id_source2
-               AND `T0`.`chi_id_source` <= :T0_chi_id_source3
-               AND `T0`.`che_binaire_source` = :T0_che_binaire_source
-               AND `T0`.`che_autorisation_globale_source` = :T0_che_autorisation_globale_source
-               AND `T0`.`che_pour_util_source` IN (:T0_che_pour_util_source)) 
-            ORDER BY `T0`.`chi_id_source` DESC  
-            LIMIT :quantitee OFFSET :debut 
-            ;
-            */
-            /*sql_inclure_fin*/ 2011 , criteres_2011 , __db1 );
-        }
-        this.__ig1.donnees_retournees.__xva[''__nbMax'']=__nbMax;
-        this.__ig1.donnees_retournees[__xva][''__debut'']=__debut;
-        this.__ig1.donnees_retournees[__xva][''__num_page'']=__num_page;
-        this.__ig1.donnees_retournees[__xac]=''pm1(m1(n1('' + this.moi + ''),f1('' + this.fonction_liste + ''('' + option_de_13;
-        for(let i in formulaire){
-            this.__ig1.donnees_retournees[__xac]+=this.__ig1.__fnt1.critere_liste( formulaire , i );
-        }
-        this.__ig1.donnees_retournees[__xac]+=''))))'';
-        this.__ig1.donnees_retournees[__xva][this.fonction_liste]=tt2011;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async sous_liste2( mat , d ){
-        const __nbMax=40;
-        let criteres_2011={};
-        criteres_2011[''quantitee'']=__nbMax;
-        /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let liste2=await this.__ig1.generique_sous_liste2( mat , d , 2011 , criteres_2011 , __nbMax , __db1 );
-        if(liste2.__xst === __xsu){
-            /* faire éventuellement faire quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
-            /* voir par exemple dossiers1_s.js */
-        }
-        return liste2;
-    }
-    /*
-      =============================================================================================================
-    */
-    async liste1( mat , d ){
-        this.fonction_liste=''liste1'';
-        await this.filtre1( mat , d );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''sources4'';
-    __ig1=null;
-    fonction_liste=''liste1'';
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{sources4 as sources4};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1035','__televersement2_c.js',NULL,'"use strict";
-/* CLIENT */
-const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-class __televersement2{
-    moi=''__televersement2'';
-    #les_morceaux_televerses=[];
-    #le_colis={};
-    /*
-      un fichier est découpé en morceaux
-      chaque morceau contient la caractéristique du fichier concerné
-      car il peut y avoir plusieurs fichiers à télécharger
-      #les_morceaux_a_televerser contient tous les morceaux
-    */
-    #les_morceaux_a_televerser=[];
-    /*
-      en réalité 802 736 280  : c''est le plus gros fichier que j''ai essayé de télécharger
-      ici on met 900 000 000
-    */
-    #poids_max_televersement=900e6;
-    /*
-      cette taille de 10 000 000 octets ( 10 millions ) est
-      un bon compromis entre la vitesse de téléchargement et la capacité
-      du navigateur
-      Pour les tests, je le mets à 10e3 ( 10 ko )
-    */
-    #taille_du_morceau_pour_televersement=10e6;
-    /* 10e6; */
-    /*
-      entre chaque envoi de paquet on attend 20 ms
-      pour mes tests, je mets 200
-      mettre une valeur plus basse a peu d''intérêt
-    */
-    #duree_d_attente_televersement=20;
-    #televersement_en_cours=false;
-    #parametres_televersement='''';
-    date_de_reference_televersement='''';
-    plusieurs_fichiers_possibles=1;
-    __variables_module={};
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        import( ''/f0?n0=_tri_arbre1_c.js&__version='' + this.__ig1.__version ).then( ( m ) => {
-                this.__variables_module[''_tri_arbre1'']=new m[''_tri_arbre1'']( this );
-        } );
-    }
-    /*
-      =============================================================================================================
-    */
-    modifier1( mat , d ){
-        this.__ig1.executer1( location.hash.substr( 1 ) );
-        this.__ig1.fermer_la_sous_fenetre();
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    enregister_l_ordre_des_televersements1( mat , d ){
-        let recharger_la_page_courante=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
-            if(mat[i][1] === ''recharger_la_page_courante'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                recharger_la_page_courante=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(recharger_la_page_courante === 1){
-            this.__ig1.executer1( location.hash.substr( 1 ) );
-        }
-        this.__ig1.fermer_la_sous_fenetre();
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    enregistrer_l_ordre_des_televersements_du_bouton1( evenement , reference_arbre ){
-        let tableau_des_ordre=[];
-        let ordre=1;
-        for(let i in reference_arbre.arbre){
-            tableau_des_ordre.push( [parseInt( reference_arbre.arbre[i].attributs.id , 10 ),ordre++] );
-        }
-        /* let id_original=reference_arbre.reference_zone_triable.getAttribute( ''data-id_original_pour_tri'' ); */
-        /* let le_json=JSON.stringify( reference_arbre.arbre ); */
-        /* let le_html=document.getElementById( id_original ).innerHTML; */
-        let obj={
-             /*  */
-            "__xac" : ''pm1(m1(n1('' + this.moi + ''),f1(enregister_l_ordre_des_televersements1(recharger_la_page_courante(1)))))'' ,
-            "__xva" : {"tableau_des_ordre" : tableau_des_ordre}
-        };
-        this.__ig1.envoyer_un_colis_au_worker( obj );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    afficher_la_boite_de_tri(){
-        let options={
-            "hauteur_max_en_vh" : /* entre 20 et 80 */60 ,
-            "largeur_max" : /* ''calc(100% - 50px)'', */''400px'' ,
-            "afficher_le_bouton_supprimer" : 0 ,
-            "class_du_bouton_supprimer" : ''yy_b1 yy__0'' ,
-            "arborescent" : 0 ,
-            "class_du_bouton_deplacer" : ''yy_b1'' ,
-            "boutons_du_menu" : [] ,
-            "class_du_bouton_menu" : ''yy_b1'' ,
-            "class_du_bouton_replier" : ''yy_b1 yy__2''
-        };
-        options.boutons_du_menu.push( {"libelle" : ''💾 enregistrer cet ordre'' ,"fonction" : this.enregistrer_l_ordre_des_televersements_du_bouton1.bind( this )} );
-        options[''afficher_le_bouton_editer'']=0;
-        options[''class_du_bouton_editer'']=''yy_b1 yy__xif'';
-        this.__variables_module[''_tri_arbre1''][''construire_arbre'']( ''trier_les_televersements'' , options );
-    }
-    /*
-      =============================================================================================================
-    */
-    recupere_les_fichiers_televersements_pour_tri1( mat , d , le_colis1 ){
-        if(le_colis1.__xva.length > 0){
-            let che_id_element_televersement=0;
-            let che_bdd_televersement=0;
-            let chp_nom_table_televersement='''';
-            let chp_champ_cle_televersement='''';
-            let l01=mat.length;
-            for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-                if(mat[i][2] === ''f'' && ''che_id_element_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                    che_id_element_televersement=parseInt( mat[i + 1][1] , 10 );
-                }else if(mat[i][2] === ''f'' && ''che_bdd_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                    che_bdd_televersement=parseInt( mat[i + 1][1] , 10 );
-                }else if(mat[i][2] === ''f'' && ''chp_nom_table_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                    chp_nom_table_televersement=mat[i + 1][1];
-                }else if(mat[i][2] === ''f'' && ''chp_champ_cle_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                    chp_champ_cle_televersement=mat[i + 1][1];
-                }
-            }
-            let o1='''';
-            o1+=''<h1>tri des téléversements</h1>'';
-            o1+=''<input type="hidden" id="che_id_element_televersement" value="'' + che_id_element_televersement + ''" />'';
-            o1+=''<input type="hidden" id="che_bdd_televersement" value="'' + che_bdd_televersement + ''" />'';
-            o1+=''<input type="hidden" id="chp_nom_table_televersement" value="'' + chp_nom_table_televersement + ''" />'';
-            o1+=''<input type="hidden" id="chp_champ_cle_televersement" value="'' + chp_champ_cle_televersement + ''" />'';
-            o1+=''<ul id="trier_les_televersements">'';
-            for(let i in le_colis1.__xva){
-                o1+=''<li id="'' + le_colis1.__xva[i].T0_chi_id_televersement + ''">'';
-                o1+=this.__ig1.fi2( le_colis1.__xva[i].T0_chp_nom_original_televersement );
-                o1+=''</li>'';
-            }
-            o1+=''</ul>'';
-            this.__ig1.affiche_sous_fenetre1( o1 );
-            /* on se donne un peu de temps pour charger _tri_arbre1 */
-            setTimeout( this.afficher_la_boite_de_tri.bind( this ) , 250 , {} );
-            return({"__xst" : __xsu});
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    enregistrer_televersement_standard1( mat , d ){
-        let recharger_la_page_courante=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
-            if(mat[i][1] === ''recharger_la_page_courante'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                recharger_la_page_courante=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(recharger_la_page_courante === 1){
-            this.__ig1.executer1( location.hash.substr( 1 ) );
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    televerser2(){
-        /*
-          exemple pris de :        
-          https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Sending_forms_through_JavaScript 
-        */
-        if(this.#les_morceaux_a_televerser.length > 0){
-            let tt=this.#les_morceaux_a_televerser.splice( 0 , 1 );
-            tt=tt[0];
-            /* console.log(tt); */
-            this.#les_morceaux_televerses.push( {
-                    "nombre_de_morceaux" : tt.__xva.nombre_de_morceaux ,
-                    "numero_morceau_de_fichier" : tt.__xva.numero_morceau_de_fichier ,
-                    "nom_du_fichier" : tt.__xva.nom_du_fichier ,
-                    "nom_original" : tt.__xva.nom_original ,
-                    "poids_du_fichier" : tt.__xva.poids_du_fichier ,
-                    "type_mime_detecte_par_navigateur" : tt.__xva.type_mime_detecte_par_navigateur
-                } );
-            try{
-                let header_post={
-                    "Content-Type" : ''application/octet-stream'' ,
-                    "x-nom_original" : encodeURIComponent( tt.__xva.nom_original ) ,
-                    "x-nom_du_fichier" : encodeURIComponent( tt.__xva.nom_du_fichier ) ,
-                    "x-_CA_" : encodeURIComponent( tt.__xva._CA_ ) ,
-                    "x-chi_id_utilisateur" : encodeURIComponent( tt.__xva.chi_id_utilisateur ) ,
-                    "x-chi_id_acces" : encodeURIComponent( tt.__xva.chi_id_acces ) ,
-                    "x-chi_id_projet" : encodeURIComponent( tt.__xva.chi_id_projet ) ,
-                    "x-numero_morceau_de_fichier" : encodeURIComponent( tt.__xva.numero_morceau_de_fichier ) ,
-                    "x-nombre_de_morceaux" : encodeURIComponent( tt.__xva.nombre_de_morceaux ) ,
-                    "x-__deverminage" : encodeURIComponent( tt.__xva.__deverminage ) ,
-                    "x-date_de_reference_televersement" : this.date_de_reference_televersement ,
-                    "x-type_mime_detecte_par_navigateur" : encodeURIComponent( tt.__xva.type_mime_detecte_par_navigateur )
-                };
-                const response=fetch( ''http://'' + this.__ig1.__le_serveur + '':'' + this.__ig1.__le_port + ''/'' , {
-                    "method" : ''POST'' ,
-                    "headers" : header_post ,
-                     /*
-                      on envoie des données binaires brutes
-                     */
-                    "body" : tt.__xva.fichier_binaire
-                } ).then( ( response ) => {
-                    tt=null;
-                    const reader=response.body.getReader();
-                    /*
-                      When no more data needs to be consumed, close the stream
-                      Enqueue the next data chunk into our target stream
-                    */
-                    return(new ReadableStream( {
-                             start( controller ){
-                                return(pump());
-                                function pump(){
-                                    return(reader.read().then( ( { done  , value } ) => {
-                                            if(done){
-                                                controller.close();
-                                                return;
-                                            }
-                                            controller.enqueue( value );
-                                            return(pump());
-                                    } ));
-                                }
-                            } 
-                        
-                        } ));
-            } ).then( ( stream ) => {
-                    return(new Response( stream ));
-            } ).then( ( response ) => {
-                    return(response.blob());
-            } ).then( ( blob ) => {
-                    (blob.text()).then( ( val ) => {
-                            if(val.substr( 0 , 19 ) === ''erreur_dans_serveur''){
-                                console.error( ''val='' , val );
-                                let temporaire1=this.__ig1.__rev1.rev_tm( val );
-                                if(temporaire1.__xst === __xsu){
-                                    let l01=temporaire1.__xva.length;
-                                    let message='''';
-                                    for( let i=1 ; i < l01 ; i=temporaire1.__xva[i][12] ){
-                                        if(temporaire1.__xva[i][1] === ''erreur_dans_serveur'' && temporaire1.__xva[i][2] === ''f''){
-                                            for( let j=i + 1 ; j < l01 ; j=temporaire1.__xva[j][12] ){
-                                                if(temporaire1.__xva[j][1] === ''message''
-                                                       && temporaire1.__xva[j][2] === ''f''
-                                                       && temporaire1.__xva[j][8] === 1
-                                                       && temporaire1.__xva[j + 1][2] === ''c''
-                                                ){
-                                                    message=temporaire1.__xva[j + 1][1];
-                                                }
-                                            }
-                                        }
-                                    }
-                                    this.#televersement_en_cours=false;
-                                    this.__ig1.fermer_la_sous_fenetre();
-                                    if(message !== ''''){
-                                        this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : message} );
-                                    }else{
-                                        this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : ''il y a eu une erreur lors du téléversement''} );
-                                    }
-                                    this.__ig1.affiche_les_messages();
-                                }
-                                return;
-                            }else if(val.substr( 0 , 15 ) === ''ok_dans_serveur''){
-                                let tt=this.__ig1.__rev1.rev_tm( val );
-                                if(tt.__xst === __xsu){
-                                    let l01=tt.__xva.length;
-                                    let nom_du_fichier='''';
-                                    let numero_morceau_de_fichier=0;
-                                    let nombre_de_morceaux=0;
-                                    let repertoire_fichier1='''';
-                                    let nom_fichier_sur_disque1='''';
-                                    for( let i=1 ; i < l01 ; i=tt.__xva[i][12] ){
-                                        if(tt.__xva[i][1] === ''ok_dans_serveur'' && tt.__xva[i][2] === ''f''){
-                                            for( let j=i + 1 ; j < l01 ; j=tt.__xva[j][12] ){
-                                                if(tt.__xva[j][1] === ''nom_du_fichier'' && tt.__xva[j][2] === ''f'' && tt.__xva[j][8] === 1 && tt.__xva[j + 1][2] === ''c''){
-                                                    nom_du_fichier=tt.__xva[j + 1][1];
-                                                }else if(tt.__xva[j][1] === ''numero_morceau_de_fichier''
-                                                       && tt.__xva[j][2] === ''f''
-                                                       && tt.__xva[j][8] === 1
-                                                       && tt.__xva[j + 1][2] === ''c''
-                                                ){
-                                                    numero_morceau_de_fichier=parseInt( tt.__xva[j + 1][1] , 10 );
-                                                }else if(tt.__xva[j][1] === ''nombre_de_morceaux'' && tt.__xva[j][2] === ''f'' && tt.__xva[j][8] === 1 && tt.__xva[j + 1][2] === ''c''){
-                                                    nombre_de_morceaux=parseInt( tt.__xva[j + 1][1] , 10 );
-                                                }else if(tt.__xva[j][1] === ''repertoire_fichier1'' && tt.__xva[j][2] === ''f'' && tt.__xva[j][8] === 1 && tt.__xva[j + 1][2] === ''c''){
-                                                    repertoire_fichier1=tt.__xva[j + 1][1];
-                                                    this.#les_morceaux_televerses[this.#les_morceaux_televerses.length - 1][''repertoire_fichier1'']=repertoire_fichier1;
-                                                }else if(tt.__xva[j][1] === ''nom_fichier_sur_disque1''
-                                                       && tt.__xva[j][2] === ''f''
-                                                       && tt.__xva[j][8] === 1
-                                                       && tt.__xva[j + 1][2] === ''c''
-                                                ){
-                                                    nom_fichier_sur_disque1=tt.__xva[j + 1][1];
-                                                    this.#les_morceaux_televerses[this.#les_morceaux_televerses.length - 1][''nom_fichier_sur_disque1'']=nom_fichier_sur_disque1;
-                                                }
-                                            }
-                                        }
-                                    }
-                                    if(nombre_de_morceaux > 0 && numero_morceau_de_fichier > 0 && nom_du_fichier !== ''''){
-                                        let pourcent=parseInt( (10 * 100 * numero_morceau_de_fichier) / nombre_de_morceaux , 10 ) / 10;
-                                        if(pourcent === 100){
-                                            console.log( "%c pourcent=" + pourcent , ''background:lightgreen;'' );
-                                        }else{
-                                            /* console.log("%c pourcent="+pourcent , ''background:lightblue;''); */
-                                        }
-                                        try{
-                                            document.getElementById( nom_du_fichier + ''_1'' ).innerText=pourcent + '' %'';
-                                            document.getElementById( nom_du_fichier + ''_1'' ).style.backgroundColor=''lime'';
-                                            if(pourcent <= 10){
-                                                document.getElementById( nom_du_fichier + ''_1'' ).style.width=''10%'';
-                                            }else{
-                                                document.getElementById( nom_du_fichier + ''_1'' ).style.width=pourcent + ''%'';
-                                            }
-                                        } catch {}
-                                    }
-                                }
-                                setTimeout( this.televerser2.bind( this ) , this.#duree_d_attente_televersement );
-                            }else{
-                                this.#televersement_en_cours=false;
-                                this.__ig1.fermer_la_sous_fenetre();
-                                this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''erreur non traitée<br />'' + val + ''<br />'' + this.__ig1.nl2()} );
-                                return;
-                            }
-                    } );
-            } ).catch( ( e ) => {
-                    console.log( e.stack );
-                    this.#televersement_en_cours=false;
-                    this.__ig1.fermer_la_sous_fenetre();
-                    this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''erreur non traitée<br />'' + e.stack + ''<br />'' + this.__ig1.nl2()} );
-                    return;
-            } );
-            }catch(err){
-                console.log( err.stack );
-                this.#televersement_en_cours=false;
-                this.__ig1.fermer_la_sous_fenetre();
-                this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''erreur non traitée '' + err.stack + ''<br />'' + this.__ig1.nl2()} );
-                return;
-            }
-        }else{
-            this.#televersement_en_cours=false;
-            /* à la fin de tous les téléchargements */
-            /* console.log( "this.#les_morceaux_televerses=" , this.#les_morceaux_televerses ); */
-            let les_fichiers_reellement_televerses=[];
-            for(let i in this.#les_morceaux_televerses){
-                if(this.#les_morceaux_televerses[i].nombre_de_morceaux === this.#les_morceaux_televerses[i].numero_morceau_de_fichier){
-                    les_fichiers_reellement_televerses.push( {
-                            "nom_du_fichier" : this.#les_morceaux_televerses[i].nom_du_fichier ,
-                            "nom_fichier_sur_disque1" : this.#les_morceaux_televerses[i].nom_fichier_sur_disque1 ,
-                            "nom_original" : this.#les_morceaux_televerses[i].nom_original ,
-                            "poids_du_fichier" : this.#les_morceaux_televerses[i].poids_du_fichier ,
-                            "repertoire_fichier1" : this.#les_morceaux_televerses[i].repertoire_fichier1 ,
-                            "type_mime_detecte_par_navigateur" : this.#les_morceaux_televerses[i].type_mime_detecte_par_navigateur ,
-                            "vv_commentaire_global_sur_le_televersement" : document.getElementById( ''vv_commentaire_global_sur_le_televersement'' ).value ,
-                            "commentaire_fichier_" : document.getElementById( ''commentaire_fichier_'' + this.#les_morceaux_televerses[i].nom_du_fichier + ''_1'' ).value
-                        } );
-                }
-            }
-            this.#les_morceaux_televerses=[];
-            console.log( ''les_fichiers_reellement_televerses='' , les_fichiers_reellement_televerses );
-            console.log( ''parametres_televersement'' , this.#parametres_televersement );
-            /* if(this.#parametres_televersement.indexOf(''enregistrer_reference_fichier__televerse_standard1'')>=0) */
-            let obj2=this.__ig1.__rev1.t2m( this.#parametres_televersement );
-            if(obj2.__xst !== __xsu){
-                this.__ig1.affiche_les_messages( {"__xst" : __xsu ,"__xme" : ''téléversement terminé''} );
-            }else{
-                /*#
-                  traitement_final(
-                     pm1(
-                        n1(__ig1),
-                        f1(enregistrer_reference_fichier__televerse_standard1(nom_de_la_table_referente(''tbl_dessins''),id_element(819),nom_champ_cle(chi_id_dessin)))
-                     )
-                  ),plusieurs_fichiers_possibles(5)
-                */
-                let mat3=obj2.__xva;
-                let l03=mat3.length;
-                let traitement_final='''';
-                for( let i=1 ; i < l03 ; i=mat3[i][12] ){
-                    if(mat3[i][1] === ''traitement_final'' && mat3[i][8] > 0){
-                        let obj4=this.__ig1.__rev1.m2t( mat3 , i );
-                        if(obj4.__xst === __xsu){
-                            traitement_final=obj4.__xva;
-                        }
-                        break;
-                    }
-                }
-                if(traitement_final !== ''''){
-                    let le_colis={"__xac" : traitement_final ,"__xva" : {"les_fichiers_televerses" : les_fichiers_reellement_televerses}};
-                    this.__ig1.envoyer_un_colis_au_worker( le_colis );
-                }else{
-                    this.__ig1.affiche_les_messages( {"__xst" : __xsu ,"__xme" : ''téléversement terminé''} );
-                }
-                this.__ig1.fermer_la_sous_fenetre();
-                return({"__xst" : __xsu});
-            }
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    initialisation_boucle_sur_televersement4(){
-        let les_fichiers=document.getElementById( ''vv_input_fichier_a_telecharger4'' );
-        for( let numero_fichier=0 ; numero_fichier < les_fichiers.files.length ; numero_fichier++ ){
-            const reader=new FileReader();
-            reader.readAsArrayBuffer( les_fichiers.files[numero_fichier] );
-            reader.onload=function( {} ){
-                let nom_original=arguments[0];
-                let nom_du_fichier=arguments[1];
-                let type_mime_detecte_par_navigateur=arguments[2];
-                let numero_fichier=arguments[3];
-                let nombre_de_fichiers=arguments[4];
-                let numero_argument_donnees=5;
-                let poids_du_fichier=arguments[numero_argument_donnees].target.result.byteLength;
-                this.__ig1.ma_trace1( "arguments[numero_argument_donnees]" , arguments[numero_argument_donnees].target );
-                document.getElementById( nom_du_fichier + ''_1'' ).innerText=''préparation du morceau '';
-                if(arguments[numero_argument_donnees].target.result.byteLength > this.#taille_du_morceau_pour_televersement){
-                    /* console.log(arguments[numero_argument_donnees]); */
-                    let tt=arguments[numero_argument_donnees].target.result;
-                    let nombre_de_morceaux=parseInt( tt.byteLength / this.#taille_du_morceau_pour_televersement , 10 ) + (tt.byteLength% this.#taille_du_morceau_pour_televersement === 0 ? ( 0 ) : ( 1 ));
-                    let numero_morceau_de_fichier=1;
-                    let poids_cumule=0;
-                    let position=0;
-                    while(position < tt.byteLength){
-                        let aa=tt.slice( position , position + this.#taille_du_morceau_pour_televersement );
-                        poids_cumule+=aa.byteLength;
-                        let fichier_binaire=aa;
-                        let xva={
-                             /*  */
-                            "fichier_binaire" : fichier_binaire ,
-                            "nom_zone" : arguments[0] ,
-                            "numero_morceau_de_fichier" : numero_morceau_de_fichier ,
-                            "nombre_de_morceaux" : nombre_de_morceaux ,
-                            "nom_du_fichier" : nom_du_fichier ,
-                            "poids_du_fichier" : poids_du_fichier ,
-                            "poids_max_par_paquet" : this.#taille_du_morceau_pour_televersement ,
-                            "nom_original" : nom_original ,
-                            "poids_cumule" : poids_cumule ,
-                            "poids_envoye" : aa.byteLength ,
-                            "type_mime_detecte_par_navigateur" : type_mime_detecte_par_navigateur ,
-                            "_CA_" : this.__ig1._CA_ ,
-                            "chi_id_utilisateur" : this.__ig1.chi_id_utilisateur ,
-                            "chi_id_acces" : this.__ig1.chi_id_acces ,
-                            "chi_id_projet" : this.__ig1.chi_id_projet ,
-                            "__deverminage" : this.__ig1.__deverminage
-                        };
-                        this.#les_morceaux_a_televerser.push( {
-                                 /*  */
-                                "__xva" : xva ,
-                                "position" : 0 ,
-                                "numero_morceau_de_fichier" : numero_morceau_de_fichier ,
-                                "__xac" : ''pm1(n1(afr),f1(afr()))''
-                            } );
-                        numero_morceau_de_fichier++;
-                        position+=this.#taille_du_morceau_pour_televersement;
-                    }
-                }else{
-                    let nombre_de_morceaux=1;
-                    let numero_morceau_de_fichier=1;
-                    let fichier_binaire=arguments[numero_argument_donnees].target.result;
-                    let poids_envoye=arguments[numero_argument_donnees].target.result.byteLength;
-                    let xva={
-                         /*  */
-                        "fichier_binaire" : fichier_binaire ,
-                        "nom_zone" : arguments[0] ,
-                        "numero_morceau_de_fichier" : numero_morceau_de_fichier ,
-                        "nombre_de_morceaux" : nombre_de_morceaux ,
-                        "nom_du_fichier" : nom_du_fichier ,
-                        "poids_du_fichier" : poids_du_fichier ,
-                        "poids_max_par_paquet" : this.#taille_du_morceau_pour_televersement ,
-                        "nom_original" : nom_original ,
-                        "poids_envoye" : poids_envoye ,
-                        "poids_cumule" : poids_envoye ,
-                        "type_mime_detecte_par_navigateur" : type_mime_detecte_par_navigateur ,
-                        "_CA_" : this.__ig1._CA_ ,
-                        "chi_id_utilisateur" : this.__ig1.chi_id_utilisateur ,
-                        "chi_id_acces" : this.__ig1.chi_id_acces ,
-                        "chi_id_projet" : this.__ig1.chi_id_projet ,
-                        "__deverminage" : this.__ig1.__deverminage
-                    };
-                    this.#les_morceaux_a_televerser.push( {
-                             /*  */
-                            "__xva" : xva ,
-                            "position" : 0 ,
-                            "numero_morceau_de_fichier" : numero_morceau_de_fichier ,
-                            "nombre_de_morceaux" : nombre_de_morceaux ,
-                            "__xac" : ''pm1(n1(afr),f1(afr()))''
-                        } );
-                }
-                if(numero_fichier === nombre_de_fichiers - 1){
-                    if(this.#televersement_en_cours === false){
-                        this.#televersement_en_cours=true;
-                        setTimeout( this.televerser2.bind( this ) , this.#duree_d_attente_televersement );
-                    }
-                    try{
-                        document.getElementById( ''vv_message_televersement_th'' ).innerHTML=''Téléversement en cours...'';
-                    } catch {}
-                }
-            }.bind( this , les_fichiers.files[numero_fichier].name , les_fichiers.files[numero_fichier].cle_du_fichier , les_fichiers.files[numero_fichier].type , numero_fichier , les_fichiers.files.length );
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    action_bouton_envoyer_televersement4( e ){
-        setTimeout( this.initialisation_boucle_sur_televersement4.bind( this ) , 50 );
-    }
-    /*
-      =============================================================================================================
-    */
-    fichiers_ajoutés_pour_téléversement4( mat , d , e ){
-        let aa=new Date();
-        this.date_de_reference_televersement=aa.getFullYear() + ''/'' + (aa.getMonth() + 1 < 10 ? ( ''0'' + (aa.getMonth() + 1) ) : ( aa.getMonth() + 1 )) + ''/'' + (aa.getDate() < 10 ? ( ''0'' + aa.getDate() ) : ( aa.getDate() ));
-        let l01=mat.length;
-        let id=null;
-        let id_du_bouton=null;
-        let la_zone_des_fichiers=0;
-        let dans_un_formulaire=false;
-        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
-            if(mat[i][1] === ''id'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                id=mat[i + 1][1];
-            }else if(mat[i][1] === ''id_du_bouton'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                id_du_bouton=mat[i + 1][1];
-            }else if(mat[i][1] === ''la_zone_des_fichiers'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                la_zone_des_fichiers=mat[i + 1][1];
-            }else if(mat[i][1] === ''dans_un_formulaire'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                dans_un_formulaire=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(id_du_bouton !== null && id !== null && la_zone_des_fichiers !== null){
-            let a=null;
-            try{
-                a=document.getElementById( id_du_bouton );
-            } catch {}
-            let b=null;
-            try{
-                b=document.getElementById( id );
-            } catch {}
-            let c=null;
-            try{
-                c=document.getElementById( la_zone_des_fichiers );
-            } catch {}
-            if(a !== null && b !== null && c !== null){
-                document.getElementById( ''vv_bouton_pour_selectionner'' ).style.visibility=''hidden'';
-                if(b.files.length > 0){
-                    let cumul_taille=0;
-                    let t='''';
-                    t+=''<table style="width:100%;border:1px var(--c_coul_fond5) solid;border-collapse: collapse;">'';
-                    t+=''<tr>'';
-                    t+=''<th style="width:100%;" id="vv_message_televersement_th">'';
-                    t+=''veuillez cliquer sur le bouton'';
-                    t+=''</tr>'';
-                    t+=''<tr>'';
-                    t+=''<td style="width:100%;">'';
-                    t+=''<div id="vv_message_televersement" style="height:'' + (this.__ig1.css_dimensions.t_police + 2) + ''px;width:0%;text-align:right;"></div>'';
-                    t+=''</td>'';
-                    t+=''</th>'';
-                    t+=''</tr>'';
-                    for( let i=0 ; i < b.files.length ; i++ ){
-                        /* console.log(''b.files[i]='' , b.files[i].type ) */
-                        b.files[i][''cle_du_fichier'']=self.crypto.randomUUID();
-                        t+=''<tr>'';
-                        t+=''<td style="width:100%;" id="'' + b.files[i][''cle_du_fichier''] + ''_0">'';
-                        cumul_taille+=b.files[i].size;
-                        t+=''['' + b.files[i].type + '']  ('' + b.files[i].size + '') '' + b.files[i].name + '''';
-                        t+=''</td>'';
-                        t+=''</tr>'';
-                        t+=''<tr>'';
-                        t+=''<td style="width:100%;">'';
-                        t+=''<div id="'' + b.files[i][''cle_du_fichier''] + ''_1" style="height:10px;width:100%;"></div>'';
-                        t+=''</td>'';
-                        t+=''</tr>'';
-                        t+=''<tr>'';
-                        t+=''<td style="width:100%;">'';
-                        t+=''<input id="commentaire_fichier_'' + b.files[i][''cle_du_fichier''] + ''_1" placeholder="commentaire éventuel sur le fichier '' + b.files[i].name.replace( /"/g , ''&quot;'' ) + ''" style="height: var(--t_hauteur_input1);width:100%;" /></div>'';
-                        t+=''</td>'';
-                        t+=''</tr>'';
-                    }
-                    t+=''<tr>'';
-                    t+=''<td style="width:100%;">'';
-                    if(cumul_taille > this.#poids_max_televersement || b.files.length > this.plusieurs_fichiers_possibles){
-                        if(cumul_taille > this.#poids_max_televersement){
-                            t+=''<span style="background:red;">'' + cumul_taille.toLocaleString( ''fr-FR'' , {"minimumFractionDigits" : 0} ) + ''o</span> &gt; '' + this.#poids_max_televersement + ''o'';
-                            t+=''<br />'';
-                            t+=''la taille totale est supérieur à la taille limite de téléchargement'';
-                            t+=''<br />'';
-                            t+=''mettez moins de fichiers'';
-                        }else{
-                            t+=''<span style="background:red;">vous êtes limité à '' + this.plusieurs_fichiers_possibles + '' fichiers</span>'';
-                            t+=''mettez moins de fichiers'';
-                        }
-                    }else{
-                        t+=''<span id="vv_total_a_televerser" data-entier="'' + cumul_taille + ''">'' + cumul_taille.toLocaleString( ''fr-FR'' , {"minimumFractionDigits" : 0} ) + ''</span> octets au total à téléverser'';
-                    }
-                    t+=''</td>'';
-                    t+=''</tr>'';
-                    c.innerHTML=t;
-                    c.style.display=''block'';
-                    if(cumul_taille > this.#poids_max_televersement || b.files.length > this.plusieurs_fichiers_possibles){
-                    }else{
-                        a.style.visibility=''visible'';
-                    }
-                    return({"__xst" : __xsu});
-                }
-            }
-        }
-        return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-    }
-    /*
-      =============================================================================================================
-    */
-    afficher_la_sous_fenetre_televersement1( mat , d ){
-        this.plusieurs_fichiers_possibles=1;
-        const l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''plusieurs_fichiers_possibles'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                this.plusieurs_fichiers_possibles=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        let chi_id_dossier=0;
-        let chp_nom_dossier='''';
-        let nom_de_la_table='''';
-        let id_element=0;
-        let nom_champ_cle='''';
-        let obj2=this.__ig1.__rev1.m2t( mat , d );
-        if(obj2.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        this.#les_morceaux_televerses=[];
-        this.#parametres_televersement=obj2.__xva;
-        let o1='''';
-        if(this.plusieurs_fichiers_possibles > 1){
-            o1+=''<h1>téléverser des fichiers ( '' + this.plusieurs_fichiers_possibles + '' max )</h1>'';
-        }else{
-            o1+=''<h1>téléverser un fichier</h1>'';
-        }
-        o1+=''<br />'';
-        o1+=''<div id="vv_telecharger4">'';
-        o1+=''    <label for="vv_commentaire_global_sur_le_televersement">'';
-        o1+=''       entrez ici un commentaire éventuel'';
-        o1+=''       <textarea rows="5" cols="50" id="vv_commentaire_global_sur_le_televersement"></textarea>'';
-        o1+=''    </label>'';
-        o1+=''    <form method="post" id="vv_id_televersement4">'';
-        o1+=''        <label id="vv_bouton_pour_selectionner" for="vv_input_fichier_a_telecharger4" style="border: 1px solid #ccc;display: inline-block;padding: 6px 12px;">'';
-        o1+=''          cliquez ici pour sélectionner les fichiers'';
-        o1+=''        </label>'';
-        o1+=''        <input type="file" '' + (this.plusieurs_fichiers_possibles > 1 ? ( ''multiple'' ) : ( '''' )) + '' id="vv_input_fichier_a_telecharger4" style="display:none;" '';
-        o1+='' rev_change1="m1(n1('' + this.moi + ''),f1(fichiers_ajoutés_pour_téléversement4('';
-        o1+=''id(vv_input_fichier_a_telecharger4),'';
-        o1+=''id_du_bouton(vv_bouton_téléverser4),'';
-        o1+=''la_zone_des_fichiers(vv_la_liste_des_fichiers4))))" />'';
-        o1+=''        <button type="submit" style="visibility:hidden;" class="yy_b1" id="vv_bouton_téléverser4">téléverser4</button>'';
-        o1+=''    </form>'';
-        o1+=''    <br />'';
-        o1+=''    <div id="vv_la_liste_des_fichiers4" style="display:none;"></div>'';
-        o1+=''</div>'';
-        this.__ig1.affiche_sous_fenetre1( o1 );
-        let aa=document.getElementById( ''vv_id_televersement4'' );
-        aa.addEventListener( "submit" , ( event ) => {
-                event.preventDefault();
-                this.action_bouton_envoyer_televersement4();
-        } );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    page_editer1( mat , d , le_colis1=null ){
-        if(!le_colis1.__xva.hasOwnProperty( ''page_editer1'' )){
-            return(this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''cet élément n\''a pas été trouvé''} ));
-        }
-        let tup=le_colis1.__xva.page_editer1.__xva[0];
-        let o1='''';
-        o1+=''<h1>modifier fichier téléversé</h1>'';
-        o1+=''<div id="vv_ecran_modification_commentaire_televersement">'';
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {
-            "nom_du_champ" : "chp_comm_fichier_televersement" ,
-            "__contexte" : "modification1" ,
-            "longueur_du_champ" : 255 ,
-            "libelle_du_champ" : "commentaire fichier"
-        } );
-        /*
-          =====================================================================================================
-        */
-        o1+=''      <input type="hidden" id="chi_id_televersement" value="'' + tup.T0_chi_id_televersement + ''" />'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''</div>'';
-        o1+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_ecran_modification_commentaire_televersement),pm1(m1(n1('' + this.moi + ''),f1(modifier1()))))" title="modifier" >modifier</button>'';
-        this.__ig1.affiche_sous_fenetre1( o1 );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-      au retour de la suppression
-    */
-    supprimer1(){
-        this.__ig1.fermer_la_sous_fenetre();
-        this.__ig1.executer1( location.hash.substr( 1 ) );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    page_confirmation_supprimer1( mat , d , le_colis1=null ){
-        if(!le_colis1.__xva.hasOwnProperty( ''page_confirmation_supprimer1'' )){
-            return(this.__ig1.affiche_les_messages( {"__xst" : __xer ,"__xme" : ''cet élément n\''a pas été trouvé''} ));
-        }
-        let enreg=le_colis1.__xva.page_confirmation_supprimer1.__xva[0];
-        if(enreg[''T0_chi_id_televersement''] === undefined){
-            return({"__xst" : __xer ,"__xme" : "Attention, le champ T0.chi_id_televersement n''est pas en sortie dans la requête select "});
-        }
-        let o1='''';
-        o1+=''  <h1>suprimer un fichier téléversé</h1>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>id</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled type="number" size="32" maxlength="32" id="chi_id_televersement"  value="'' + this.__ig1.fi2( enreg[''T0_chi_id_televersement''] ) + ''" />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chi_id_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>ref bdd</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled type="number" size="32" maxlength="32" id="che_bdd_televersement"  value="'' + this.__ig1.fi2( enreg[''T0_che_bdd_televersement''] ) + ''" />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''che_bdd_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>nom de la table</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_nom_table_televersement"  size="64"   maxlength="64"  value="'' + this.__ig1.fi2( enreg[''T0_chp_nom_table_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_nom_table_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>id element</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled type="number" size="32" maxlength="32" id="che_id_element_televersement"  value="'' + this.__ig1.fi2( enreg[''T0_che_id_element_televersement''] ) + ''" />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''che_id_element_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>utilisateur</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''        <input type="hidden" value="'';
-        o1+=enreg[''T0_chx_utilisateur_televersement''];
-        o1+=''"  id="chx_utilisateur_televersement" />'';
-        o1+=''        <span>'';
-        o1+=''('' + enreg[''T0_chx_utilisateur_televersement''] + '') '';
-        o1+=''</span>'';
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>champ cle</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_champ_cle_televersement"  size="64"   maxlength="64"  value="'' + this.__ig1.fi2( enreg[''T0_chp_champ_cle_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_champ_cle_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>nom original</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_nom_original_televersement"   maxlength="255"  value="'' + this.__ig1.fi2( enreg[''T0_chp_nom_original_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_nom_original_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>poids</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled type="number" size="32" maxlength="32" id="che_poids_televersement"  value="'' + this.__ig1.fi2( enreg[''T0_che_poids_televersement''] ) + ''" />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''che_poids_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>nom fichier sur disque</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_nom_fichier_sur_disque_televersement"   maxlength="255"  value="'' + this.__ig1.fi2( enreg[''T0_chp_nom_fichier_sur_disque_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_nom_fichier_sur_disque_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>nom du dossier</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_nom_du_dossier_televersement"   maxlength="255"  value="'' + this.__ig1.fi2( enreg[''T0_chp_nom_du_dossier_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_nom_du_dossier_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>commentaire global</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''        <div class="yy_conteneur_txtara">'';
-        o1+=''<div>\r\n'';
-        o1+=this.__ig1.__fnt1.boutons_suppression1( ''cht_comm_glob_televersement'' );
-        o1+=''</div>\r\n'';
-        o1+=''            <textarea disabled id="cht_comm_glob_televersement" rows="2"  cols="50" >'' + this.__ig1.fi2( enreg[''T0_cht_comm_glob_televersement''] ) + ''</textarea>'';
-        o1+=''        </div>'';
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''  <div class="yy_edition_champ1">'';
-        o1+=''    <div class="yy_edition_libelle1">'';
-        o1+=''      <span>commentaire fichier</span>'';
-        o1+=''    </div>'';
-        o1+=''    <div class="yy_edition_valeur1">'';
-        o1+=''      <input disabled  type="text" id="chp_comm_fichier_televersement"   maxlength="255"  value="'' + this.__ig1.fi2( enreg[''T0_chp_comm_fichier_televersement''] ) + ''"   />'';
-        o1+=this.__ig1.__fnt1.boutons_suppression2( ''chp_comm_fichier_televersement'' );
-        o1+=''    </div>'';
-        o1+=''  </div>'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''      <input type="hidden" id="chi_id_televersement" value="'' + enreg[''T0_chi_id_televersement''] + ''" />'';
-        /*
-          =====================================================================================================
-        */
-        o1+=''<button class="yy_b1 yy__2" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(supprimer1(chi_id_televersement('' + enreg[''T0_chi_id_televersement''] + '')))))" title="">je confirme la suppression</button>'';
-        this.__ig1.affiche_sous_fenetre1( o1 );
-        return({"__xst" : __xsu});
-    }
-}
-export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1036','__televersement2_s.js',NULL,'const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class __televersement2{
-    /*
-      =============================================================================================================
-    */
-    moi=''__televersement2'';
-    __ig1=null;
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =========================== extrait =========================================================================
-    */
-    async enregister_l_ordre_des_televersements1( mat , d ){
-        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
-        for(let k1 in this.__ig1.donnees_recues[__xva][''tableau_des_ordre'']){
-            let v1=this.__ig1.donnees_recues[__xva][''tableau_des_ordre''][k1];
-            let criteres_select_1222={"c_chi_id_televersement" : v1[0] ,"n_che_ordre_televersement" : v1[1]};
-            let tt1222=await this.__ig1.sql_iij(
-            /*sql_inclure_deb*/ /*#
-            UPDATE b1.tbl_televersements SET 
-               `che_ordre_televersement` = :n_che_ordre_televersement
-            WHERE `chi_id_televersement` = :c_chi_id_televersement ;
-            */
-            /*sql_inclure_fin*/ 1222 , criteres_select_1222 , __db1 );
-            if(tt1222.__xst !== __xsu){
-                return({"__xst" : __xer ,"__xme" : tt1222.__xme});
-            }
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async recupere_les_fichiers_televersements_pour_tri1( mat , d ){
-        let che_id_element_televersement=0;
-        let che_bdd_televersement=0;
-        let chp_nom_table_televersement='''';
-        let chp_champ_cle_televersement='''';
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][2] === ''f'' && ''che_id_element_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                che_id_element_televersement=parseInt( mat[i + 1][1] , 10 );
-            }else if(mat[i][2] === ''f'' && ''che_bdd_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                che_bdd_televersement=parseInt( mat[i + 1][1] , 10 );
-            }else if(mat[i][2] === ''f'' && ''chp_nom_table_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chp_nom_table_televersement=mat[i + 1][1];
-            }else if(mat[i][2] === ''f'' && ''chp_champ_cle_televersement'' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chp_champ_cle_televersement=mat[i + 1][1];
-            }
-        }
-        let ob1=await this.recuperer_la_liste( che_id_element_televersement , chp_nom_table_televersement , che_bdd_televersement , chp_champ_cle_televersement );
-        this.__ig1.ma_trace1( "ob1" , ob1 );
-        if(ob1.__xst === __xsu){
-            this.__ig1.donnees_retournees.__xva=ob1.__xva;
-            return({"__xst" : __xsu});
-        }else{
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    async recuperer_la_liste( che_id_element_televersement , chp_nom_table_televersement , che_bdd_televersement , chp_champ_cle_televersement , __db1=null ){
-        if(__db1 === null){
-            __db1=await this.__ig1.ouvrir_bdd( 1 );
-        }
-        let criteres_1166={
-            "T0_che_id_element_televersement" : che_id_element_televersement ,
-            "T0_chp_nom_table_televersement" : chp_nom_table_televersement ,
-            "T0_che_bdd_televersement" : che_bdd_televersement ,
-            "T0_chp_champ_cle_televersement" : chp_champ_cle_televersement
-        };
-        let tt1166=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_televersement` , `T0`.`chp_nom_du_dossier_televersement` , `T0`.`chp_nom_fichier_sur_disque_televersement` , `T0`.`chp_nom_original_televersement` , `T0`.`cht_comm_glob_televersement` , 
-        `T0`.`chp_comm_fichier_televersement` , `T0`.`chp_mime_televersement`
-         FROM b1.tbl_televersements T0
-        WHERE (   `T0`.`che_bdd_televersement` = :T0_che_bdd_televersement
-           AND `T0`.`chp_nom_table_televersement` = :T0_chp_nom_table_televersement
-           AND `T0`.`che_id_element_televersement` = :T0_che_id_element_televersement
-           AND `T0`.`chp_champ_cle_televersement` = :T0_chp_champ_cle_televersement) 
-        ORDER BY `T0`.`che_ordre_televersement` ASC, `T0`.`chi_id_televersement` DESC  
-        LIMIT 500 OFFSET 0 
-        ;
-        */
-        /*sql_inclure_fin*/ 1166 , criteres_1166 , __db1 );
-        return tt1166;
-    }
-    /*
-      =============================================================================================================
-    */
-    async enregistrer_televersement_standard1( mat , d ){
-        let chi_id_basedd=0;
-        let nom_de_la_table_referente='''';
-        let id_element=0;
-        let nom_champ_cle='''';
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_basedd'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chi_id_basedd=parseInt( mat[i + 1][1] , 10 );
-            }else if(mat[i][1] === ''id_element'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                id_element=parseInt( mat[i + 1][1] , 10 );
-            }else if(mat[i][1] === ''nom_de_la_table_referente'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                nom_de_la_table_referente=mat[i + 1][1];
-            }else if(mat[i][1] === ''nom_champ_cle'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                nom_champ_cle=mat[i + 1][1];
-            }
-        }
-        if(nom_champ_cle !== '''' && nom_de_la_table_referente !== '''' && id_element > 0 && chi_id_basedd > 0){
-            let __db1=await this.__ig1.ouvrir_bdd( 1 );
-            /* this.__ig1.ma_trace1("this.__ig1.donnees_recues" , this.__ig1.donnees_recues.__xva.les_fichiers_televerses ); */
-            /*#
-              les_fichiers_televerses: [
-                 {
-                    nom_du_fichier: "5b5d6bed-c8f3-425d-8c9c-ed7083a1b810",
-                    nom_fichier_sur_disque1: "t_C3_A9l_C3_A9charger_20_2__pdf_5b5d6bed_c8f3_425d_8c9c_ed7083a1b810.txt",
-                    nom_original: "télécharger (2).pdf",
-                    poids_du_fichier: 2306,
-                    repertoire_fichier1: "/__fichiers_binaires/televersements/2026/08/03/"
-                 },
-                 {
-                    nom_du_fichier: "63fd2597-23e5-4ade-9598-5dea1074e9c1",
-                    nom_fichier_sur_disque1: "t_C3_A9l_C3_A9charger_20_1__pdf_63fd2597_23e5_4ade_9598_5dea1074e9c1.txt",
-                    nom_original: "télécharger (1).pdf",
-                    poids_du_fichier: 1521,
-                    repertoire_fichier1: "/__fichiers_binaires/televersements/2026/08/03/"
-                 }
-              ],
-            */
-            for(let i in this.__ig1.donnees_recues.__xva.les_fichiers_televerses){
-                let le_fichier_televerse=this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i];
-                /* this.__ig1.ma_trace1( "le_fichier_televerse=" , le_fichier_televerse ); */
-                /*  */
-                let repertoire_fichier1=le_fichier_televerse.repertoire_fichier1.substr( ''/__fichiers_binaires''.length );
-                let criteres_1165={
-                    "donnees" : [{
-                                "che_bdd_televersement" : chi_id_basedd ,
-                                "chp_nom_table_televersement" : nom_de_la_table_referente ,
-                                "che_id_element_televersement" : id_element ,
-                                "chp_champ_cle_televersement" : nom_champ_cle ,
-                                "chp_nom_original_televersement" : le_fichier_televerse.nom_original ,
-                                "che_poids_televersement" : le_fichier_televerse.poids_du_fichier ,
-                                "chp_nom_fichier_sur_disque_televersement" : le_fichier_televerse.nom_fichier_sur_disque1 ,
-                                "chp_nom_du_dossier_televersement" : repertoire_fichier1 ,
-                                "cht_comm_glob_televersement" : le_fichier_televerse.vv_commentaire_global_sur_le_televersement ,
-                                "chp_comm_fichier_televersement" : le_fichier_televerse.commentaire_fichier_ ,
-                                "chp_mime_televersement" : le_fichier_televerse.type_mime_detecte_par_navigateur
-                            }]
-                };
-                let tt1165=await this.__ig1.sql_iij(
-                /*sql_inclure_deb*/ /*#
-                INSERT INTO b1.`tbl_televersements`(
-                    `che_bdd_televersement` , 
-                    `chp_nom_table_televersement` , 
-                    `che_id_element_televersement` , 
-                    `chx_utilisateur_televersement` , 
-                    `chp_champ_cle_televersement` , 
-                    `chp_nom_original_televersement` , 
-                    `che_poids_televersement` , 
-                    `chp_nom_fichier_sur_disque_televersement` , 
-                    `chp_nom_du_dossier_televersement` , 
-                    `cht_comm_glob_televersement` , 
-                    `chp_comm_fichier_televersement` , 
-                    `chp_mime_televersement`
-                ) VALUES (
-                    :che_bdd_televersement , 
-                    :chp_nom_table_televersement , 
-                    :che_id_element_televersement , 
-                    chi_id_utilisateur , 
-                    :chp_champ_cle_televersement , 
-                    :chp_nom_original_televersement , 
-                    :che_poids_televersement , 
-                    :chp_nom_fichier_sur_disque_televersement , 
-                    :chp_nom_du_dossier_televersement , 
-                    :cht_comm_glob_televersement , 
-                    :chp_comm_fichier_televersement , 
-                    :chp_mime_televersement
-                );
-                */
-                /*sql_inclure_fin*/ 1165 , criteres_1165 , __db1 );
-                if(tt1165.__xst !== __xsu || tt1165[''changements''] !== 1){
-                    return({"__xst" : __xer ,"__xme" : tt1165.__xme + '' l\''insertion a échoué ['' + this.__ig1.nl2() + '']''});
-                }
-                let nouveau_nom='''';
-                let ancien_nom=this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].nom_fichier_sur_disque1;
-                let cle=this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].nom_du_fichier.replace( /-/g , ''_'' );
-                const repl0=new RegExp( cle , ''g'' );
-                nouveau_nom=ancien_nom.replace( repl0 , '''' );
-                nouveau_nom=''id_'' + tt1165[''nouvel_id''] + ''_b_'' + chi_id_basedd + ''_t_'' + nom_de_la_table_referente.replace( /_/g , '''' ) + ''_e_'' + id_element + ''_'' + nouveau_nom;
-                /* console.log(''nouveau_nom="'' + nouveau_nom + ''"\nnom_du_fichier="'' + this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].nom_du_fichier + ''"'' ); */
-                /* this.__ig1.ma_trace1("tt1165=",tt1165); */
-                let criteres_1171={
-                     /*  */
-                    "c_chi_id_televersement" : tt1165[''nouvel_id''] ,
-                    "n_chp_nom_fichier_sur_disque_televersement" : nouveau_nom
-                };
-                await __db1.exec( ''BEGIN TRANSACTION;'' );
-                let tt1171=await this.__ig1.sql_iij(
-                /*sql_inclure_deb*/ /*#
-                UPDATE b1.tbl_televersements SET 
-                   `chp_nom_fichier_sur_disque_televersement` = :n_chp_nom_fichier_sur_disque_televersement
-                WHERE `chi_id_televersement` = :c_chi_id_televersement ;
-                */
-                /*sql_inclure_fin*/ 1171 , criteres_1171 , __db1 );
-                if(tt1171.__xst !== __xsu || tt1171[''changements''] !== 1){
-                    await __db1.exec( ''COMMIT;'' );
-                    /* pas grave */
-                    /* return({"__xst" : __xer ,"__xme" : tt1171.__xme}); */
-                }else{
-                    try{
-                        const currentWorkingDirectory=Deno.cwd().replace( /\\/g , ''/'' );
-                        Deno.renameSync( currentWorkingDirectory + this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].repertoire_fichier1 + this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].nom_fichier_sur_disque1 , currentWorkingDirectory + this.__ig1.donnees_recues.__xva.les_fichiers_televerses[i].repertoire_fichier1 + nouveau_nom );
-                        await __db1.exec( ''COMMIT;'' );
-                    }catch(e){
-                        await __db1.exec( ''ROLLBACK;'' );
-                        this.__ig1.ma_trace1( "e" , e.stack );
-                    }
-                }
-            }
-            return({"__xst" : __xsu});
-        }
-        return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-    }
-    /*
-      =============================================================================================================
-    */
-    async verifier_presence_fichiers_televerses( che_id_element_televersement , chp_nom_table_televersement , che_bdd_televersement , __db1 ){
-        /* televersement2 */
-        let criteres_select_1172={
-             /*  */
-            "T0_che_bdd_televersement" : che_bdd_televersement ,
-            "T0_chp_nom_table_televersement" : chp_nom_table_televersement ,
-            "T0_che_id_element_televersement" : che_id_element_televersement
-        };
-        let tt1172=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        COUNT( * )
-         FROM b1.tbl_televersements T0
-        WHERE (`T0`.`che_bdd_televersement` = :T0_che_bdd_televersement
-           AND `T0`.`chp_nom_table_televersement` = :T0_chp_nom_table_televersement
-           AND `T0`.`che_id_element_televersement` = :T0_che_id_element_televersement)
-        ;
-        */
-        /*sql_inclure_fin*/ 1172 , criteres_select_1172 , __db1 );
-        if(tt1172.__xst !== __xsu || tt1172.__xva.length !== 1){
-            return({"__xst" : __xer ,"__xme" : ''enregistrement non trouvé : aucune modification effectuée [1172 '' + this.__ig1.nl2() + '']''});
-        }
-        this.__ig1.ma_trace1( "tt1172.__xva[0]" , tt1172.__xva[0][''COUNT_____''] );
-        if(tt1172.__xva[0][''COUNT_____''] > 0){
-            return({"__xst" : __xer ,"__xme" : ''il existe des éléments téléversés attachés '' + this.__ig1.nl2() + '']''});
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async supprimer1( mat , d ){
-        let chi_id_televersement=0;
-        const l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_televersement'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chi_id_televersement=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_televersement === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        /*  */
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_1168={
-             /*  */
-            "T0_chi_id_televersement" : chi_id_televersement
-        };
-        let tt1168=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_televersement` , `T0`.`che_bdd_televersement` , `T0`.`chp_nom_table_televersement` , `T0`.`che_id_element_televersement` , `T0`.`chx_utilisateur_televersement` , 
-        `T0`.`chp_champ_cle_televersement` , `T0`.`chp_nom_original_televersement` , `T0`.`che_poids_televersement` , `T0`.`chp_nom_fichier_sur_disque_televersement` , `T0`.`chp_nom_du_dossier_televersement` , 
-        `T0`.`cht_comm_glob_televersement` , `T0`.`chp_comm_fichier_televersement` , `T0`.`chp_mime_televersement`
-         FROM b1.tbl_televersements T0
-        WHERE `T0`.`chi_id_televersement` = :T0_chi_id_televersement
-        ;
-        */
-        /*sql_inclure_fin*/ 1168 , criteres_1168 , __db1 );
-        if(tt1168.__xst !== __xsu || tt1168.__xva.length !== 1){
-            return({"__xst" : __xer ,"__xme" : tt1168.__xme});
-        }
-        if(!this.__ig1.donnees_retournees.chi_id_utilisateur === tt1168[__xva][0][''T0_chx_utilisateur_televersement'']){
-            return({"__xst" : __xer ,"__xme" : "ce n''est pas vous qui avez téléversé ce fichier en conséquence, vous ne pouvez par le supprimer"});
-        }
-        /* this.__ig1.ma_trace1("tt1168.__xva=",tt1168.__xva); */
-        await this.__ig1.__fnt1.supprimer_fichier_sans_sauvegarde( ''/__fichiers_binaires'' + tt1168[__xva][0][''T0_chp_nom_du_dossier_televersement''] + tt1168[__xva][0][''T0_chp_nom_fichier_sur_disque_televersement''] , false );
-        /*  */
-        let criteres_1170={
-             /*  */
-            "chi_id_televersement" : chi_id_televersement
-        };
-        let tt1170=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        DELETE FROM b1.tbl_televersements
-        WHERE `chi_id_televersement` = :chi_id_televersement
-        */
-        /*sql_inclure_fin*/ 1170 , criteres_1170 , __db1 );
-        /*  */
-        if(tt1170.__xst !== __xsu){
-            return({"__xst" : __xer ,"__xme" : tt1170.__xme});
-        }
-        /*  */
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async recup_chi_id_televersement( criteres_select_1168 , __db1 ){
-        let tt1168=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        SELECT 
-        `T0`.`chi_id_televersement` , `T0`.`che_bdd_televersement` , `T0`.`chp_nom_table_televersement` , `T0`.`che_id_element_televersement` , `T0`.`chx_utilisateur_televersement` , 
-        `T0`.`chp_champ_cle_televersement` , `T0`.`chp_nom_original_televersement` , `T0`.`che_poids_televersement` , `T0`.`chp_nom_fichier_sur_disque_televersement` , `T0`.`chp_nom_du_dossier_televersement` , 
-        `T0`.`cht_comm_glob_televersement` , `T0`.`chp_comm_fichier_televersement` , `T0`.`chp_mime_televersement`
-         FROM b1.tbl_televersements T0
-        WHERE `T0`.`chi_id_televersement` = :T0_chi_id_televersement
-        ;
-        */
-        /*sql_inclure_fin*/ 1168 , criteres_select_1168 , __db1 );
-        return tt1168;
-    }
-    /*
-      =============================================================================================================
-    */
-    async modifier1( mat , d ){
-        this.__ig1.ma_trace1( "this.__ig1.donnees_recues.__xva=" , this.__ig1.donnees_recues.__xva );
-        let nom_formulaire=this.__ig1.donnees_recues.__xva.__co1;
-        let fo1=this.__ig1.donnees_recues.__xva.__fo1[nom_formulaire];
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        this.__ig1.ma_trace1( "fo1=" , fo1 );
-        let criteres_1223={
-             /*  */
-            "c_chi_id_televersement" : parseInt( fo1.chi_id_televersement , 10 ) ,
-            "n_chp_comm_fichier_televersement" : fo1.chp_comm_fichier_televersement === '''' ? ( null ) : ( fo1.chp_comm_fichier_televersement )
-        };
-        this.__ig1.ma_trace1( "criteres_1223=" , criteres_1223 );
-        let tt1223=await this.__ig1.sql_iij(
-        /*sql_inclure_deb*/ /*#
-        UPDATE b1.tbl_televersements SET 
-           `chp_comm_fichier_televersement` = :n_chp_comm_fichier_televersement
-        WHERE `chi_id_televersement` = :c_chi_id_televersement ;
-        */
-        /*sql_inclure_fin*/ 1223 , criteres_1223 , __db1 );
-        if(tt1223.__xst !== __xsu || tt1223[''changements''] !== 1){
-            return({"__xst" : __xer ,"__xme" : tt1223.__xme});
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async page_editer1( mat , d ){
-        let chi_id_televersement=0;
-        const l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_televersement'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chi_id_televersement=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_televersement === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_select_1168={"T0_chi_id_televersement" : chi_id_televersement};
-        let tt1168=await this.recup_chi_id_televersement( criteres_select_1168 , __db1 );
-        if(tt1168.__xst !== __xsu || tt1168.__xva.length !== 1){
-            return({"__xst" : __xer ,"__xme" : ''enregistrement non trouvé :  [1168 '' + this.__ig1.nl2() + '']''});
-        }
-        this.__ig1.donnees_retournees[__xva][''page_editer1'']=tt1168;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    async page_confirmation_supprimer1( mat , d ){
-        let chi_id_televersement=0;
-        const l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''chi_id_televersement'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
-                chi_id_televersement=parseInt( mat[i + 1][1] , 10 );
-            }
-        }
-        if(chi_id_televersement === 0){
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( 1 );
-        let criteres_select_1168={"T0_chi_id_televersement" : chi_id_televersement};
-        let tt1168=await this.recup_chi_id_televersement( criteres_select_1168 , __db1 );
-        if(tt1168.__xst !== __xsu || tt1168.__xva.length !== 1){
-            return({"__xst" : __xer ,"__xme" : ''enregistrement non trouvé :  [1168 '' + this.__ig1.nl2() + '']''});
-        }
-        this.__ig1.donnees_retournees[__xva][''page_confirmation_supprimer1'']=tt1168;
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1025','acces2_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1026','acces2_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1027','autorisations2_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1028','autorisations2_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1029','groupes2_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1030','groupes2_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1031','sources3_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1032','sources3_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1033','sources4_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1034','sources4_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1035','__televersement2_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1036','__televersement2_s.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1037','parametres1_s.js','definition_de_classe(
    nom_classe(parametres1),
    contenu(
@@ -3273,7 +1796,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(
@@ -3324,7 +1847,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(
@@ -3770,7 +2293,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(supprimer_une_grandeur1),asynchrone(),argument(mat),argument(d)),
@@ -3905,7 +2428,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(vv_grandeurs_nouveau_numero1),asynchrone(),argument(mat),argument(d)),
@@ -4104,7 +2627,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(enregistrer_l_ordre_des_grandeurs2),asynchrone(),argument(mat),argument(d)),
@@ -4153,7 +2676,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(modifier_la_valeur_de2),asynchrone(),argument(mat),argument(d)),
@@ -4736,7 +3259,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(modifier_verouille_de2),asynchrone(),argument(mat),argument(d)),
@@ -4986,7 +3509,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(modifier_actif_de2),asynchrone(),argument(mat),argument(d)),
@@ -5220,7 +3743,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(modifier_la_cle_de2),asynchrone(),argument(mat),argument(d)),
@@ -5443,7 +3966,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
          )
       ),
       #(
-        =========================== extrait =========================================================================
+        =========================== fragment ========================================================================
       ),
       méthode(
          definition(nom(enregister_nouveau_parametre1),asynchrone(),argument(mat),argument(d)),
@@ -5965,7 +4488,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         }
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
         let criteres_select_1186={"T0_chx_parametre_grandeur" : __xva_avant[''T0_chi_id_parametre'']};
@@ -5989,7 +4512,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xsu ,"" : tt1186.__xva});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async produire_les_json_des_paramètres( mat , d , chi_id_bdd ){
         /*
@@ -6121,7 +4644,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         __db1.close();
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async supprimer_une_grandeur1( mat , d ){
         let chi_id_grandeur=0;
@@ -6175,7 +4698,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xsu});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async vv_grandeurs_nouveau_numero1( mat , d ){
         let chi_id_grandeur_ancienne=0;
@@ -6245,7 +4768,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xsu});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async enregistrer_l_ordre_des_grandeurs2( mat , d ){
         let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
@@ -6269,7 +4792,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xsu});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async modifier_la_valeur_de2( mat , d ){
         let chi_id_parametre=0;
@@ -6433,7 +4956,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xer});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async modifier_verouille_de2( mat , d ){
         if(this.__ig1.donnees_retournees.chi_id_utilisateur !== 1){
@@ -6494,7 +5017,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xer});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async modifier_actif_de2( mat , d ){
         let chi_id_parametre=0;
@@ -6550,7 +5073,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xer});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async modifier_la_cle_de2( mat , d ){
         let chi_id_parametre=0;
@@ -6623,7 +5146,7 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         return({"__xst" : __xer});
     }
     /*
-      =========================== extrait =========================================================================
+      =========================== fragment ========================================================================
     */
     async enregister_nouveau_parametre1( mat , d ){
         let chi_id_parametre=0;
@@ -9555,105 +8078,10547 @@ export{__televersement2 as __televersement2};','0','2',NULL,'0',NULL,NULL,NULL,'
         lst+=''</div>'';
         return lst;
     }
-}','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0');
+}','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1039','autorisations1_s.js','definition_de_classe(
+   nom_classe(autorisations1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(ecrire_fichier_des_autorisations_pour_un_acces),
+            asynchrone(),
+            argument(tableau_des_auto),
+            argument(chx_acces_autorisation),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),infeg(chx_acces_autorisation,2))),
+                  alors(
+                     #(
+                       l''utilisateur admin ( > 2 ) ne peut pas modifier les autorisations des accès < 2 ...
+                     ),
+                     choix(
+                        si(
+                           condition(egalstricte(chx_acces_autorisation,0)),
+                           alors(
+                              #(
+                                ... sauf celui des anonymes
+                              )
+                           )
+                        ),
+                        sinon(
+                           alors(
+                              retourner(obj(("__xst",__xsu)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(tableau_des_auto_client,obj()),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),tableau_des_auto)),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           ou(
+                              egalstricte(
+                                 appelf(element(i),nomf(substr),p(moins(i.length,4))),
+                                 ''_.js''
+                              ),
+                              egalstricte(
+                                 appelf(element(i),nomf(substr),p(moins(i.length,5))),
+                                 ''_c.js''
+                              )
+                           )
+                        ),
+                        alors(affecte(tableau_des_auto_client[i],tableau_des_auto[i]))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               nom_du_fichier_client,
+               concat(
+                  ''../rev_'',
+                  this.__ig1.donnees_retournees.chi_id_projet,
+                  ''/__fichiers_generes/___autorisations1_pour_acces_'',
+                  chx_acces_autorisation,
+                  ''_client.json''
+               )
+            ),
+            essayer(
+               faire(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(file_put_contents),
+                     p(nom_du_fichier_client),
+                     p(
+                        appelf(
+                           element(JSON),
+                           nomf(stringify),
+                           p(tableau_des_auto_client),
+                           p(null),
+                           p(2)
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(tableau_des_auto_serveur,obj()),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),tableau_des_auto)),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           ou(
+                              egalstricte(
+                                 appelf(element(i),nomf(substr),p(moins(i.length,4))),
+                                 ''_.js''
+                              ),
+                              egalstricte(
+                                 appelf(element(i),nomf(substr),p(moins(i.length,5))),
+                                 ''_s.js''
+                              )
+                           )
+                        ),
+                        alors(affecte(tableau_des_auto_serveur[i],tableau_des_auto[i]))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               nom_du_fichier_serveur,
+               concat(
+                  ''../rev_'',
+                  this.__ig1.donnees_retournees.chi_id_projet,
+                  ''/__fichiers_generes/___autorisations1_pour_acces_'',
+                  chx_acces_autorisation,
+                  ''_serveur.json''
+               )
+            ),
+            essayer(
+               faire(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(file_put_contents),
+                     p(nom_du_fichier_serveur),
+                     p(
+                        appelf(
+                           element(JSON),
+                           nomf(stringify),
+                           p(tableau_des_auto_serveur),
+                           p(null),
+                           p(2)
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(gererer_les_autorisation_serveur),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(__db1,defaut(null))
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(egalstricte(__db1,null)),
+                  alors(
+                     affecte(
+                        __db1,
+                        await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_travail)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_select_1162,
+               obj(
+                  #( recherche des accès >1 )
+               )
+            ),
+            declare_variable(
+               tt1162,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1162),
+                     p(criteres_select_1162),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1162.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1162.__xme)))
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_select_1151,
+               obj(
+                  #( recherche des autorisations globales )
+               )
+            ),
+            declare_variable(
+               tt1151,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1151),
+                     p(criteres_select_1151),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1151.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1151.__xme)))
+                  )
+               )
+            ),
+            declare_variable(
+               autorisations_globales,
+               obj(
+                  (
+                     "_connexion1_c.js",
+                     obj(
+                        ("id_autorisation",0),
+                        ("autorisation_cote_client",true),
+                        ("cht_condition_js_source",null),
+                        ("cht_notification_ko_source",null),
+                        ("che_pour_sous_liste_autorisation",0)
+                     )
+                  ),
+                  (
+                     "_connexion1_s.js",
+                     obj(
+                        ("id_autorisation",0),
+                        ("autorisation_cote_client",true),
+                        ("cht_condition_js_source",null),
+                        ("cht_notification_ko_source",null),
+                        ("che_pour_sous_liste_autorisation",0)
+                     )
+                  ),
+                  (
+                     "__ig1_c.js",
+                     obj(
+                        ("id_autorisation",0),
+                        ("autorisation_cote_client",true),
+                        ("cht_condition_js_source",null),
+                        ("cht_notification_ko_source",null),
+                        ("che_pour_sous_liste_autorisation",0)
+                     )
+                  ),
+                  (
+                     "__ig1_s.js",
+                     obj(
+                        ("id_autorisation",0),
+                        ("autorisation_cote_client",true),
+                        ("cht_condition_js_source",null),
+                        ("cht_notification_ko_source",null),
+                        ("che_pour_sous_liste_autorisation",0)
+                     )
+                  )
+               )
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),tt1151.__xva)),
+               faire(
+                  #( autorisations_globales[tt1151.__xva[k1][''T0_chp_nom_source''].substr( 0 , tt1151.__xva[k1][''T0_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : true ,"id_autorisation" : 0 ,"autorisation_cote_client" : true}; ),
+                  affecte(
+                     tableau(
+                        nomt(autorisations_globales),
+                        p(tableau(nomt(tt1151.__xva[k1]),p(''T0_chp_nom_source'')))
+                     ),
+                     obj(
+                        (
+                           "id_autorisation",
+                           #( "che_autorisation_globale_source" : true , ),
+                           0
+                        ),
+                        ("autorisation_cote_client",true),
+                        (
+                           "cht_condition_js_source",
+                           #( "cht_condition_rev_source" : null , ),
+                           null
+                        ),
+                        ("cht_notification_ko_source",null),
+                        ("che_pour_sous_liste_autorisation",0)
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_select_1152,
+               obj(
+                  (
+                     "T1_chp_nom_source",
+                     #( on récupère les autorisations serveur ),
+                     ''%_s.js''
+                  )
+               )
+            ),
+            declare_variable(
+               tt1152,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1152),
+                     p(criteres_select_1152),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1152.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1152.__xme)))
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1("tt1152=",tt1152); ),
+            declare_variable(chx_acces_autorisation,0),
+            declare_variable(tableau_des_auto,obj()),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),tt1152.__xva)),
+               faire(
+                  declare_variable(v1,tt1152.__xva[k1]),
+                  choix(
+                     si(
+                        condition(
+                           diffstricte(chx_acces_autorisation,tableau(nomt(v1),p(''T0_chx_acces_autorisation'')))
+                        ),
+                        alors(
+                           choix(
+                              si(
+                                 condition(egalstricte(chx_acces_autorisation,0)),
+                                 alors(
+                                    #( tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; ),
+                                    affecte(
+                                       tableau(
+                                          nomt(tableau_des_auto),
+                                          p(tableau(nomt(v1),p(''T1_chp_nom_source'')))
+                                       ),
+                                       obj(
+                                          #(  ),
+                                          #( "che_autorisation_globale_source" : false , ),
+                                          ("id_autorisation",tableau(nomt(v1),p(''T0_chi_id_autorisation''))),
+                                          ("autorisation_cote_client",0),
+                                          #( "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , ),
+                                          ("cht_condition_js_source",tableau(nomt(v1),p(''T1_cht_condition_js_source''))),
+                                          ("cht_notification_ko_source",tableau(nomt(v1),p(''T1_cht_notification_ko_source''))),
+                                          ("che_pour_sous_liste_autorisation",tableau(nomt(v1),p(''T0_che_pour_sous_liste_autorisation'')))
+                                       )
+                                    )
+                                 )
+                              ),
+                              sinon(
+                                 alors(
+                                    #( on concatène les autorisations générales et particulières array_merge , concat ),
+                                    affecte(
+                                       tableau_des_auto,
+                                       obj((spread(tableau_des_auto)),(spread(autorisations_globales)))
+                                    ),
+                                    declare_variable(
+                                       nom_du_fichier,
+                                       concat(
+                                          ''../rev_'',
+                                          this.__ig1.donnees_retournees.chi_id_projet,
+                                          ''/__fichiers_generes/___autorisations1_pour_acces_'',
+                                          chx_acces_autorisation,
+                                          ''_.json''
+                                       )
+                                    ),
+                                    declare_variable(
+                                       ret,
+                                       await(
+                                          appelf(
+                                             element(this),
+                                             nomf(ecrire_fichier_des_autorisations_pour_un_acces),
+                                             p(tableau_des_auto),
+                                             p(chx_acces_autorisation),
+                                             p(__db1)
+                                          )
+                                       )
+                                    ),
+                                    choix(
+                                       si(
+                                          condition(diffstricte(ret.__xst,__xsu)),
+                                          alors(
+                                             retourner(
+                                                obj(
+                                                   ("__xst",__xer),
+                                                   (
+                                                      "__xme",
+                                                      concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       )
+                                    ),
+                                    boucle_sur_objet_dans(
+                                       pourChaque(dans(declare_variable(i,null()),tt1162.__xva)),
+                                       faire(
+                                          choix(
+                                             si(
+                                                condition(
+                                                   egalstricte(tableau(nomt(tt1162.__xva[i]),p(''T0_chi_id_acces'')),chx_acces_autorisation)
+                                                ),
+                                                alors(
+                                                   #( marquer que l''accès est traité ),
+                                                   affecte(tableau(nomt(tt1162.__xva[i]),p(''acces_ecrit'')),true),
+                                                   break()
+                                                )
+                                             )
+                                          )
+                                       )
+                                    ),
+                                    affecte(tableau_des_auto,obj()),
+                                    #( tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; ),
+                                    affecte(
+                                       tableau(
+                                          nomt(tableau_des_auto),
+                                          p(tableau(nomt(v1),p(''T1_chp_nom_source'')))
+                                       ),
+                                       obj(
+                                          #(  ),
+                                          #( "che_autorisation_globale_source" : false , ),
+                                          ("id_autorisation",tableau(nomt(v1),p(''T0_chi_id_autorisation''))),
+                                          ("autorisation_cote_client",0),
+                                          #( "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , ),
+                                          ("cht_condition_js_source",tableau(nomt(v1),p(''T1_cht_condition_js_source''))),
+                                          ("cht_notification_ko_source",tableau(nomt(v1),p(''T1_cht_notification_ko_source''))),
+                                          ("che_pour_sous_liste_autorisation",tableau(nomt(v1),p(''T0_che_pour_sous_liste_autorisation'')))
+                                       )
+                                    )
+                                 )
+                              )
+                           ),
+                           affecte(chx_acces_autorisation,tableau(nomt(v1),p(''T0_chx_acces_autorisation'')))
+                        )
+                     ),
+                     sinon(
+                        alors(
+                           #( tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; ),
+                           affecte(
+                              tableau(
+                                 nomt(tableau_des_auto),
+                                 p(tableau(nomt(v1),p(''T1_chp_nom_source'')))
+                              ),
+                              obj(
+                                 #(  ),
+                                 #( "che_autorisation_globale_source" : false , ),
+                                 ("id_autorisation",tableau(nomt(v1),p(''T0_chi_id_autorisation''))),
+                                 ("autorisation_cote_client",0),
+                                 #( "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , ),
+                                 ("cht_condition_js_source",tableau(nomt(v1),p(''T1_cht_condition_js_source''))),
+                                 ("cht_notification_ko_source",tableau(nomt(v1),p(''T1_cht_notification_ko_source''))),
+                                 ("che_pour_sous_liste_autorisation",tableau(nomt(v1),p(''T0_che_pour_sous_liste_autorisation'')))
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(supeg(chx_acces_autorisation,1)),
+                  alors(
+                     affecte(
+                        tableau_des_auto,
+                        obj((spread(tableau_des_auto)),(spread(autorisations_globales)))
+                     ),
+                     declare_variable(
+                        nom_du_fichier,
+                        concat(
+                           ''../rev_'',
+                           this.__ig1.donnees_retournees.chi_id_projet,
+                           ''/__fichiers_generes/___autorisations1_pour_acces_'',
+                           chx_acces_autorisation,
+                           ''_.json''
+                        )
+                     ),
+                     declare_variable(
+                        ret,
+                        await(
+                           appelf(
+                              element(this),
+                              nomf(ecrire_fichier_des_autorisations_pour_un_acces),
+                              p(tableau_des_auto),
+                              p(chx_acces_autorisation),
+                              p(__db1)
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(ret.__xst,__xsu)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),tt1162.__xva)),
+                        faire(
+                           choix(
+                              si(
+                                 condition(
+                                    egalstricte(tableau(nomt(tt1162.__xva[i]),p(''T0_chi_id_acces'')),chx_acces_autorisation)
+                                 ),
+                                 alors(
+                                    #( marquer que l''accès est traité ),
+                                    affecte(tableau(nomt(tt1162.__xva[i]),p(''acces_ecrit'')),true),
+                                    break()
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              Pour les accès non traités, on écrit les autorisations globales seulement 
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),tt1162.__xva)),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           non(appelf(element(tt1162.__xva[i]),nomf(hasOwnProperty),p(''acces_ecrit'')))
+                        ),
+                        alors(
+                           declare_variable(
+                              nom_du_fichier,
+                              concat(
+                                 ''../rev_'',
+                                 this.__ig1.donnees_retournees.chi_id_projet,
+                                 ''/__fichiers_generes/___autorisations1_pour_acces_'',
+                                 tableau(nomt(tt1162.__xva[i]),p(''T0_chi_id_acces'')),
+                                 ''_.json''
+                              )
+                           ),
+                           declare_variable(
+                              ret,
+                              await(
+                                 appelf(
+                                    element(this),
+                                    nomf(ecrire_fichier_des_autorisations_pour_un_acces),
+                                    p(tableau_des_auto),
+                                    p(tableau(nomt(tt1162.__xva[i]),p(''T0_chi_id_acces''))),
+                                    p(__db1)
+                                 )
+                              )
+                           ),
+                           choix(
+                              si(
+                                 condition(diffstricte(ret.__xst,__xsu)),
+                                 alors(
+                                    retourner(
+                                       obj(
+                                          ("__xst",__xer),
+                                          (
+                                             "__xme",
+                                             concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           ),
+                           break()
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              le fichier contenant la liste des modules qui ne requièrent pas d''autorisation:
+              __ig1_s.js, _connexion1_s.js
+            ),
+            declare_variable(nom_du_fichier,concat(''../rev_'',this.__ig1.donnees_retournees.chi_id_projet,''/__fichiers_generes/___autorisations1_pour_acces_0_.json'')),
+            declare_variable(
+               ret,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(ecrire_fichier_des_autorisations_pour_un_acces),
+                     p(autorisations_globales),
+                     p(0),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(ret.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              il faut raz les autorisations des utilisateurs en cours de connexion
+            ),
+            declare_variable(repertoire_des_sessions,''''),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.donnees_retournees._CA_,1)),
+                  alors(
+                     choix(
+                        si(condition(egalstricte(this.__ig1.donnees_retournees.chi_id_projet,1)),alors(affecte(repertoire_des_sessions,''./__sessions/''))),
+                        sinonsi(
+                           condition(supeg(this.__ig1.donnees_retournees.chi_id_projet,3)),
+                           alors(affecte(repertoire_des_sessions,concat(''../rev_'',this.__ig1.donnees_retournees.chi_id_projet,''/__sessions/'')))
+                        )
+                     )
+                  )
+               ),
+               sinonsi(condition(supeg(this.__ig1.donnees_retournees._CA_,3)),alors(affecte(repertoire_des_sessions,''./__sessions/'')))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(repertoire_des_sessions,'''')),
+                  alors(
+                     boucle_sur_objet_de(
+                        un_wait(),
+                        pourChaque(
+                           de(declare_constante(dirEntry,null()),appelf(element(Deno),nomf(readDir),p(repertoire_des_sessions)))
+                        ),
+                        faire(
+                           choix(
+                              si(
+                                 condition(egalstricte(dirEntry.isFile,true)),
+                                 alors(
+                                    declare_variable(chemin_de_fichier,plus(repertoire_des_sessions,dirEntry.name)),
+                                    declare_constante(
+                                       text_json,
+                                       await(appelf(element(Deno),nomf(readTextFile),p(chemin_de_fichier)))
+                                    ),
+                                    declare_variable(le_json,appelf(element(JSON),nomf(parse),p(text_json))),
+                                    affecte(le_json.__autorisations_serveur,obj()),
+                                    appelf(
+                                       element(Deno),
+                                       nomf(writeTextFile),
+                                       p(chemin_de_fichier),
+                                       p(appelf(element(JSON),nomf(stringify),p(le_json)))
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_et_actions_apres_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(gererer_les_autorisation_serveur),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",obj.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_apres_supprimer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(gererer_les_autorisation_serveur),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",obj.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_et_tests_apres_page_voir),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(gererer_les_autorisation_serveur),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",obj.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste'')))
+                  ),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj())
+                  )
+               )
+            ),
+            affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''acces_pas_dans'')),''(-1)''),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''acces_pas_dans'')),''(1,2)'')
+                  )
+               )
+            ),
+            retourner(
+               await(appelf(element(this),nomf(filtre1),p(mat),p(d)))
+            )
+         )
+      )
+   )
+)','class autorisations1{
+    /*
+      =============================================================================================================
+    */
+    async ecrire_fichier_des_autorisations_pour_un_acces( tableau_des_auto , chx_acces_autorisation , __db1 ){
+        if(this.__ig1.donnees_retournees._CA_ > 2 && chx_acces_autorisation <= 2){
+            /*
+              l''utilisateur admin ( > 2 ) ne peut pas modifier les autorisations des accès < 2 ...
+            */
+            if(chx_acces_autorisation === 0){
+                /*
+                  ... sauf celui des anonymes
+                */
+            }else{
+                return({"__xst" : __xsu});
+            }
+        }
+        let tableau_des_auto_client={};
+        for(let i in tableau_des_auto){
+            if(i.substr( i.length - 4 ) === ''_.js'' || i.substr( i.length - 5 ) === ''_c.js''){
+                tableau_des_auto_client[i]=tableau_des_auto[i];
+            }
+        }
+        let nom_du_fichier_client=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_'' + chx_acces_autorisation + ''_client.json'';
+        try{
+            this.__ig1.file_put_contents( nom_du_fichier_client , JSON.stringify( tableau_des_auto_client , null , 2 ) );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2( e ) + '']''});
+        }
+        let tableau_des_auto_serveur={};
+        for(let i in tableau_des_auto){
+            if(i.substr( i.length - 4 ) === ''_.js'' || i.substr( i.length - 5 ) === ''_s.js''){
+                tableau_des_auto_serveur[i]=tableau_des_auto[i];
+            }
+        }
+        let nom_du_fichier_serveur=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_'' + chx_acces_autorisation + ''_serveur.json'';
+        try{
+            this.__ig1.file_put_contents( nom_du_fichier_serveur , JSON.stringify( tableau_des_auto_serveur , null , 2 ) );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2( e ) + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async gererer_les_autorisation_serveur( mat , d , __db1=null ){
+        if(__db1 === null){
+            __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
+        }
+        let criteres_select_1162={
+             /* recherche des accès >1 */
+            };
+        let tt1162=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_acces`
+         FROM b1.tbl_acces T0
+        WHERE `T0`.`chi_id_acces` >= 1
+        ;
+        */
+        /*sql_inclure_fin*/ 1162 , criteres_select_1162 , __db1 );
+        if(tt1162.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1162.__xme});
+        }
+        let criteres_select_1151={
+             /* recherche des autorisations globales */
+            };
+        let tt1151=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chp_nom_source`
+         FROM b1.tbl_sources T0
+        WHERE `T0`.`che_autorisation_globale_source` = 1
+        ;
+        */
+        /*sql_inclure_fin*/ 1151 , criteres_select_1151 , __db1 );
+        if(tt1151.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1151.__xme});
+        }
+        let autorisations_globales={
+            "_connexion1_c.js" : {
+                "id_autorisation" : 0 ,
+                "autorisation_cote_client" : true ,
+                "cht_condition_js_source" : null ,
+                "cht_notification_ko_source" : null ,
+                "che_pour_sous_liste_autorisation" : 0
+            } ,
+            "_connexion1_s.js" : {
+                "id_autorisation" : 0 ,
+                "autorisation_cote_client" : true ,
+                "cht_condition_js_source" : null ,
+                "cht_notification_ko_source" : null ,
+                "che_pour_sous_liste_autorisation" : 0
+            } ,
+            "__ig1_c.js" : {
+                "id_autorisation" : 0 ,
+                "autorisation_cote_client" : true ,
+                "cht_condition_js_source" : null ,
+                "cht_notification_ko_source" : null ,
+                "che_pour_sous_liste_autorisation" : 0
+            } ,
+            "__ig1_s.js" : {
+                "id_autorisation" : 0 ,
+                "autorisation_cote_client" : true ,
+                "cht_condition_js_source" : null ,
+                "cht_notification_ko_source" : null ,
+                "che_pour_sous_liste_autorisation" : 0
+            }
+        };
+        for(let k1 in tt1151.__xva){
+            /* autorisations_globales[tt1151.__xva[k1][''T0_chp_nom_source''].substr( 0 , tt1151.__xva[k1][''T0_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : true ,"id_autorisation" : 0 ,"autorisation_cote_client" : true}; */
+            autorisations_globales[tt1151.__xva[k1][''T0_chp_nom_source'']]={
+                "id_autorisation" : /* "che_autorisation_globale_source" : true , */0 ,
+                "autorisation_cote_client" : true ,
+                "cht_condition_js_source" : /* "cht_condition_rev_source" : null , */null ,
+                "cht_notification_ko_source" : null ,
+                "che_pour_sous_liste_autorisation" : 0
+            };
+        }
+        let criteres_select_1152={"T1_chp_nom_source" : /* on récupère les autorisations serveur */''%_s.js''};
+        let tt1152=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_autorisation` , `T0`.`chx_acces_autorisation` , `T0`.`chx_source_autorisation` , `T0`.`che_pour_sous_liste_autorisation` , `T1`.`chp_nom_source` , 
+        `T1`.`cht_condition_rev_source` , `T1`.`cht_condition_js_source` , `T1`.`cht_notification_ko_source`
+         FROM b1.tbl_autorisations T0
+         LEFT JOIN b1.tbl_sources T1 ON T1.chi_id_source = T0.chx_source_autorisation
+        
+        WHERE `T0`.`chx_acces_autorisation` >= 1 
+        ORDER BY `T0`.`chx_acces_autorisation` ASC
+        ;
+        */
+        /*sql_inclure_fin*/ 1152 , criteres_select_1152 , __db1 );
+        if(tt1152.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1152.__xme});
+        }
+        /* this.__ig1.ma_trace1("tt1152=",tt1152); */
+        let chx_acces_autorisation=0;
+        let tableau_des_auto={};
+        for(let k1 in tt1152.__xva){
+            let v1=tt1152.__xva[k1];
+            if(chx_acces_autorisation !== v1[''T0_chx_acces_autorisation'']){
+                if(chx_acces_autorisation === 0){
+                    /* tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; */
+                    tableau_des_auto[v1[''T1_chp_nom_source'']]={
+                         /*  */
+                         /* "che_autorisation_globale_source" : false , */
+                        "id_autorisation" : v1[''T0_chi_id_autorisation''] ,
+                        "autorisation_cote_client" : 0 ,
+                         /* "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , */
+                        "cht_condition_js_source" : v1[''T1_cht_condition_js_source''] ,
+                        "cht_notification_ko_source" : v1[''T1_cht_notification_ko_source''] ,
+                        "che_pour_sous_liste_autorisation" : v1[''T0_che_pour_sous_liste_autorisation'']
+                    };
+                }else{
+                    /* on concatène les autorisations générales et particulières array_merge , concat */
+                    tableau_des_auto={ ...tableau_des_auto  , ...autorisations_globales };
+                    let nom_du_fichier=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_'' + chx_acces_autorisation + ''_.json'';
+                    let ret=await this.ecrire_fichier_des_autorisations_pour_un_acces( tableau_des_auto , chx_acces_autorisation , __db1 );
+                    if(ret.__xst !== __xsu){
+                        return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+                    }
+                    for(let i in tt1162.__xva){
+                        if(tt1162.__xva[i][''T0_chi_id_acces''] === chx_acces_autorisation){
+                            /* marquer que l''accès est traité */
+                            tt1162.__xva[i][''acces_ecrit'']=true;
+                            break;
+                        }
+                    }
+                    tableau_des_auto={};
+                    /* tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; */
+                    tableau_des_auto[v1[''T1_chp_nom_source'']]={
+                         /*  */
+                         /* "che_autorisation_globale_source" : false , */
+                        "id_autorisation" : v1[''T0_chi_id_autorisation''] ,
+                        "autorisation_cote_client" : 0 ,
+                         /* "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , */
+                        "cht_condition_js_source" : v1[''T1_cht_condition_js_source''] ,
+                        "cht_notification_ko_source" : v1[''T1_cht_notification_ko_source''] ,
+                        "che_pour_sous_liste_autorisation" : v1[''T0_che_pour_sous_liste_autorisation'']
+                    };
+                }
+                chx_acces_autorisation=v1[''T0_chx_acces_autorisation''];
+            }else{
+                /* tableau_des_auto[v1[''T1_chp_nom_source''].substr( 0 , v1[''T1_chp_nom_source''].length - 5 )]={"che_autorisation_globale_source" : false ,"id_autorisation" : v1[''T0_chi_id_autorisation''] ,"autorisation_cote_client" : 0}; */
+                tableau_des_auto[v1[''T1_chp_nom_source'']]={
+                     /*  */
+                     /* "che_autorisation_globale_source" : false , */
+                    "id_autorisation" : v1[''T0_chi_id_autorisation''] ,
+                    "autorisation_cote_client" : 0 ,
+                     /* "cht_condition_rev_source" : v1[''T1_cht_condition_rev_source''] , */
+                    "cht_condition_js_source" : v1[''T1_cht_condition_js_source''] ,
+                    "cht_notification_ko_source" : v1[''T1_cht_notification_ko_source''] ,
+                    "che_pour_sous_liste_autorisation" : v1[''T0_che_pour_sous_liste_autorisation'']
+                };
+            }
+        }
+        if(chx_acces_autorisation >= 1){
+            tableau_des_auto={ ...tableau_des_auto  , ...autorisations_globales };
+            let nom_du_fichier=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_'' + chx_acces_autorisation + ''_.json'';
+            let ret=await this.ecrire_fichier_des_autorisations_pour_un_acces( tableau_des_auto , chx_acces_autorisation , __db1 );
+            if(ret.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+            }
+            for(let i in tt1162.__xva){
+                if(tt1162.__xva[i][''T0_chi_id_acces''] === chx_acces_autorisation){
+                    /* marquer que l''accès est traité */
+                    tt1162.__xva[i][''acces_ecrit'']=true;
+                    break;
+                }
+            }
+        }
+        /*
+          Pour les accès non traités, on écrit les autorisations globales seulement 
+        */
+        for(let i in tt1162.__xva){
+            if(!tt1162.__xva[i].hasOwnProperty( ''acces_ecrit'' )){
+                let nom_du_fichier=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_'' + tt1162.__xva[i][''T0_chi_id_acces''] + ''_.json'';
+                let ret=await this.ecrire_fichier_des_autorisations_pour_un_acces( tableau_des_auto , tt1162.__xva[i][''T0_chi_id_acces''] , __db1 );
+                if(ret.__xst !== __xsu){
+                    return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+                }
+                break;
+            }
+        }
+        /*
+          le fichier contenant la liste des modules qui ne requièrent pas d''autorisation:
+          __ig1_s.js, _connexion1_s.js
+        */
+        let nom_du_fichier=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/___autorisations1_pour_acces_0_.json'';
+        let ret=await this.ecrire_fichier_des_autorisations_pour_un_acces( autorisations_globales , 0 , __db1 );
+        if(ret.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }
+        /*
+          il faut raz les autorisations des utilisateurs en cours de connexion
+        */
+        let repertoire_des_sessions='''';
+        if(this.__ig1.donnees_retournees._CA_ === 1){
+            if(this.__ig1.donnees_retournees.chi_id_projet === 1){
+                repertoire_des_sessions=''./__sessions/'';
+            }else if(this.__ig1.donnees_retournees.chi_id_projet >= 3){
+                repertoire_des_sessions=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__sessions/'';
+            }
+        }else if(this.__ig1.donnees_retournees._CA_ >= 3){
+            repertoire_des_sessions=''./__sessions/'';
+        }
+        if(repertoire_des_sessions !== ''''){
+            for await (const dirEntry of Deno.readDir( repertoire_des_sessions )){
+                if(dirEntry.isFile === true){
+                    let chemin_de_fichier=repertoire_des_sessions + dirEntry.name;
+                    const text_json=await Deno.readTextFile( chemin_de_fichier );
+                    let le_json=JSON.parse( text_json );
+                    le_json.__autorisations_serveur={};
+                    Deno.writeTextFile( chemin_de_fichier , JSON.stringify( le_json ) );
+                }
+            }
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async tests_et_actions_apres_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        let obj=await this.gererer_les_autorisation_serveur( mat , d , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : obj.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async actions_apres_supprimer( mat , d , fo1 , __xva_avant , __db1 ){
+        let obj=await this.gererer_les_autorisation_serveur( mat , d , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : obj.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async actions_et_tests_apres_page_voir( mat , d , __xva_avant , __db1 ){
+        let obj=await this.gererer_les_autorisation_serveur( mat , d , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : obj.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        }
+        this.__ig1.donnees_recues.__xva.__complements_sous_liste[''acces_pas_dans'']=''(-1)'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva.__complements_sous_liste[''acces_pas_dans'']=''(1,2)'';
+        }
+        return(await this.filtre1( mat , d ));
+    }
+}','0',NULL,'les autorisations','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1040','autorisations1_c.js','definition_de_classe(
+   nom_classe(autorisations1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(f1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            bascule(
+               quand(mat[d][1]),
+               est(valeur(''gererer_les_autorisation_serveur''),faire(break())),
+               est(
+                  valeur(''xxx''),
+                  faire(
+                     #(
+                       this.__ig1.fermer_la_sous_fenetre();
+                       this.entree_module( null );
+                     ),
+                     break()
+                  )
+               ),
+               est(
+                  valeurNonPrevue(),
+                  faire(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat(''dans l\''interface client "'',mat[d][1],''" n\''est pas traitée ou bien comporte une erreur'')))
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
+         contenu(
+            affecte(this.__ig1,__ig1),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
+               faire(
+                  affecte(this.filtres[i],obj()),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
+                     faire(
+                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               aa,
+               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi,''_liste1'')))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(aa,null)),
+                  alors(
+                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.liste1)),
+                        faire(affecte(this.filtres.liste1[i],??(jso[i],this.tableau_des_filtres.liste1[i].défaut)))
+                     )
+                  )
+               )
+            ),
+            affectop(
+               ''+='',
+               this.vv_ecran_liste_boutons_avant,
+               concat(
+                  ''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('',
+                  this.moi,
+                  ''),f1(page_creer1()))" title="création'',
+                  this.DUN_DUNE_ELEMENT_GERE,
+                  ''" >'',
+                  this.__ig1.les_svg.nouveau_document,
+                  ''</button>''
+               )
+            ),
+            affectop(''+='',this.vv_ecran_liste_boutons_avant,concat(''<button class="yy_b1 yy__xif" rev_clic1="pm1(m1(n1('',this.moi,''),f1(gererer_les_autorisation_serveur())))" data-indicateur_graphique2="bouton_generer_les_autorisations" title="" >générer les autorisations</button>''))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            affectop(''+='',lst,''<div class="yy_act1">''),
+            declare_variable(peut_gerer_cette_autorisation,false),
+            choix(
+               si(
+                  condition(et(sup(le_colis1._CA_,2),sup(le_colis1.chi_id_utilisateur,1))),
+                  alors(
+                     choix(
+                        si(
+                           condition(ou(egalstricte(tup.T0_chx_acces_autorisation,0),sup(tup.T0_chx_acces_autorisation,2))),
+                           alors(affecte(peut_gerer_cette_autorisation,true))
+                        )
+                     )
+                  )
+               ),
+               sinon(alors(affecte(peut_gerer_cette_autorisation,true)))
+            ),
+            choix(
+               si(
+                  condition(egalstricte(peut_gerer_cette_autorisation,true)),
+                  alors(
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_confirmation_supprimer1(chi_id_autorisation('',
+                           tup.T0_chi_id_autorisation,
+                           '')))))">'',
+                           this.__ig1.les_svg.poubelle,
+                           ''</button>''
+                        )
+                     ),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_modification1(chi_id_autorisation('',
+                           tup.T0_chi_id_autorisation,
+                           '')))))">'',
+                           this.__ig1.les_svg.editer,
+                           ''</button>''
+                        )
+                     ),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_duplication1(chi_id_autorisation('',
+                           tup.T0_chi_id_autorisation,
+                           '')))))">'',
+                           this.__ig1.les_svg.dupliquer,
+                           ''</button>''
+                        )
+                     )
+                  )
+               ),
+               sinon(
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')),affectop(''+='',lst,concat(''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'',this.__ig1.les_svg.editer,''</button>'')),affectop(''+='',lst,concat(''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'',this.__ig1.les_svg.dupliquer,''</button>'')))
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      )
+   )
+)','class autorisations1{
+    /*
+      =============================================================================================================
+    */
+    f1( mat , d , le_colis1=null ){
+        switch (mat[d][1]){
+            case ''gererer_les_autorisation_serveur'' : break;
+            case ''xxx'' :
+                /*
+                  this.__ig1.fermer_la_sous_fenetre();
+                  this.entree_module( null );
+                */
+                break;
+                
+            default:
+                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
+                
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    constructor( mat , d , __ig1 ){
+        this.__ig1=__ig1;
+        for(let i in this.tableau_des_filtres){
+            this.filtres[i]={};
+            for(let j in this.tableau_des_filtres[i]){
+                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
+            }
+        }
+        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi + ''_liste1'' );
+        if(aa !== null){
+            let jso=JSON.parse( aa );
+            for(let i in this.tableau_des_filtres.liste1){
+                this.filtres.liste1[i]=jso[i]??this.tableau_des_filtres.liste1[i].défaut;
+            }
+        }
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('' + this.moi + ''),f1(page_creer1()))" title="création'' + this.DUN_DUNE_ELEMENT_GERE + ''" >'' + this.__ig1.les_svg.nouveau_document + ''</button>'';
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_b1 yy__xif" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(gererer_les_autorisation_serveur())))" data-indicateur_graphique2="bouton_generer_les_autorisations" title="" >générer les autorisations</button>'';
+    }
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        lst+=''<div class="yy_act1">'';
+        let peut_gerer_cette_autorisation=false;
+        if(le_colis1._CA_ > 2 && le_colis1.chi_id_utilisateur > 1){
+            if(tup.T0_chx_acces_autorisation === 0 || tup.T0_chx_acces_autorisation > 2){
+                peut_gerer_cette_autorisation=true;
+            }
+        }else{
+            peut_gerer_cette_autorisation=true;
+        }
+        if(peut_gerer_cette_autorisation === true){
+            lst+=''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_autorisation('' + tup.T0_chi_id_autorisation + '')))))">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_autorisation('' + tup.T0_chi_id_autorisation + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_duplication1(chi_id_autorisation('' + tup.T0_chi_id_autorisation + '')))))">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }
+        lst+=''</div>'';
+        return lst;
+    }
+}','0',NULL,'les autorisations','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1041','autorisations2_s.js','definition_de_classe(
+   nom_classe(autorisations2),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
+         contenu(
+            affecte(tableau(nomt(criteres_xxxx),p(''source_comme_c_js'')),''_c.js''),
+            #( voir exemple dans groupes2_s.js )
+         )
+      )
+   )
+)','class autorisations2{
+    /*
+      =============================================================================================================
+    */
+    ajoute_criteres_sous_liste2( criteres_xxxx ){
+        criteres_xxxx[''source_comme_c_js'']=''_c.js'';
+        /* voir exemple dans groupes2_s.js */
+    }
+}','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1042','menus1_c.js','definition_de_classe(
+   nom_classe(menus1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(recupere_methodes1),argument(mat),argument(d),argument(données)),
+         contenu(
+            declare_variable(vv_liste_des_methodes,''''),
+            choix(
+               si(
+                  condition(appelf(element(données.__xva),nomf(hasOwnProperty),p(''chp_nom_source''))),
+                  alors(
+                     #(
+                       c''est un js, il faut le traiter dynamiquement
+                     ),
+                     declare_variable(parseur_javascript,null),
+                     essayer(
+                        faire(affecte(parseur_javascript,window.acorn.Parser)),
+                        sierreur(
+                           e,
+                           faire(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''erreur de chargement du parseur js '',appelf(element(this.__ig1.__m_rev1),nomf(nl2),p(e)))
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     declare_variable(tableau_des_commentaires_js,[]),
+                     declare_variable(obj,null),
+                     essayer(
+                        faire(
+                           affecte(
+                              obj,
+                              appelf(
+                                 element(parseur_javascript),
+                                 nomf(parse),
+                                 p(tableau(nomt(données.__xva),p(''cht_genere_source''))),
+                                 p(obj(("ecmaVersion",''latest''),("sourceType",''module''),("ranges",false),("onComment",tableau_des_commentaires_js)))
+                              )
+                           )
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(appelf(element(this.__ig1),nomf(nl2),p()),'' <br />erreur dans le javascript :'',e.message)
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     #(
+                       ===========================================================================
+                       transformation de l''ast du js en rev 
+                     ),
+                     declare_variable(
+                        obj1,
+                        appelf(
+                           nomf(
+                              tableau(
+                                 nomt(tableau(nomt(this.__variables_module),p(''objet_conversion_ast_js_vers_rev''))),
+                                 p(''traite_ast'')
+                              )
+                           ),
+                           p(obj.body),
+                           p(tableau_des_commentaires_js),
+                           p(obj())
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(obj1.__xst,__xsu)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(
+                                          ''erreur de transformation du js en rev '',
+                                          chi_id_source,
+                                          ''['',
+                                          appelf(element(this.__ig1),nomf(nl2),p()),
+                                          '']''
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     #(
+                       ===========================================================================
+                       on transforme le ast du js en rev 
+                     ),
+                     declare_variable(obj2,appelf(element(this.__ig1.__rev1),nomf(rev_tm),p(obj1.__xva))),
+                     choix(
+                        si(
+                           condition(diffstricte(obj2.__xst,__xsu)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    ("__xme",appelf(element(this.__ig1),nomf(nl2),p()))
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     declare_variable(mat1,obj2.__xva),
+                     declare_variable(l01,mat1.length),
+                     boucle(
+                        initialisation(declare_variable(i,1)),
+                        condition(inf(i,l01)),
+                        increment(affecte(i,mat1[i][12])),
+                        faire(
+                           choix(
+                              si(
+                                 condition(et(egalstricte(mat1[i][1],''definition_de_classe''),egalstricte(mat1[i][2],''f''))),
+                                 alors(
+                                    boucle(
+                                       initialisation(declare_variable(j,plus(i,1))),
+                                       condition(inf(j,l01)),
+                                       increment(affecte(j,mat1[j][12])),
+                                       faire(
+                                          choix(
+                                             si(
+                                                condition(et(egalstricte(mat1[j][1],''contenu''),egalstricte(mat1[j][2],''f''))),
+                                                alors(
+                                                   boucle(
+                                                      initialisation(declare_variable(k,plus(j,1))),
+                                                      condition(inf(k,l01)),
+                                                      increment(affecte(k,mat1[k][12])),
+                                                      faire(
+                                                         choix(
+                                                            si(
+                                                               condition(et(egalstricte(mat1[k][1],''méthode''),egalstricte(mat1[k][2],''f''))),
+                                                               alors(
+                                                                  boucle(
+                                                                     initialisation(declare_variable(l,plus(k,1))),
+                                                                     condition(inf(l,l01)),
+                                                                     increment(affecte(l,mat1[l][12])),
+                                                                     faire(
+                                                                        choix(
+                                                                           si(
+                                                                              condition(et(egalstricte(mat1[l][1],''definition''),egalstricte(mat1[l][2],''f''))),
+                                                                              alors(
+                                                                                 boucle(
+                                                                                    initialisation(declare_variable(m,plus(l,1))),
+                                                                                    condition(inf(m,l01)),
+                                                                                    increment(affecte(m,mat1[m][12])),
+                                                                                    faire(
+                                                                                       choix(
+                                                                                          si(
+                                                                                             condition(
+                                                                                                et(
+                                                                                                   egalstricte(mat1[m][1],''nom''),
+                                                                                                   egalstricte(mat1[m][2],''f''),
+                                                                                                   egalstricte(mat1[m][8],1),
+                                                                                                   egalstricte(
+                                                                                                      tableau(
+                                                                                                         nomt(
+                                                                                                            tableau(nomt(mat1),p(plus(m,1)))
+                                                                                                         ),
+                                                                                                         p(2)
+                                                                                                      ),
+                                                                                                      ''c''
+                                                                                                   ),
+                                                                                                   egalstricte(
+                                                                                                      appelf(
+                                                                                                         element(
+                                                                                                            tableau(
+                                                                                                               nomt(
+                                                                                                                  tableau(nomt(mat1),p(plus(m,1)))
+                                                                                                               ),
+                                                                                                               p(1)
+                                                                                                            )
+                                                                                                         ),
+                                                                                                         nomf(substr),
+                                                                                                         p(0),
+                                                                                                         p(7)
+                                                                                                      ),
+                                                                                                      ''entree_''
+                                                                                                   )
+                                                                                                )
+                                                                                             ),
+                                                                                             alors(
+                                                                                                affectop(''+='',vv_liste_des_methodes,''<button class="yy_b1" rev_clic1="''),
+                                                                                                affectop(
+                                                                                                   ''+='',
+                                                                                                   vv_liste_des_methodes,
+                                                                                                   concat(
+                                                                                                      ''m1(n1(__ig1),f1(maj_contenu(type_cible(valeur_constante),id(chp_methode_menu),valeur(valeur_constante('',
+                                                                                                      tableau(
+                                                                                                         nomt(
+                                                                                                            tableau(nomt(mat1),p(plus(m,1)))
+                                                                                                         ),
+                                                                                                         p(1)
+                                                                                                      ),
+                                                                                                      '')))))''
+                                                                                                   )
+                                                                                                ),
+                                                                                                affectop(
+                                                                                                   ''+='',
+                                                                                                   vv_liste_des_methodes,
+                                                                                                   concat(
+                                                                                                      ''">'',
+                                                                                                      tableau(
+                                                                                                         nomt(
+                                                                                                            tableau(nomt(mat1),p(plus(m,1)))
+                                                                                                         ),
+                                                                                                         p(1)
+                                                                                                      ),
+                                                                                                      ''</button>''
+                                                                                                   )
+                                                                                                )
+                                                                                             )
+                                                                                          )
+                                                                                       )
+                                                                                    )
+                                                                                 )
+                                                                              )
+                                                                           )
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      )
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            affecte(appelf(element(document),nomf(getElementById),p(''vv_liste_des_methodes''),prop(innerHTML)),vv_liste_des_methodes),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(affiche_methodes),argument(mat),argument(d)),
+         contenu(
+            declare_variable(champ,''''),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,mat.length)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''champ''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              champ,
+                              tableau(
+                                 nomt(
+                                    tableau(nomt(mat),p(plus(i,1)))
+                                 ),
+                                 p(1)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(champ,'''')),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''champ vide'',appelf(element(__ig1),nomf(nl2),p(e)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               chi_id_autorisation,
+               appelf(
+                  nomf(parseInt),
+                  p(appelf(element(document),nomf(getElementById),p(champ),prop(value)))
+               )
+            ),
+            choix(
+               si(
+                  condition(appelf(nomf(isNaN),p(chi_id_autorisation))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''champ vide'',appelf(element(__ig1),nomf(nl2),p(e)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            appelf(
+               element(this.__ig1),
+               nomf(envoyer_un_colis_au_worker),
+               p(
+                  obj(
+                     (
+                        "__xac",
+                        concat(
+                           ''pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(recupere_methodes1(chi_id_autorisation('',
+                           chi_id_autorisation,
+                           '')))))''
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
+         contenu(
+            affecte(this.__ig1,__ig1),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
+               faire(
+                  affecte(this.filtres[i],obj()),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
+                     faire(
+                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               aa,
+               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi,''_liste1'')))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(aa,null)),
+                  alors(
+                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.liste1)),
+                        faire(affecte(this.filtres.liste1[i],??(jso[i],this.tableau_des_filtres.liste1[i].défaut)))
+                     )
+                  )
+               )
+            ),
+            affectop(
+               ''+='',
+               this.vv_ecran_liste_boutons_avant,
+               concat(
+                  ''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('',
+                  this.moi,
+                  ''),f1(page_creer1()))" title="création'',
+                  this.DUN_DUNE_ELEMENT_GERE,
+                  ''" >'',
+                  this.__ig1.les_svg.nouveau_document,
+                  ''</button>''
+               )
+            ),
+            #(
+              pré chargement du module externe acorn car on peut en avoir besoin
+              lors de la modification d''un menu
+            ),
+            appelf(element(this.__ig1),nomf(charger_script_dynamique),p(''/f0?n0=bibliotheques_externes/acorn1_c.js'')),
+            affecte(
+               tableau(nomt(this.__variables_module),p(''objet_conversion_ast_js_vers_rev'')),
+               new(appelf(nomf(w_ast_js_vers_rev1),p(''#objet_conversion_ast_js_vers_rev''),p(__ig1)))
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(page_modification1)),
+         contenu(
+            fonction(
+               definition(nom(ajouter__avant__chp_methode_menu)),
+               contenu(
+                  declare_variable(var_boutons_avant1,[]),
+                  appelf(element(var_boutons_avant1),nomf(push),p(concat(''<button class="yy_b1 yy__3" rev_clic1="m1(n1('',this.moi,''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>'')))
+               )
+            ),
+            fonction(
+               definition(nom(ajouter__après__cht_condition_menu)),
+               contenu(declare_variable(var_boutons_avant2,[]),appelf(element(var_boutons_avant2),nomf(push),p(''<button class="yy_b1 yy__3" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(rev_vers_js1(zone_source(cht_condition_menu),zone_resultat(cht_condition_js_menu))))" title="convertir de rev versjs" >↧rev->js↧</button>'')),appelf(element(var_boutons_avant2),nomf(push),p(''<button class="yy_b1 yy__1" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(js_vers_rev1(zone_source(cht_condition_js_menu),zone_resultat(cht_condition_menu),normaliser_le_rev(1))))" title="convertir de js vers rev" >↥js->rev↥</button>'')))
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(page_creer1)),
+         contenu(
+            fonction(
+               definition(nom(ajouter__avant__chp_methode_menu)),
+               contenu(
+                  declare_variable(var_boutons_avant1,[]),
+                  appelf(element(var_boutons_avant1),nomf(push),p(concat(''<div class="yy_b1 yy__3" rev_clic1="m1(n1('',this.moi,''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</div>'')))
+               )
+            )
+         )
+      )
+   )
+)','class menus1{
+    /*
+      =============================================================================================================
+    */
+    recupere_methodes1( mat , d , données ){
+        let vv_liste_des_methodes='''';
+        if(données.__xva.hasOwnProperty( ''chp_nom_source'' )){
+            /*
+              c''est un js, il faut le traiter dynamiquement
+            */
+            let parseur_javascript=null;
+            try{
+                parseur_javascript=window.acorn.Parser;
+            }catch(e){
+                return({"__xst" : __xer ,"__xme" : ''erreur de chargement du parseur js '' + this.__ig1.__m_rev1.nl2( e )});
+            }
+            let tableau_des_commentaires_js=[];
+            let obj=null;
+            try{
+                obj=parseur_javascript.parse( données.__xva[''cht_genere_source''] , {"ecmaVersion" : ''latest'' ,"sourceType" : ''module'' ,"ranges" : false ,"onComment" : tableau_des_commentaires_js} );
+            }catch(e){
+                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2() + '' <br />erreur dans le javascript :'' + e.message});
+            }
+            /*
+              =============================================================================================
+              transformation de l''ast du js en rev 
+            */
+            let obj1=this.__variables_module[''objet_conversion_ast_js_vers_rev''][''traite_ast'']( obj.body , tableau_des_commentaires_js , {} );
+            if(obj1.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : ''erreur de transformation du js en rev '' + chi_id_source + ''['' + this.__ig1.nl2() + '']''});
+            }
+            /*
+              =============================================================================================
+              on transforme le ast du js en rev 
+            */
+            let obj2=this.__ig1.__rev1.rev_tm( obj1.__xva );
+            if(obj2.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+            }
+            let mat1=obj2.__xva;
+            let l01=mat1.length;
+            for( let i=1 ; i < l01 ; i=mat1[i][12] ){
+                if(mat1[i][1] === ''definition_de_classe'' && mat1[i][2] === ''f''){
+                    for( let j=i + 1 ; j < l01 ; j=mat1[j][12] ){
+                        if(mat1[j][1] === ''contenu'' && mat1[j][2] === ''f''){
+                            for( let k=j + 1 ; k < l01 ; k=mat1[k][12] ){
+                                if(mat1[k][1] === ''méthode'' && mat1[k][2] === ''f''){
+                                    for( let l=k + 1 ; l < l01 ; l=mat1[l][12] ){
+                                        if(mat1[l][1] === ''definition'' && mat1[l][2] === ''f''){
+                                            for( let m=l + 1 ; m < l01 ; m=mat1[m][12] ){
+                                                if(mat1[m][1] === ''nom''
+                                                       && mat1[m][2] === ''f''
+                                                       && mat1[m][8] === 1
+                                                       && mat1[m + 1][2] === ''c''
+                                                       && mat1[m + 1][1].substr( 0 , 7 ) === ''entree_''
+                                                ){
+                                                    vv_liste_des_methodes+=''<button class="yy_b1" rev_clic1="'';
+                                                    vv_liste_des_methodes+=''m1(n1(__ig1),f1(maj_contenu(type_cible(valeur_constante),id(chp_methode_menu),valeur(valeur_constante('' + mat1[m + 1][1] + '')))))'';
+                                                    vv_liste_des_methodes+=''">'' + mat1[m + 1][1] + ''</button>'';
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        document.getElementById( ''vv_liste_des_methodes'' ).innerHTML=vv_liste_des_methodes;
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    affiche_methodes( mat , d ){
+        let champ='''';
+        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
+            if(mat[i][1] === ''champ'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                champ=mat[i + 1][1];
+            }
+        }
+        if(champ === ''''){
+            return({"__xst" : __xer ,"__xme" : ''champ vide'' + __ig1.nl2( e )});
+        }
+        let chi_id_autorisation=parseInt( document.getElementById( champ ).value );
+        if(isNaN( chi_id_autorisation )){
+            return({"__xst" : __xer ,"__xme" : ''champ vide'' + __ig1.nl2( e )});
+        }
+        this.__ig1.envoyer_un_colis_au_worker( {"__xac" : ''pm1(m1(n1('' + this.moi + ''),f1(recupere_methodes1(chi_id_autorisation('' + chi_id_autorisation + '')))))''} );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    constructor( mat , d , __ig1 ){
+        this.__ig1=__ig1;
+        for(let i in this.tableau_des_filtres){
+            this.filtres[i]={};
+            for(let j in this.tableau_des_filtres[i]){
+                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
+            }
+        }
+        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi + ''_liste1'' );
+        if(aa !== null){
+            let jso=JSON.parse( aa );
+            for(let i in this.tableau_des_filtres.liste1){
+                this.filtres.liste1[i]=jso[i]??this.tableau_des_filtres.liste1[i].défaut;
+            }
+        }
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('' + this.moi + ''),f1(page_creer1()))" title="création'' + this.DUN_DUNE_ELEMENT_GERE + ''" >'' + this.__ig1.les_svg.nouveau_document + ''</button>'';
+        /*
+          pré chargement du module externe acorn car on peut en avoir besoin
+          lors de la modification d''un menu
+        */
+        this.__ig1.charger_script_dynamique( ''/f0?n0=bibliotheques_externes/acorn1_c.js'' );
+        this.__variables_module[''objet_conversion_ast_js_vers_rev'']=new w_ast_js_vers_rev1( ''#objet_conversion_ast_js_vers_rev'' , __ig1 );
+    }
+    /*
+      =============================================================================================================
+    */
+    page_modification1(){
+        function ajouter__avant__chp_methode_menu(){
+            let var_boutons_avant1=[];
+            var_boutons_avant1.push( ''<button class="yy_b1 yy__3" rev_clic1="m1(n1('' + this.moi + ''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</button>'' );
+        }
+        function ajouter__après__cht_condition_menu(){
+            let var_boutons_avant2=[];
+            var_boutons_avant2.push( ''<button class="yy_b1 yy__3" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(rev_vers_js1(zone_source(cht_condition_menu),zone_resultat(cht_condition_js_menu))))" title="convertir de rev versjs" >↧rev->js↧</button>'' );
+            var_boutons_avant2.push( ''<button class="yy_b1 yy__1" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(js_vers_rev1(zone_source(cht_condition_js_menu),zone_resultat(cht_condition_menu),normaliser_le_rev(1))))" title="convertir de js vers rev" >↥js->rev↥</button>'' );
+        }
+    }
+    /*
+      =============================================================================================================
+    */
+    page_creer1(){
+        function ajouter__avant__chp_methode_menu(){
+            let var_boutons_avant1=[];
+            var_boutons_avant1.push( ''<div class="yy_b1 yy__3" rev_clic1="m1(n1('' + this.moi + ''),f1(affiche_methodes(champ(chx_autorisation_menu))))" title="méthodes" >méthodes</div>'' );
+        }
+    }
+}','0',NULL,'les menus','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1043','acces1_c.js','definition_de_classe(
+   nom_classe(acces1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(enregister_le_menu_de_l_acces2),argument(mat),argument(d)),
+         contenu(
+            appelf(element(this.__ig1),nomf(fermer_la_sous_fenetre),p(null)),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(enregistrer_le_menu2),argument(evenement),argument(reference_arbre)),
+         contenu(
+            declare_variable(id_original,appelf(element(reference_arbre.reference_zone_triable),nomf(getAttribute),p(''data-id_original_pour_tri''))),
+            declare_variable(
+               chi_id_acces,
+               appelf(
+                  nomf(parseInt),
+                  p(
+                     appelf(
+                        element(appelf(element(document),nomf(getElementById),p(id_original))),
+                        nomf(getAttribute),
+                        p(''data-chi_id_acces'')
+                     )
+                  ),
+                  p(10)
+               )
+            ),
+            declare_variable(
+               le_json,
+               appelf(
+                  element(appelf(element(JSON),nomf(stringify),p(reference_arbre.arbre))),
+                  nomf(replace),
+                  p(/rev_svg_dans_menu0/g),
+                  p(''rev_svg_dans_menu1'')
+               )
+            ),
+            declare_variable(
+               le_html,
+               appelf(
+                  element(appelf(element(document),nomf(getElementById),p(id_original),prop(innerHTML))),
+                  nomf(replace),
+                  p(/rev_svg_dans_menu0/g),
+                  p(''rev_svg_dans_menu1'')
+               )
+            ),
+            declare_variable(
+               obj,
+               obj(
+                  ("__xac",concat(''pm1(m1(n1('',this.moi,''),f1(enregister_le_menu_de_l_acces2())))'')),
+                  ("__xva",obj(("chi_id_acces",chi_id_acces),("le_json",le_json),("le_html",le_html)))
+               )
+            ),
+            appelf(element(this.__ig1),nomf(envoyer_un_colis_au_worker),p(obj)),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ajouter_une_branche_au_menu1),argument(evenement),argument(reference_arbre)),
+         contenu(
+            declare_variable(id_original,appelf(element(reference_arbre.reference_zone_triable),nomf(getAttribute),p(''data-id_original_pour_tri''))),
+            choix(
+               si(
+                  condition(egalstricte(id_original,''liste_des_menus'')),
+                  alors(
+                     declare_variable(max,0),
+                     boucle(
+                        initialisation(declare_variable(i,0)),
+                        condition(inf(i,reference_arbre.arbre.length)),
+                        increment(i++),
+                        faire(
+                           choix(
+                              si(condition(sup(reference_arbre.arbre[i].id_interne,max)),alors(affecte(max,reference_arbre.arbre[i].id_interne)))
+                           )
+                        )
+                     ),
+                     postinc(max),
+                     declare_variable(
+                        a,
+                        obj(
+                           ("id_interne",max),
+                           ("id_interne_parent",0),
+                           ("replie",0),
+                           ("contient_des_enfants",0),
+                           ("contenu",concat("nouvelle branche ",max)),
+                           ("attributs",obj())
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(egalstricte(id_original,''liste_des_menus'')),
+                           alors(
+                              affecte(tableau(nomt(a),p("attributs")),obj(("data-liste_des_menus",1)))
+                           )
+                        )
+                     ),
+                     appelf(
+                        element(reference_arbre.arbre),
+                        nomf(splice),
+                        p(0),
+                        p(0),
+                        p(a)
+                     ),
+                     appelf(element(reference_arbre),nomf(action_externe_sur_arbre),p(''ajoute_branche''),p(reference_arbre.arbre))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(modification_branche),argument(mat),argument(d)),
+         contenu(
+            declare_variable(id_interne,0),
+            declare_variable(cle_aleatoire,''''),
+            declare_variable(indice,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(''id_interne'',mat[i][1]),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              id_interne,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     ),
+                     sinonsi(
+                        condition(
+                           et(
+                              egalstricte(''cle_aleatoire'',mat[i][1]),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              cle_aleatoire,
+                              tableau(
+                                 nomt(
+                                    tableau(nomt(mat),p(plus(i,1)))
+                                 ),
+                                 p(1)
+                              )
+                           )
+                        )
+                     ),
+                     sinonsi(
+                        condition(
+                           et(
+                              egalstricte(''indice'',mat[i][1]),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              indice,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(sup(id_interne,0),diffstricte(cle_aleatoire,''''))),
+                  alors(
+                     declare_variable(id_racine,concat(''liste_des_menus_'',cle_aleatoire)),
+                     declare_variable(
+                        les_elements,
+                        appelf(
+                           element(appelf(element(document),nomf(getElementById),p(id_racine))),
+                           nomf(querySelectorAll),
+                           p(concat(''[data-id_interne="'',id_interne,''"]''))
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(egalstricte(les_elements.length,1)),
+                           alors(
+                              appelf(
+                                 element(this.__ig1),
+                                 nomf(maj_htm1),
+                                 p(les_elements[0]),
+                                 p(
+                                    appelf(element(document),nomf(getElementById),p(concat(''libelle_'',cle_aleatoire)),prop(value))
+                                 )
+                              ),
+                              appelf(
+                                 element(les_elements[0]),
+                                 nomf(setAttribute),
+                                 p(''data-separateur''),
+                                 p(
+                                    appelf(element(document),nomf(getElementById),p(concat(''separateur_'',cle_aleatoire)),prop(value))
+                                 )
+                              ),
+                              appelf(
+                                 element(les_elements[0].parentNode),
+                                 nomf(setAttribute),
+                                 p(''data-separateur''),
+                                 p(
+                                    appelf(element(document),nomf(getElementById),p(concat(''separateur_'',cle_aleatoire)),prop(value))
+                                 )
+                              ),
+                              appelf(
+                                 element(les_elements[0].parentNode),
+                                 nomf(setAttribute),
+                                 p(''data-contenu_original''),
+                                 p(
+                                    appelf(element(document),nomf(getElementById),p(concat(''libelle_'',cle_aleatoire)),prop(value))
+                                 )
+                              ),
+                              affecte(
+                                 tableau(
+                                    nomt(tableau(nomt(this.__variables_module),p(''reference_arbre_du_menu''),prop(arbre))),
+                                    p(indice),
+                                    prop(contenu)
+                                 ),
+                                 appelf(element(document),nomf(getElementById),p(concat(''libelle_'',cle_aleatoire)),prop(value))
+                              ),
+                              affecte(
+                                 tableau(
+                                    nomt(tableau(nomt(this.__variables_module),p(''reference_arbre_du_menu''),prop(arbre))),
+                                    p(indice),
+                                    prop(separateur)
+                                 ),
+                                 appelf(element(document),nomf(getElementById),p(concat(''separateur_'',cle_aleatoire)),prop(value))
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            appelf(element(this.__ig1),nomf(maj_htm2),p(''edition_de_la_branche''),p('''')),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(action_sur_tri_menu1),argument(reference_arbre),argument(obj)),
+         contenu(
+            #( console.log( ''dans action_sur_tri_menu1 '' , reference_arbre , obj ); ),
+            appelf(element(this.__ig1),nomf(maj_htm2),p(''edition_de_la_branche''),p('''')),
+            bascule(
+               quand(obj.type_deplacement),
+               est(
+                  valeur(''editer''),
+                  faire(
+                     declare_variable(trouvé,false),
+                     choix(
+                        si(
+                           condition(egalstricte(obj.id_original,''liste_des_menus'')),
+                           alors(
+                              boucle(
+                                 initialisation(declare_variable(i,0)),
+                                 condition(inf(i,obj.arbre.length)),
+                                 increment(i++),
+                                 faire(
+                                    choix(
+                                       si(
+                                          condition(egalstricte(obj.id_cible,obj.arbre[i].id_interne)),
+                                          alors(
+                                             declare_variable(contenu_du_html,''''),
+                                             choix(
+                                                si(
+                                                   condition(
+                                                      et(
+                                                         appelf(element(obj.arbre[i].attributs),nomf(hasOwnProperty),p(''data-liste_des_menus'')),
+                                                         egal(tableau(nomt(obj.arbre[i].attributs),p(''data-liste_des_menus'')),1)
+                                                      )
+                                                   ),
+                                                   alors(
+                                                      affecte(trouvé,true),
+                                                      #(#
+                                                        let nouveau_nom=window.prompt( "nouveau nom ?" , obj.arbre[i].contenu );
+                                                        if(nouveau_nom){
+                                                            obj.arbre[i].contenu=nouveau_nom;
+                                                            reference_arbre.action_externe_sur_arbre( ''mise_a_jour_arbre'' , obj.arbre );
+                                                        }
+                                                      ),
+                                                      declare_variable(t,""),
+                                                      affectop(''+='',t,"libellé"),
+                                                      affectop(''+='',t,"<br />"),
+                                                      affectop(
+                                                         ''+='',
+                                                         t,
+                                                         concat(
+                                                            ''<input type="text" id="libelle_'',
+                                                            reference_arbre.cle_aleatoire,
+                                                            ''" value="'',
+                                                            obj.arbre[i].contenu,
+                                                            ''" />''
+                                                         )
+                                                      ),
+                                                      affectop(''+='',t,"<br />"),
+                                                      affectop(''+='',t,"séparateur<br />"),
+                                                      affectop(
+                                                         ''+='',
+                                                         t,
+                                                         concat(
+                                                            ''<input type="range" id="separateur_'',
+                                                            reference_arbre.cle_aleatoire,
+                                                            ''" class="yy_ouinon" min="0" max="1" step="1" value="'',
+                                                            obj.arbre[i].separateur,
+                                                            ''" />''
+                                                         )
+                                                      ),
+                                                      affectop(''+='',t,"<br />"),
+                                                      affectop(
+                                                         ''+='',
+                                                         t,
+                                                         concat(
+                                                            ''<button class="yy_svg1 yy__3" rev_clic1="m1(n1('',
+                                                            this.moi,
+                                                            ''),f1(modification_branche(indice('',
+                                                            i,
+                                                            ''),id_interne('',
+                                                            obj.arbre[i].id_interne,
+                                                            ''),cle_aleatoire('',
+                                                            reference_arbre.cle_aleatoire,
+                                                            ''))))">modifier</button>''
+                                                         )
+                                                      ),
+                                                      appelf(element(this.__ig1),nomf(maj_htm2),p(''edition_de_la_branche''),p(t))
+                                                   )
+                                                )
+                                             ),
+                                             break()
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(egalstricte(trouvé,false)),
+                           alors(appelf(element(this.__ig1),nomf(maj_htm2),p(''edition_de_la_branche''),p(''Cette branche ne peut pas être éditée'')))
+                        )
+                     ),
+                     break()
+                  )
+               ),
+               est(
+                  valeur(''supprimer''),
+                  faire(
+                     #(
+                       on ne peut supprimer que les branches qui ont été créées data-liste_des_menus
+                     ),
+                     boucle(
+                        initialisation(declare_variable(i,0)),
+                        condition(inf(i,obj.arbre.length)),
+                        increment(i++),
+                        faire(
+                           choix(
+                              si(
+                                 condition(egalstricte(obj.id_cible,obj.arbre[i].id_interne)),
+                                 alors(
+                                    choix(
+                                       si(
+                                          condition(
+                                             et(
+                                                obj.arbre[i].attributs,
+                                                egal(tableau(nomt(obj.arbre[i].attributs),p(''data-liste_des_menus'')),1)
+                                             )
+                                          ),
+                                          alors(appelf(element(obj.arbre),nomf(splice),p(i),p(1)))
+                                       )
+                                    ),
+                                    break()
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     appelf(element(reference_arbre),nomf(action_externe_sur_arbre),p(''supprimer_un_element''),p(obj.arbre)),
+                     break()
+                  )
+               ),
+               est(
+                  valeur(''dedans''),
+                  faire(
+                     #( l''id_cible doit être une branche créée ),
+                     boucle(
+                        initialisation(declare_variable(i,0)),
+                        condition(inf(i,obj.arbre.length)),
+                        increment(i++),
+                        faire(
+                           choix(
+                              si(
+                                 condition(egalstricte(obj.id_cible,obj.arbre[i].id_interne)),
+                                 alors(
+                                    choix(
+                                       si(
+                                          condition(
+                                             et(
+                                                obj.arbre[i].attributs,
+                                                egal(tableau(nomt(obj.arbre[i].attributs),p(''data-liste_des_menus'')),1),
+                                                diff(tableau(nomt(obj.arbre[i].attributs),p(''data-separateur'')),1)
+                                             )
+                                          ),
+                                          alors(appelf(element(reference_arbre),nomf(action_externe_sur_arbre),p(''mise_a_jour_arbre''),p(obj.arbre)))
+                                       ),
+                                       sinon(
+                                          alors(appelf(element(reference_arbre),nomf(action_externe_sur_arbre),p(''mise_a_jour_arbre''),p(obj.arbre_avant)))
+                                       )
+                                    ),
+                                    break()
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     break()
+                  )
+               ),
+               est(valeur(''avant''),faire()),
+               est(
+                  valeur(''apres''),
+                  faire(appelf(element(reference_arbre),nomf(action_externe_sur_arbre),p(''mise_a_jour_arbre''),p(obj.arbre)),break())
+               ),
+               est(valeurNonPrevue(),faire(break()))
+            ),
+            #( console.log( reference_arbre , obj ); )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(recuperer_les_menus_d_un_acces),argument(mat),argument(d),argument(ldds)),
+         contenu(
+            declare_variable(chi_id_acces,0),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,mat.length)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_acces''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_acces,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(o1,''''),
+            affectop(''+='',o1,''<h1>tri des menus</h1>''),
+            affectop(''+='',o1,"<style>"),
+            affectop(''+='',o1,"#liste_des_menus_ancien li{margin-left:-25px;}"),
+            affectop(''+='',o1,"</style>"),
+            affectop(''+='',o1,''<div style="display:flex;flex-direction:row;justify-content: space-evenly;">''),
+            affectop(''+='',o1,''  <div style="">''),
+            affectop(''+='',o1,concat(''    <ul id="liste_des_menus_ancien" data-chi_id_acces="'',chi_id_acces,''">'')),
+            choix(
+               si(
+                  condition(
+                     et(
+                        diffstricte(tableau(nomt(ldds.__xva),p(''cht_parametres_acces'')),''''),
+                        diffstricte(tableau(nomt(ldds.__xva),p(''cht_parametres_acces'')),null),
+                        ou(
+                           egalstricte(
+                              Typeof(tableau(nomt(ldds.__xva),p(''cht_parametres_acces''))),
+                              ''string''
+                           ),
+                           instance_de(tableau(nomt(ldds.__xva),p(''cht_parametres_acces'')),String)
+                        )
+                     )
+                  ),
+                  alors(
+                     affectop(
+                        ''+='',
+                        o1,
+                        appelf(
+                           element(
+                              appelf(
+                                 element(tableau(nomt(ldds.__xva),p(''cht_parametres_acces''))),
+                                 nomf(replace),
+                                 p(/class="rev_svg_dans_menu0"/g),
+                                 p('''')
+                              )
+                           ),
+                           nomf(replace),
+                           p(/<svg /g),
+                           p(''<svg class="rev_svg_dans_menu0" '')
+                        )
+                     )
+                  )
+               )
+            ),
+            affectop(''+='',o1,''    </ul>''),
+            affectop(''+='',o1,''  </div>''),
+            affectop(''+='',o1,''  <div style="">''),
+            affectop(''+='',o1,concat(''    <ul id="liste_des_menus" data-chi_id_acces="'',chi_id_acces,''">'')),
+            affectop(
+               ''+='',
+               o1,
+               appelf(
+                  element(appelf(element(ldds.__xva.le_nouveau_html),nomf(replace),p(/class="rev_svg_dans_menu0"/g),p(''''))),
+                  nomf(replace),
+                  p(/<svg /g),
+                  p(''<svg class="rev_svg_dans_menu0"'')
+               )
+            ),
+            affectop(''+='',o1,''    </ul>''),
+            affectop(''+='',o1,''  </div>''),
+            affectop(''+='',o1,''  <div id="edition_de_la_branche"></div>''),
+            affectop(''+='',o1,''</div>''),
+            appelf(element(this.__ig1),nomf(affiche_sous_fenetre1),p(o1)),
+            declare_variable(id,''liste_des_menus''),
+            declare_variable(el,appelf(element(document),nomf(getElementById),p(id))),
+            declare_variable(
+               options,
+               obj(
+                  (
+                     "hauteur_max_en_vh",
+                     #( entre 20 et 80 ),
+                     80
+                  ),
+                  (
+                     "largeur_max",
+                     #( ''calc(100% - 50px)'', ),
+                     ''400px''
+                  ),
+                  ("afficher_le_bouton_supprimer",1),
+                  ("class_du_bouton_supprimer",''yy_b1 yy__0''),
+                  ("fonction_appelee_apres_action",appelf(element(this.action_sur_tri_menu1),nomf(bind),p(this))),
+                  ("arborescent",1),
+                  ("class_du_bouton_deplacer",''yy_b1''),
+                  ("boutons_du_menu",[]),
+                  ("class_du_bouton_menu",''yy_b1''),
+                  ("class_du_bouton_replier",''yy_b1 yy__2'')
+               )
+            ),
+            appelf(
+               element(options.boutons_du_menu),
+               nomf(push),
+               p(obj(("libelle",''+''),("fonction",this.ajouter_une_branche_au_menu1)))
+            ),
+            appelf(
+               element(options.boutons_du_menu),
+               nomf(push),
+               p(
+                  obj(
+                     ("libelle",''💾''),
+                     ("fonction",appelf(element(this.enregistrer_le_menu2),nomf(bind),p(this)))
+                  )
+               )
+            ),
+            affecte(tableau(nomt(options),p(''afficher_le_bouton_editer'')),1),
+            affecte(tableau(nomt(options),p(''class_du_bouton_editer'')),''yy_b1 yy__3''),
+            #( this._tri_arbre1.construire_arbre( id , options ); ),
+            appelf(
+               nomf(
+                  tableau(
+                     nomt(tableau(nomt(this.__variables_module),p(''_tri_arbre1''))),
+                     p(''construire_arbre'')
+                  )
+               ),
+               p(id),
+               p(options)
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
+         contenu(
+            affecte(this.__ig1,__ig1),
+            appelf(
+               element(
+                  appelf(nomf(import),p(concat(''/f0?n0=_tri_arbre1_c.js&__version='',this.__ig1.__version)))
+               ),
+               nomf(then),
+               p(
+                  appelf(
+                     flechee(),
+                     p(m),
+                     contenu(
+                        affecte(
+                           tableau(nomt(this.__variables_module),p(''_tri_arbre1'')),
+                           new(
+                              appelf(
+                                 nomf(tableau(nomt(m),p(''_tri_arbre1''))),
+                                 p(this)
+                              )
+                           )
+                        ),
+                        affecte(tableau(nomt(this.__variables_module),p(''reference_arbre_du_menu'')),tableau(nomt(this.__variables_module),p(''_tri_arbre1'')))
+                     )
+                  )
+               )
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
+               faire(
+                  affecte(this.filtres[i],obj()),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
+                     faire(
+                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               aa,
+               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi,''_liste1'')))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(aa,null)),
+                  alors(
+                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.liste1)),
+                        faire(affecte(this.filtres.liste1[i],??(jso[i],this.tableau_des_filtres.liste1[i].défaut)))
+                     )
+                  )
+               )
+            ),
+            affectop(
+               ''+='',
+               this.vv_ecran_liste_boutons_avant,
+               concat(
+                  ''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('',
+                  this.moi,
+                  ''),f1(page_creer1()))" title="création'',
+                  this.DUN_DUNE_ELEMENT_GERE,
+                  ''" >'',
+                  this.__ig1.les_svg.nouveau_document,
+                  ''</button>''
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            declare_variable(elem,tup),
+            #(#
+                                  Si l''utilisateur courant est ... 
+                                                           il peut gérer le menu pour l''acces(chi_id)
+              dans le projet(rev), utilisateur courant => dev(1) admin(2) autres 
+                     1/2              dev(1)            =>  1       1        0
+                     1/2              adm(2)            =>  0       0        1
+                     n                dev(1)            =>  0       1        0
+                     n                adm(2)            =>  0       0        1
+            ),
+            declare_variable(projet_1_ou_2,false),
+            choix(
+               si(
+                  condition(ou(egalstricte(le_colis1._CA_,1),egalstricte(le_colis1._CA_,2))),
+                  alors(affecte(projet_1_ou_2,true))
+               )
+            ),
+            declare_variable(boutons_activés,false),
+            choix(
+               si(
+                  condition(et(egalstricte(projet_1_ou_2,true),egalstricte(le_colis1.chi_id_utilisateur,1))),
+                  alors(affecte(boutons_activés,true))
+               ),
+               sinonsi(
+                  condition(et(egalstricte(projet_1_ou_2,true),egalstricte(le_colis1.chi_id_utilisateur,2),sup(tup.T0_chi_id_acces,2))),
+                  alors(affecte(boutons_activés,true))
+               ),
+               sinonsi(
+                  condition(et(egalstricte(projet_1_ou_2,false),egalstricte(le_colis1.chi_id_utilisateur,1),egalstricte(tup.T0_chi_id_acces,2))),
+                  alors(affecte(boutons_activés,true))
+               ),
+               sinonsi(
+                  condition(et(egalstricte(projet_1_ou_2,false),egalstricte(le_colis1.chi_id_utilisateur,2),sup(tup.T0_chi_id_acces,2))),
+                  alors(affecte(boutons_activés,true))
+               )
+            ),
+            affectop(''+='',lst,''<div style="display:inline-flex;">''),
+            choix(
+               si(
+                  condition(egalstricte(boutons_activés,false)),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')),affectop(''+='',lst,concat(''<button  class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'',this.__ig1.les_svg.editer,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     choix(
+                        si(
+                           condition(
+                              appelf(
+                                 element(
+                                    defTab(
+                                       #( tbel ),
+                                       p(0),
+                                       p(1),
+                                       p(2)
+                                    )
+                                 ),
+                                 nomf(includes),
+                                 p(tup.T0_chi_id_acces)
+                              )
+                           ),
+                           alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')))
+                        ),
+                        sinon(
+                           alors(
+                              affectop(
+                                 ''+='',
+                                 lst,
+                                 concat(
+                                    ''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('',
+                                    this.moi,
+                                    ''),f1(page_confirmation_supprimer1(chi_id_acces('',
+                                    tup.T0_chi_id_acces,
+                                    '')))))">'',
+                                    this.__ig1.les_svg.poubelle,
+                                    ''</button>''
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_modification1(chi_id_acces('',
+                           tup.T0_chi_id_acces,
+                           '')))))">'',
+                           this.__ig1.les_svg.editer,
+                           ''</button>''
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(boutons_activés,false)),
+                  alors(
+                     choix(
+                        si(
+                           condition(egalstricte(tup.T0_chi_id_acces,0)),
+                           alors(
+                              affectop(
+                                 ''+='',
+                                 lst,
+                                 concat(
+                                    ''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('',
+                                    this.moi,
+                                    ''),f1(recuperer_les_menus_d_un_acces(chi_id_acces('',
+                                    tup.T0_chi_id_acces,
+                                    '')))))">menus</button>''
+                                 )
+                              )
+                           )
+                        ),
+                        sinon(alors(affectop(''+='',lst,''<button class="yy_b1 yy__1 yy__1_inactif" disabled="true">menus</button>'')))
+                     )
+                  )
+               ),
+               sinon(
+                  alors(
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(recuperer_les_menus_d_un_acces(chi_id_acces('',
+                           tup.T0_chi_id_acces,
+                           '')))))">menus</button>''
+                        )
+                     )
+                  )
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      )
+   )
+)','class acces1{
+    /*
+      =============================================================================================================
+    */
+    enregister_le_menu_de_l_acces2( mat , d ){
+        this.__ig1.fermer_la_sous_fenetre( null );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    enregistrer_le_menu2( evenement , reference_arbre ){
+        let id_original=reference_arbre.reference_zone_triable.getAttribute( ''data-id_original_pour_tri'' );
+        let chi_id_acces=parseInt( document.getElementById( id_original ).getAttribute( ''data-chi_id_acces'' ) , 10 );
+        let le_json=JSON.stringify( reference_arbre.arbre ).replace( /rev_svg_dans_menu0/g , ''rev_svg_dans_menu1'' );
+        let le_html=document.getElementById( id_original ).innerHTML.replace( /rev_svg_dans_menu0/g , ''rev_svg_dans_menu1'' );
+        let obj={
+            "__xac" : ''pm1(m1(n1('' + this.moi + ''),f1(enregister_le_menu_de_l_acces2())))'' ,
+            "__xva" : {"chi_id_acces" : chi_id_acces ,"le_json" : le_json ,"le_html" : le_html}
+        };
+        this.__ig1.envoyer_un_colis_au_worker( obj );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    ajouter_une_branche_au_menu1( evenement , reference_arbre ){
+        let id_original=reference_arbre.reference_zone_triable.getAttribute( ''data-id_original_pour_tri'' );
+        if(id_original === ''liste_des_menus''){
+            let max=0;
+            for( let i=0 ; i < reference_arbre.arbre.length ; i++ ){
+                if(reference_arbre.arbre[i].id_interne > max){
+                    max=reference_arbre.arbre[i].id_interne;
+                }
+            }
+            max++;
+            let a={
+                "id_interne" : max ,
+                "id_interne_parent" : 0 ,
+                "replie" : 0 ,
+                "contient_des_enfants" : 0 ,
+                "contenu" : "nouvelle branche " + max ,
+                "attributs" : {}
+            };
+            if(id_original === ''liste_des_menus''){
+                a["attributs"]={"data-liste_des_menus" : 1};
+            }
+            reference_arbre.arbre.splice( 0 , 0 , a );
+            reference_arbre.action_externe_sur_arbre( ''ajoute_branche'' , reference_arbre.arbre );
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    modification_branche( mat , d ){
+        let id_interne=0;
+        let cle_aleatoire='''';
+        let indice=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(''id_interne'' === mat[i][1] && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                id_interne=parseInt( mat[i + 1][1] , 10 );
+            }else if(''cle_aleatoire'' === mat[i][1] && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                cle_aleatoire=mat[i + 1][1];
+            }else if(''indice'' === mat[i][1] && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                indice=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(id_interne > 0 && cle_aleatoire !== ''''){
+            let id_racine=''liste_des_menus_'' + cle_aleatoire;
+            let les_elements=document.getElementById( id_racine ).querySelectorAll( ''[data-id_interne="'' + id_interne + ''"]'' );
+            if(les_elements.length === 1){
+                this.__ig1.maj_htm1( les_elements[0] , document.getElementById( ''libelle_'' + cle_aleatoire ).value );
+                les_elements[0].setAttribute( ''data-separateur'' , document.getElementById( ''separateur_'' + cle_aleatoire ).value );
+                les_elements[0].parentNode.setAttribute( ''data-separateur'' , document.getElementById( ''separateur_'' + cle_aleatoire ).value );
+                les_elements[0].parentNode.setAttribute( ''data-contenu_original'' , document.getElementById( ''libelle_'' + cle_aleatoire ).value );
+                this.__variables_module[''reference_arbre_du_menu''].arbre[indice].contenu=document.getElementById( ''libelle_'' + cle_aleatoire ).value;
+                this.__variables_module[''reference_arbre_du_menu''].arbre[indice].separateur=document.getElementById( ''separateur_'' + cle_aleatoire ).value;
+            }
+        }
+        this.__ig1.maj_htm2( ''edition_de_la_branche'' , '''' );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    action_sur_tri_menu1( reference_arbre , obj ){
+        /* console.log( ''dans action_sur_tri_menu1 '' , reference_arbre , obj ); */
+        this.__ig1.maj_htm2( ''edition_de_la_branche'' , '''' );
+        switch (obj.type_deplacement){
+            case ''editer'' :
+                let trouvé=false;
+                if(obj.id_original === ''liste_des_menus''){
+                    for( let i=0 ; i < obj.arbre.length ; i++ ){
+                        if(obj.id_cible === obj.arbre[i].id_interne){
+                            let contenu_du_html='''';
+                            if(obj.arbre[i].attributs.hasOwnProperty( ''data-liste_des_menus'' ) && obj.arbre[i].attributs[''data-liste_des_menus''] == 1){
+                                trouvé=true;
+                                /*#
+                                  let nouveau_nom=window.prompt( "nouveau nom ?" , obj.arbre[i].contenu );
+                                  if(nouveau_nom){
+                                      obj.arbre[i].contenu=nouveau_nom;
+                                      reference_arbre.action_externe_sur_arbre( ''mise_a_jour_arbre'' , obj.arbre );
+                                  }
+                                */
+                                let t="";
+                                t+="libellé";
+                                t+="<br />";
+                                t+=''<input type="text" id="libelle_'' + reference_arbre.cle_aleatoire + ''" value="'' + obj.arbre[i].contenu + ''" />'';
+                                t+="<br />";
+                                t+="séparateur<br />";
+                                t+=''<input type="range" id="separateur_'' + reference_arbre.cle_aleatoire + ''" class="yy_ouinon" min="0" max="1" step="1" value="'' + obj.arbre[i].separateur + ''" />'';
+                                t+="<br />";
+                                t+=''<button class="yy_svg1 yy__3" rev_clic1="m1(n1('' + this.moi + ''),f1(modification_branche(indice('' + i + ''),id_interne('' + obj.arbre[i].id_interne + ''),cle_aleatoire('' + reference_arbre.cle_aleatoire + ''))))">modifier</button>'';
+                                this.__ig1.maj_htm2( ''edition_de_la_branche'' , t );
+                            }
+                            break;
+                        }
+                    }
+                }
+                if(trouvé === false){
+                    this.__ig1.maj_htm2( ''edition_de_la_branche'' , ''Cette branche ne peut pas être éditée'' );
+                }
+                break;
+                
+            case ''supprimer'' :
+                /*
+                  on ne peut supprimer que les branches qui ont été créées data-liste_des_menus
+                */
+                for( let i=0 ; i < obj.arbre.length ; i++ ){
+                    if(obj.id_cible === obj.arbre[i].id_interne){
+                        if(obj.arbre[i].attributs && obj.arbre[i].attributs[''data-liste_des_menus''] == 1){
+                            obj.arbre.splice( i , 1 );
+                        }
+                        break;
+                    }
+                }
+                reference_arbre.action_externe_sur_arbre( ''supprimer_un_element'' , obj.arbre );
+                break;
+                
+            case ''dedans'' :
+                /* l''id_cible doit être une branche créée */
+                for( let i=0 ; i < obj.arbre.length ; i++ ){
+                    if(obj.id_cible === obj.arbre[i].id_interne){
+                        if(obj.arbre[i].attributs
+                               && obj.arbre[i].attributs[''data-liste_des_menus''] == 1
+                               && obj.arbre[i].attributs[''data-separateur''] != 1
+                        ){
+                            reference_arbre.action_externe_sur_arbre( ''mise_a_jour_arbre'' , obj.arbre );
+                        }else{
+                            reference_arbre.action_externe_sur_arbre( ''mise_a_jour_arbre'' , obj.arbre_avant );
+                        }
+                        break;
+                    }
+                }
+                break;
+                
+            case ''avant'' : 
+            case ''apres'' : reference_arbre.action_externe_sur_arbre( ''mise_a_jour_arbre'' , obj.arbre );
+                break;
+            default: break;
+        }
+        /* console.log( reference_arbre , obj ); */
+    }
+    /*
+      =============================================================================================================
+    */
+    recuperer_les_menus_d_un_acces( mat , d , ldds ){
+        let chi_id_acces=0;
+        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_acces'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_acces=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        let o1='''';
+        o1+=''<h1>tri des menus</h1>'';
+        o1+="<style>";
+        o1+="#liste_des_menus_ancien li{margin-left:-25px;}";
+        o1+="</style>";
+        o1+=''<div style="display:flex;flex-direction:row;justify-content: space-evenly;">'';
+        o1+=''  <div style="">'';
+        o1+=''    <ul id="liste_des_menus_ancien" data-chi_id_acces="'' + chi_id_acces + ''">'';
+        if(ldds.__xva[''cht_parametres_acces''] !== ''''
+               && ldds.__xva[''cht_parametres_acces''] !== null
+               && ( typeof ldds.__xva[''cht_parametres_acces''] === ''string''
+                   || ldds.__xva[''cht_parametres_acces''] instanceof String)
+        ){
+            o1+=ldds.__xva[''cht_parametres_acces''].replace( /class="rev_svg_dans_menu0"/g , '''' ).replace( /<svg /g , ''<svg class="rev_svg_dans_menu0" '' );
+        }
+        o1+=''    </ul>'';
+        o1+=''  </div>'';
+        o1+=''  <div style="">'';
+        o1+=''    <ul id="liste_des_menus" data-chi_id_acces="'' + chi_id_acces + ''">'';
+        o1+=ldds.__xva.le_nouveau_html.replace( /class="rev_svg_dans_menu0"/g , '''' ).replace( /<svg /g , ''<svg class="rev_svg_dans_menu0"'' );
+        o1+=''    </ul>'';
+        o1+=''  </div>'';
+        o1+=''  <div id="edition_de_la_branche"></div>'';
+        o1+=''</div>'';
+        this.__ig1.affiche_sous_fenetre1( o1 );
+        let id=''liste_des_menus'';
+        let el=document.getElementById( id );
+        let options={
+            "hauteur_max_en_vh" : /* entre 20 et 80 */80 ,
+            "largeur_max" : /* ''calc(100% - 50px)'', */''400px'' ,
+            "afficher_le_bouton_supprimer" : 1 ,
+            "class_du_bouton_supprimer" : ''yy_b1 yy__0'' ,
+            "fonction_appelee_apres_action" : this.action_sur_tri_menu1.bind( this ) ,
+            "arborescent" : 1 ,
+            "class_du_bouton_deplacer" : ''yy_b1'' ,
+            "boutons_du_menu" : [] ,
+            "class_du_bouton_menu" : ''yy_b1'' ,
+            "class_du_bouton_replier" : ''yy_b1 yy__2''
+        };
+        options.boutons_du_menu.push( {"libelle" : ''+'' ,"fonction" : this.ajouter_une_branche_au_menu1} );
+        options.boutons_du_menu.push( {"libelle" : ''💾'' ,"fonction" : this.enregistrer_le_menu2.bind( this )} );
+        options[''afficher_le_bouton_editer'']=1;
+        options[''class_du_bouton_editer'']=''yy_b1 yy__3'';
+        /* this._tri_arbre1.construire_arbre( id , options ); */
+        this.__variables_module[''_tri_arbre1''][''construire_arbre'']( id , options );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    constructor( mat , d , __ig1 ){
+        this.__ig1=__ig1;
+        import( ''/f0?n0=_tri_arbre1_c.js&__version='' + this.__ig1.__version ).then( ( m ) => {
+                this.__variables_module[''_tri_arbre1'']=new m[''_tri_arbre1'']( this );
+                this.__variables_module[''reference_arbre_du_menu'']=this.__variables_module[''_tri_arbre1''];
+        } );
+        for(let i in this.tableau_des_filtres){
+            this.filtres[i]={};
+            for(let j in this.tableau_des_filtres[i]){
+                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
+            }
+        }
+        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi + ''_liste1'' );
+        if(aa !== null){
+            let jso=JSON.parse( aa );
+            for(let i in this.tableau_des_filtres.liste1){
+                this.filtres.liste1[i]=jso[i]??this.tableau_des_filtres.liste1[i].défaut;
+            }
+        }
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('' + this.moi + ''),f1(page_creer1()))" title="création'' + this.DUN_DUNE_ELEMENT_GERE + ''" >'' + this.__ig1.les_svg.nouveau_document + ''</button>'';
+    }
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        let elem=tup;
+        /*#
+                              Si l''utilisateur courant est ... 
+                                                       il peut gérer le menu pour l''acces(chi_id)
+          dans le projet(rev), utilisateur courant => dev(1) admin(2) autres 
+                 1/2              dev(1)            =>  1       1        0
+                 1/2              adm(2)            =>  0       0        1
+                 n                dev(1)            =>  0       1        0
+                 n                adm(2)            =>  0       0        1
+        */
+        let projet_1_ou_2=false;
+        if(le_colis1._CA_ === 1 || le_colis1._CA_ === 2){
+            projet_1_ou_2=true;
+        }
+        let boutons_activés=false;
+        if(projet_1_ou_2 === true && le_colis1.chi_id_utilisateur === 1){
+            boutons_activés=true;
+        }else if(projet_1_ou_2 === true && le_colis1.chi_id_utilisateur === 2 && tup.T0_chi_id_acces > 2){
+            boutons_activés=true;
+        }else if(projet_1_ou_2 === false && le_colis1.chi_id_utilisateur === 1 && tup.T0_chi_id_acces === 2){
+            boutons_activés=true;
+        }else if(projet_1_ou_2 === false && le_colis1.chi_id_utilisateur === 2 && tup.T0_chi_id_acces > 2){
+            boutons_activés=true;
+        }
+        lst+=''<div style="display:inline-flex;">'';
+        if(boutons_activés === false){
+            lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+            lst+=''<button  class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'' + this.__ig1.les_svg.editer + ''</button>'';
+        }else{
+            if([
+                    /* tbel */
+                    0,1,2].includes( tup.T0_chi_id_acces )){
+                lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+            }else{
+                lst+=''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_acces('' + tup.T0_chi_id_acces + '')))))">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+            }
+            lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_acces('' + tup.T0_chi_id_acces + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+        }
+        if(boutons_activés === false){
+            if(tup.T0_chi_id_acces === 0){
+                lst+=''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(recuperer_les_menus_d_un_acces(chi_id_acces('' + tup.T0_chi_id_acces + '')))))">menus</button>'';
+            }else{
+                lst+=''<button class="yy_b1 yy__1 yy__1_inactif" disabled="true">menus</button>'';
+            }
+        }else{
+            lst+=''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(recuperer_les_menus_d_un_acces(chi_id_acces('' + tup.T0_chi_id_acces + '')))))">menus</button>'';
+        }
+        lst+=''</div>'';
+        return lst;
+    }
+}','0',NULL,'les accès','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1044','acces1_s.js','definition_de_classe(
+   nom_classe(acces1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(construit_menu_vjs2),
+            argument(id_interne_parent),
+            argument(le_tableau_du_menu),
+            argument(niveau),
+            argument(parent_est_select,defaut(false))
+         ),
+         contenu(
+            declare_variable(contenu_menu1,''''),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),le_tableau_du_menu)),
+               faire(
+                  declare_variable(v1,le_tableau_du_menu[k1]),
+                  choix(
+                     si(
+                        condition(
+                           egalstricte(tableau(nomt(v1),p(''id_interne_parent'')),id_interne_parent)
+                        ),
+                        alors(
+                           choix(
+                              si(
+                                 condition(
+                                    egalstricte(tableau(nomt(v1),p(''contient_des_enfants'')),0)
+                                 ),
+                                 alors(
+                                    choix(
+                                       si(
+                                          condition(egalstricte(parent_est_select,true)),
+                                          alors(
+                                             declare_variable(bb,''''),
+                                             choix(
+                                                si(
+                                                   condition(
+                                                      et(
+                                                         appelf(
+                                                            element(tableau(nomt(v1),p(''attributs''))),
+                                                            nomf(hasOwnProperty),
+                                                            p(''data-chp_nom_source'')
+                                                         ),
+                                                         supeg(
+                                                            appelf(
+                                                               element(
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-chp_nom_source'')
+                                                                  )
+                                                               ),
+                                                               nomf(indexOf),
+                                                               p(''_c.js'')
+                                                            ),
+                                                            0
+                                                         )
+                                                      )
+                                                   ),
+                                                   alors(
+                                                      declare_variable(la_classe,''yy_b1''),
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               supeg(
+                                                                  appelf(
+                                                                     element(tableau(nomt(v1),p(''contenu''))),
+                                                                     nomf(indexOf),
+                                                                     p(''<svg'')
+                                                                  ),
+                                                                  0
+                                                               )
+                                                            ),
+                                                            alors(affecte(la_classe,''yy_svg1''))
+                                                         )
+                                                      ),
+                                                      affectop(''+='',bb,''<li>''),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(''<button id="menu_'',tableau(nomt(v1),p(''id_interne'')),''"  '')
+                                                      ),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            '' data-id_auto="'',
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-chx_autorisation_menu'')
+                                                            ),
+                                                            ''"''
+                                                         )
+                                                      ),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            '' data-id_menu="'',
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-chi_id_menu'')
+                                                            ),
+                                                            ''"''
+                                                         )
+                                                      ),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            '' data-id_source="'',
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-chi_id_source'')
+                                                            ),
+                                                            ''"''
+                                                         )
+                                                      ),
+                                                      affectop(''+='',bb,concat('' class="'',la_classe,''" '')),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            '' title="'',
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-chp_titre_menu'')
+                                                            ),
+                                                            ''"''
+                                                         )
+                                                      ),
+                                                      affectop(''+='',bb,'' rev_clic1="''),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            ''m1(n1('',
+                                                            appelf(
+                                                               element(
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-chp_nom_source'')
+                                                                  )
+                                                               ),
+                                                               nomf(replace),
+                                                               p(''_c.js''),
+                                                               p('''')
+                                                            ),
+                                                            '')''
+                                                         )
+                                                      ),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            '',f1('',
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-chp_methode_menu'')
+                                                            )
+                                                         )
+                                                      ),
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               egalstricte(
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-cht_initialisation_menu'')
+                                                                  ),
+                                                                  ''null''
+                                                               )
+                                                            ),
+                                                            alors(affectop(''+='',bb,''()''))
+                                                         ),
+                                                         sinon(
+                                                            alors(
+                                                               affectop(''+='',bb,''(''),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-cht_initialisation_menu'')
+                                                                  )
+                                                               ),
+                                                               affectop(''+='',bb,'')'')
+                                                            )
+                                                         )
+                                                      ),
+                                                      affectop(''+='',bb,''))''),
+                                                      affectop(''+='',bb,''"''),
+                                                      affectop(
+                                                         ''+='',
+                                                         bb,
+                                                         concat(
+                                                            ''>'',
+                                                            appelf(
+                                                               element(tableau(nomt(v1),p(''contenu''))),
+                                                               nomf(replace),
+                                                               p(''height:25px;width:25px;''),
+                                                               p('''')
+                                                            ),
+                                                            ''</button></li>''
+                                                         )
+                                                      ),
+                                                      #( let xx=var_export(bb,true); ),
+                                                      declare_variable(
+                                                         xx,
+                                                         concat(''`'',appelf(element(bb),nomf(replace),p(/`/),p(''\\`'')),''`'')
+                                                      ),
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\r")
+                                                            ),
+                                                            alors(
+                                                               affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                            )
+                                                         )
+                                                      ),
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\n")
+                                                            ),
+                                                            alors(
+                                                               affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                            )
+                                                         )
+                                                      ),
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               egalstricte(
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-cht_condition_menu'')
+                                                                  ),
+                                                                  ''''
+                                                               )
+                                                            ),
+                                                            alors(
+                                                               #( contenu_menu1 += ''le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  contenu_menu1,
+                                                                  concat(
+                                                                     ''les_sous_menus['',
+                                                                     moins(niveau,1),
+                                                                     '']+='',
+                                                                     xx,
+                                                                     '';''
+                                                                  )
+                                                               )
+                                                            )
+                                                         ),
+                                                         sinon(
+                                                            alors(
+                                                               #(
+                                                                 contenu_menu1 += ''/*'' + ''\r\n'';
+                                                                 contenu_menu1 += ''  a =================='' + ''\r\n'';
+                                                                 contenu_menu1 += ''* /'' + ''\r\n'';
+                                                               ),
+                                                               declare_variable(
+                                                                  cht_condition_js_menu,
+                                                                  tableau(
+                                                                     nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                     p(''data-cht_condition_js_menu'')
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        et(
+                                                                           diffstricte(cht_condition_js_menu,null),
+                                                                           diffstricte(appelf(element(cht_condition_js_menu),nomf(trim),p()),''''),
+                                                                           diffstricte(cht_condition_js_menu,''null'')
+                                                                        )
+                                                                     ),
+                                                                     alors(
+                                                                        choix(
+                                                                           si(
+                                                                              condition(
+                                                                                 egalstricte(appelf(element(cht_condition_js_menu),nomf(slice),p(-1)),";")
+                                                                              ),
+                                                                              alors(
+                                                                                 affecte(
+                                                                                    cht_condition_js_menu,
+                                                                                    appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(moins(cht_condition_js_menu.length,1)))
+                                                                                 )
+                                                                              )
+                                                                           )
+                                                                        ),
+                                                                        choix(
+                                                                           si(
+                                                                              condition(
+                                                                                 egalstricte(appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(1)),"\r")
+                                                                              ),
+                                                                              alors(
+                                                                                 affecte(cht_condition_js_menu,appelf(element(cht_condition_js_menu),nomf(substr),p(1)))
+                                                                              )
+                                                                           )
+                                                                        ),
+                                                                        choix(
+                                                                           si(
+                                                                              condition(
+                                                                                 egalstricte(appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(1)),"\n")
+                                                                              ),
+                                                                              alors(
+                                                                                 affecte(cht_condition_js_menu,appelf(element(cht_condition_js_menu),nomf(substr),p(1)))
+                                                                              )
+                                                                           )
+                                                                        ),
+                                                                        affectop(''+='',contenu_menu1,concat(''        if('',cht_condition_js_menu,''){'',''\r\n'')),
+                                                                        #( repere0 ),
+                                                                        #( contenu_menu1 += ''            le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; ),
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           contenu_menu1,
+                                                                           concat(
+                                                                              ''            les_sous_menus['',
+                                                                              moins(niveau,1),
+                                                                              '']+='',
+                                                                              xx,
+                                                                              '';'',
+                                                                              ''\r\n''
+                                                                           )
+                                                                        ),
+                                                                        affectop(''+='',contenu_menu1,concat(''        }'',''\r\n''))
+                                                                     )
+                                                                  ),
+                                                                  sinon(
+                                                                     alors(
+                                                                        #( contenu_menu1 += ''        le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; ),
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           contenu_menu1,
+                                                                           concat(
+                                                                              ''        les_sous_menus['',
+                                                                              moins(niveau,1),
+                                                                              '']+='',
+                                                                              xx,
+                                                                              '';'',
+                                                                              ''\r\n''
+                                                                           )
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      )
+                                                   )
+                                                ),
+                                                sinon(
+                                                   alors(
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               ou(
+                                                                  egalstricte(tableau(nomt(v1),p(''separateur'')),''1''),
+                                                                  egalstricte(tableau(nomt(v1),p(''separateur'')),1)
+                                                               )
+                                                            ),
+                                                            alors(
+                                                               #( this.__ig1.ma_trace1(''v1='',v1); ),
+                                                               declare_variable(bb,''''),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     ''<li data-separateur="'',
+                                                                     tableau(nomt(v1),p(''separateur'')),
+                                                                     ''">'',
+                                                                     appelf(
+                                                                        element(
+                                                                           appelf(
+                                                                              element(tableau(nomt(v1),p(''contenu''))),
+                                                                              nomf(replace),
+                                                                              p(''class="yy_b1"''),
+                                                                              p('''')
+                                                                           )
+                                                                        ),
+                                                                        nomf(replace),
+                                                                        p(''height:25px;width:25px;''),
+                                                                        p('''')
+                                                                     ),
+                                                                     ''</li>''
+                                                                  )
+                                                               ),
+                                                               declare_variable(
+                                                                  xx,
+                                                                  concat(''`'',appelf(element(bb),nomf(replace),p(/`/g),p(''\\`'')),''`'')
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\r")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\n")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               declare_variable(nom_de_la_variable,''les_menu1''),
+                                                               choix(
+                                                                  si(
+                                                                     condition(supeg(niveau,1)),
+                                                                     alors(
+                                                                        affecte(nom_de_la_variable,concat(''les_sous_menus['',moins(niveau,1),'']''))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  contenu_menu1,
+                                                                  concat(
+                                                                     ''        '',
+                                                                     nom_de_la_variable,
+                                                                     ''+='',
+                                                                     xx,
+                                                                     '';'',
+                                                                     ''\r\n''
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      )
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       ),
+                                       sinon(
+                                          alors(
+                                             choix(
+                                                si(
+                                                   condition(
+                                                      et(
+                                                         appelf(
+                                                            element(tableau(nomt(v1),p(''attributs''))),
+                                                            nomf(hasOwnProperty),
+                                                            p(''data-liste_des_menus'')
+                                                         ),
+                                                         egalstricte(
+                                                            tableau(
+                                                               nomt(tableau(nomt(v1),p(''attributs''))),
+                                                               p(''data-liste_des_menus'')
+                                                            ),
+                                                            ''1''
+                                                         )
+                                                      )
+                                                   ),
+                                                   alors(
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               ou(
+                                                                  egalstricte(tableau(nomt(v1),p(''separateur'')),''1''),
+                                                                  egalstricte(tableau(nomt(v1),p(''separateur'')),1)
+                                                               )
+                                                            ),
+                                                            alors(
+                                                               #( c''est un séparateur ),
+                                                               declare_variable(bb,''''),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     ''<li data-separateur="'',
+                                                                     tableau(nomt(v1),p(''separateur'')),
+                                                                     ''">'',
+                                                                     appelf(
+                                                                        element(
+                                                                           appelf(
+                                                                              element(tableau(nomt(v1),p(''contenu''))),
+                                                                              nomf(replace),
+                                                                              p(''class="yy_b1"''),
+                                                                              p('''')
+                                                                           )
+                                                                        ),
+                                                                        nomf(replace),
+                                                                        p(''height:25px;width:25px;''),
+                                                                        p('''')
+                                                                     ),
+                                                                     ''</li>''
+                                                                  )
+                                                               ),
+                                                               declare_variable(
+                                                                  xx,
+                                                                  concat(''`'',appelf(element(bb),nomf(replace),p(/`/g),p(''\\`'')),''`'')
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\r")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\n")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               declare_variable(nom_de_la_variable,''les_menu1''),
+                                                               choix(
+                                                                  si(
+                                                                     condition(supeg(niveau,1)),
+                                                                     alors(
+                                                                        affecte(nom_de_la_variable,concat(''les_sous_menus['',moins(niveau,1),'']'')),
+                                                                        #( ''le_sous_menu1_'' + (niveau - 1); )
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  contenu_menu1,
+                                                                  concat(
+                                                                     ''        '',
+                                                                     nom_de_la_variable,
+                                                                     ''+='',
+                                                                     xx,
+                                                                     '';'',
+                                                                     ''\r\n''
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      ),
+                                                      #(
+                                                        c''est une branche qui n''a pas d''enfants
+                                                      )
+                                                   )
+                                                ),
+                                                sinon(
+                                                   alors(
+                                                      choix(
+                                                         si(
+                                                            condition(
+                                                               et(
+                                                                  appelf(
+                                                                     element(tableau(nomt(v1),p(''attributs''))),
+                                                                     nomf(hasOwnProperty),
+                                                                     p(''data-chp_nom_source'')
+                                                                  ),
+                                                                  supeg(
+                                                                     appelf(
+                                                                        element(
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-chp_nom_source'')
+                                                                           )
+                                                                        ),
+                                                                        nomf(indexOf),
+                                                                        p(''.js'')
+                                                                     ),
+                                                                     0
+                                                                  )
+                                                               )
+                                                            ),
+                                                            alors(
+                                                               declare_variable(la_classe,''yy_b1''),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        supeg(
+                                                                           appelf(
+                                                                              element(tableau(nomt(v1),p(''contenu''))),
+                                                                              nomf(indexOf),
+                                                                              p(''<svg'')
+                                                                           ),
+                                                                           0
+                                                                        )
+                                                                     ),
+                                                                     alors(affecte(la_classe,''yy_svg1''))
+                                                                  )
+                                                               ),
+                                                               declare_variable(bb,''''),
+                                                               affectop(''+='',bb,''<li''),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(tableau(nomt(v1),p(''separateur'')),''1'')
+                                                                     ),
+                                                                     alors(
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           bb,
+                                                                           concat('' data-separateur="'',tableau(nomt(v1),p(''separateur'')),''"'')
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(''><button id="menu_'',tableau(nomt(v1),p(''id_interne'')),''"'')
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     '' data-id_auto="'',
+                                                                     tableau(
+                                                                        nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                        p(''data-chx_autorisation_menu'')
+                                                                     ),
+                                                                     ''"''
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     '' data-id_menu="'',
+                                                                     tableau(
+                                                                        nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                        p(''data-chi_id_menu'')
+                                                                     ),
+                                                                     ''"''
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     '' data-id_source="'',
+                                                                     tableau(
+                                                                        nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                        p(''data-chi_id_source'')
+                                                                     ),
+                                                                     ''"''
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(tableau(nomt(v1),p(''separateur'')),''1'')
+                                                                     ),
+                                                                     alors(
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           bb,
+                                                                           concat('' data-separateur="'',tableau(nomt(v1),p(''separateur'')),''"'')
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               affectop(''+='',bb,concat('' class="'',la_classe,''"'')),
+                                                               affectop(''+='',bb,'' rev_clic1="''),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     ''m1(n1('',
+                                                                     appelf(
+                                                                        element(
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-chp_nom_source'')
+                                                                           )
+                                                                        ),
+                                                                        nomf(replace),
+                                                                        p(''_c.js''),
+                                                                        p('''')
+                                                                     ),
+                                                                     '')''
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     '',f1('',
+                                                                     tableau(
+                                                                        nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                        p(''data-chp_methode_menu'')
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-cht_initialisation_menu'')
+                                                                           ),
+                                                                           ''null''
+                                                                        )
+                                                                     ),
+                                                                     alors(affectop(''+='',bb,''()''))
+                                                                  ),
+                                                                  sinon(
+                                                                     alors(
+                                                                        affectop(''+='',bb,''(''),
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           bb,
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-cht_initialisation_menu'')
+                                                                           )
+                                                                        ),
+                                                                        affectop(''+='',bb,'')'')
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               affectop(''+='',bb,''))''),
+                                                               affectop(''+='',bb,''"''),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     '' title="'',
+                                                                     tableau(
+                                                                        nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                        p(''data-chp_titre_menu'')
+                                                                     ),
+                                                                     ''"''
+                                                                  )
+                                                               ),
+                                                               affectop(
+                                                                  ''+='',
+                                                                  bb,
+                                                                  concat(
+                                                                     ''>'',
+                                                                     appelf(
+                                                                        element(
+                                                                           appelf(
+                                                                              element(tableau(nomt(v1),p(''contenu''))),
+                                                                              nomf(replace),
+                                                                              p(''class="yy_b1"''),
+                                                                              p('''')
+                                                                           )
+                                                                        ),
+                                                                        nomf(replace),
+                                                                        p(''height:25px;width:25px;''),
+                                                                        p('''')
+                                                                     ),
+                                                                     ''</button></li>''
+                                                                  )
+                                                               ),
+                                                               declare_variable(
+                                                                  xx,
+                                                                  concat(''`'',appelf(element(bb),nomf(replace),p(/`/g),p(''\\`'')),''`'')
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\r")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(appelf(element(xx),nomf(substr),p(0),p(1)),"\n")
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(xx,appelf(element(xx),nomf(substr),p(1)))
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               declare_variable(nom_de_la_variable,''les_menu1''),
+                                                               choix(
+                                                                  si(
+                                                                     condition(supeg(niveau,1)),
+                                                                     alors(
+                                                                        affecte(nom_de_la_variable,concat(''les_sous_menus['',moins(niveau,1),''];'')),
+                                                                        #( ''le_sous_menu1_'' + (niveau - 1); )
+                                                                     )
+                                                                  )
+                                                               ),
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        egalstricte(
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-cht_condition_menu'')
+                                                                           ),
+                                                                           ''''
+                                                                        )
+                                                                     ),
+                                                                     alors(
+                                                                        affectop(
+                                                                           ''+='',
+                                                                           contenu_menu1,
+                                                                           concat(
+                                                                              '''',
+                                                                              nom_de_la_variable,
+                                                                              ''+='',
+                                                                              xx,
+                                                                              '';'',
+                                                                              ''\r\n''
+                                                                           )
+                                                                        )
+                                                                     )
+                                                                  ),
+                                                                  sinon(
+                                                                     alors(
+                                                                        #(
+                                                                          contenu_menu1 += ''/*'' + ''\r\n'';
+                                                                          contenu_menu1 += ''  b =================='' + ''\r\n'';
+                                                                          contenu_menu1 += ''* /'' + ''\r\n'';
+                                                                        ),
+                                                                        declare_variable(
+                                                                           cht_condition_js_menu,
+                                                                           tableau(
+                                                                              nomt(tableau(nomt(v1),p(''attributs''))),
+                                                                              p(''data-cht_condition_js_menu'')
+                                                                           )
+                                                                        ),
+                                                                        choix(
+                                                                           si(
+                                                                              condition(
+                                                                                 et(
+                                                                                    diffstricte(cht_condition_js_menu,null),
+                                                                                    diffstricte(appelf(element(cht_condition_js_menu),nomf(trim),p()),''''),
+                                                                                    diffstricte(cht_condition_js_menu,''null'')
+                                                                                 )
+                                                                              ),
+                                                                              alors(
+                                                                                 choix(
+                                                                                    si(
+                                                                                       condition(
+                                                                                          egalstricte(appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(1)),"\r")
+                                                                                       ),
+                                                                                       alors(
+                                                                                          affecte(cht_condition_js_menu,appelf(element(cht_condition_js_menu),nomf(substr),p(1)))
+                                                                                       )
+                                                                                    )
+                                                                                 ),
+                                                                                 choix(
+                                                                                    si(
+                                                                                       condition(
+                                                                                          egalstricte(appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(1)),"\n")
+                                                                                       ),
+                                                                                       alors(
+                                                                                          affecte(cht_condition_js_menu,appelf(element(cht_condition_js_menu),nomf(substr),p(1)))
+                                                                                       )
+                                                                                    )
+                                                                                 ),
+                                                                                 choix(
+                                                                                    si(
+                                                                                       condition(
+                                                                                          egalstricte(appelf(element(cht_condition_js_menu),nomf(slice),p(-1)),";")
+                                                                                       ),
+                                                                                       alors(
+                                                                                          affecte(
+                                                                                             cht_condition_js_menu,
+                                                                                             appelf(element(cht_condition_js_menu),nomf(substr),p(0),p(moins(cht_condition_js_menu.length,1)))
+                                                                                          )
+                                                                                       )
+                                                                                    )
+                                                                                 ),
+                                                                                 #(#
+                                                                                   if(xx.indexOf( ''taches1_c'' ) >= 0){
+                                                                                       this.__ig1.ma_trace1( ''v1='' , v1 );
+                                                                                   }
+                                                                                 ),
+                                                                                 affectop(''+='',contenu_menu1,concat(''        if('',cht_condition_js_menu,''){'',''\r\n'')),
+                                                                                 #( repere1 ),
+                                                                                 affectop(
+                                                                                    ''+='',
+                                                                                    contenu_menu1,
+                                                                                    concat(
+                                                                                       ''            '',
+                                                                                       nom_de_la_variable,
+                                                                                       ''+='',
+                                                                                       xx,
+                                                                                       '';'',
+                                                                                       ''\r\n''
+                                                                                    )
+                                                                                 ),
+                                                                                 affectop(''+='',contenu_menu1,concat(''        }'',''\r\n''))
+                                                                              )
+                                                                           ),
+                                                                           sinon(
+                                                                              alors(
+                                                                                 affectop(
+                                                                                    ''+='',
+                                                                                    contenu_menu1,
+                                                                                    concat(
+                                                                                       ''        '',
+                                                                                       nom_de_la_variable,
+                                                                                       ''+='',
+                                                                                       xx,
+                                                                                       '';'',
+                                                                                       ''\r\n''
+                                                                                    )
+                                                                                 )
+                                                                              )
+                                                                           )
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      )
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       )
+                                    )
+                                 )
+                              ),
+                              sinon(
+                                 alors(
+                                    declare_variable(bb,''''),
+                                    affectop(''+='',contenu_menu1,concat(''        /* ================== */'',''\r\n'')),
+                                    choix(
+                                       si(condition(supeg(niveau,1)),alors(affectop(''+='',contenu_menu1,''        les_sous_menus.push(\''\'');\r\n'')))
+                                    ),
+                                    #( contenu_menu1 += ''le_sous_menu1_'' + niveau + ''=\''\'';'' + ''\r\n''; ),
+                                    #(
+                                      =============================================
+                                      Appel au récursif
+                                      =============================================
+                                    ),
+                                    declare_variable(
+                                       le_contenu_recursif,
+                                       appelf(
+                                          element(this),
+                                          nomf(construit_menu_vjs2),
+                                          p(tableau(nomt(v1),p(''id_interne''))),
+                                          p(le_tableau_du_menu),
+                                          p(plus(niveau,1)),
+                                          p(true)
+                                       )
+                                    ),
+                                    #(
+                                      =============================================
+                                      Appel au récursif
+                                      =============================================
+                                    ),
+                                    choix(
+                                       si(
+                                          condition(diffstricte(le_contenu_recursif.__xst,__xsu)),
+                                          alors(
+                                             retourner(
+                                                obj(
+                                                   ("__xst",__xer),
+                                                   (
+                                                      "__xme",
+                                                      concat(
+                                                         testEnLigne(
+                                                            condition(appelf(element(le_contenu_recursif),nomf(hasOwnProperty),p(''__xme''))),
+                                                            siVrai(le_contenu_recursif.__xma),
+                                                            siFaux('''')
+                                                         ),
+                                                         ''['',
+                                                         appelf(element(this.__ig1),nomf(nl2),p()),
+                                                         '']''
+                                                      )
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       )
+                                    ),
+                                    affectop(''+='',contenu_menu1,le_contenu_recursif.__xva),
+                                    affectop(''+='',contenu_menu1,concat(''        /* niveau '',niveau,'' */'',''\r\n'')),
+                                    declare_variable(nom_de_la_variable,''les_menu1''),
+                                    choix(
+                                       si(
+                                          condition(supeg(niveau,1)),
+                                          alors(
+                                             affecte(nom_de_la_variable,concat(''les_sous_menus['',moins(niveau,1),'']'')),
+                                             #( ''le_sous_menu1_'' + (niveau - 1)+''''; )
+                                          )
+                                       )
+                                    ),
+                                    affectop(''+='',contenu_menu1,concat(''        if(les_sous_menus['',niveau,''] !== \''\''){'',''\r\n'')),
+                                    affectop(
+                                       ''+='',
+                                       contenu_menu1,
+                                       concat(
+                                          ''            '',
+                                          nom_de_la_variable,
+                                          ''+=\''<li><div data-separateur="0" data-libelle_noeud_menu1="'',
+                                          niveau,
+                                          ''">'',
+                                          tableau(nomt(v1),p(''contenu'')),
+                                          ''</div>\'';'',
+                                          ''\r\n''
+                                       )
+                                    ),
+                                    affectop(
+                                       ''+='',
+                                       bb,
+                                       concat(''<ul id="menu_'',tableau(nomt(v1),p(''id_interne'')),''"'')
+                                    ),
+                                    affectop(
+                                       ''+='',
+                                       bb,
+                                       concat('' data-id_menu="'',tableau(nomt(v1),p(''id_interne'')),''"'')
+                                    ),
+                                    affectop(''+='',bb,''>''),
+                                    #( contenu_menu1 += ''    '' + nom_de_la_variable + ''+='' + var_export(bb,true) + '';'' + ''\r\n''; ),
+                                    #( let xx=''`''+bb.replace(/`/g,''\\`'')+''`''; ),
+                                    affectop(
+                                       ''+='',
+                                       contenu_menu1,
+                                       concat(
+                                          ''            '',
+                                          nom_de_la_variable,
+                                          ''+=`'',
+                                          appelf(element(bb),nomf(replace),p(/`/g),p(''\\`'')),
+                                          ''`;'',
+                                          ''\r\n''
+                                       )
+                                    ),
+                                    affectop(
+                                       ''+='',
+                                       contenu_menu1,
+                                       concat(
+                                          ''            '',
+                                          nom_de_la_variable,
+                                          ''+=les_sous_menus['',
+                                          niveau,
+                                          ''];'',
+                                          ''\r\n''
+                                       )
+                                    ),
+                                    affecte(bb,''''),
+                                    affectop(''+='',bb,''</ul>''),
+                                    #( contenu_menu1 += ''    '' + nom_de_la_variable + ''+='' + var_export(bb,true) + '';'' + ''\r\n''; ),
+                                    affectop(
+                                       ''+='',
+                                       contenu_menu1,
+                                       concat(
+                                          ''            '',
+                                          nom_de_la_variable,
+                                          ''+=`'',
+                                          appelf(element(bb),nomf(replace),p(/`/g),p(''\\`'')),
+                                          ''`;'',
+                                          ''\r\n''
+                                       )
+                                    ),
+                                    affectop(''+='',contenu_menu1,concat(''            '',nom_de_la_variable,''+=\''</li>\'';'',''\r\n'')),
+                                    affectop(''+='',contenu_menu1,concat(''        }'',''\r\n'')),
+                                    affectop(''+='',contenu_menu1,''        les_sous_menus.pop();\r\n'')
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(niveau,0)),
+                  alors(
+                     #( return(this.__ig1.bug1(''valeur de contenu_menu1 ='',contenu_menu1)) )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu),("__xva",contenu_menu1)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(produire_le_menu),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(__db1)
+         ),
+         contenu(
+            declare_variable(chi_id_acces,tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces''))),
+            declare_variable(
+               criteres_1136,
+               obj(
+                  #(  ),
+                  ("T0_chi_id_acces",chi_id_acces)
+               )
+            ),
+            declare_variable(
+               tt1136,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1136),
+                     p(criteres_1136),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1136.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1136.__xme)))
+                  )
+               )
+            ),
+            declare_variable(le_contenu_du_menu,''''),
+            declare_variable(cht_parametres_acces,tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces''))),
+            choix(
+               si(
+                  condition(egalstricte(cht_parametres_acces,null)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               ),
+               sinon(
+                  alors(
+                     affecte(cht_parametres_acces,appelf(element(JSON),nomf(parse),p(cht_parametres_acces)))
+                  )
+               )
+            ),
+            declare_variable(le_tableau_du_menu,obj()),
+            choix(
+               si(
+                  condition(appelf(element(cht_parametres_acces),nomf(hasOwnProperty),p(''le_json_du_menu''))),
+                  alors(
+                     choix(
+                        si(
+                           condition(egalstricte(Typeof(cht_parametres_acces.le_json_du_menu),''string'')),
+                           alors(
+                              affecte(
+                                 le_tableau_du_menu,
+                                 appelf(
+                                    element(JSON),
+                                    nomf(parse),
+                                    p(tableau(nomt(cht_parametres_acces),p(''le_json_du_menu'')))
+                                 )
+                              )
+                           )
+                        ),
+                        sinon(
+                           alors(
+                              affecte(le_tableau_du_menu,tableau(nomt(cht_parametres_acces),p(''le_json_du_menu'')))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1(''le_tableau_du_menu='',le_tableau_du_menu); ),
+            declare_variable(
+               menus2,
+               appelf(
+                  element(this),
+                  nomf(construit_menu_vjs2),
+                  p(0),
+                  p(le_tableau_du_menu),
+                  p(0)
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(menus2.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(menus2.__xme,''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(contenu_fichier2,''''),
+            affectop(''+='',contenu_fichier2,concat(''class v2_menu_pour_acces_'',chi_id_acces,''{\r\n'')),
+            affectop(''+='',contenu_fichier2,''    /*\r\n''),
+            affectop(''+='',contenu_fichier2,''      =============================================================================================================\r\n''),
+            affectop(''+='',contenu_fichier2,''    */\r\n''),
+            affectop(''+='',contenu_fichier2,''    __ig1=null;\r\n''),
+            affectop(''+='',contenu_fichier2,''    constructor(__ig1){\r\n''),
+            affectop(''+='',contenu_fichier2,''        this.__ig1=__ig1;\r\n''),
+            affectop(''+='',contenu_fichier2,''    }\r\n''),
+            affectop(''+='',contenu_fichier2,''    /*\r\n''),
+            affectop(''+='',contenu_fichier2,''      =============================================================================================================\r\n''),
+            affectop(''+='',contenu_fichier2,''    */\r\n''),
+            affectop(''+='',contenu_fichier2,''    obtenir_le_html_des_menus( donnees_retournees ){\r\n''),
+            affectop(''+='',contenu_fichier2,''        let les_menu1=\''\'';\r\n''),
+            affectop(''+='',contenu_fichier2,''        /* contenu initialisé avec une chaine vide pour indice 0 */\r\n''),
+            affectop(''+='',contenu_fichier2,''        let les_sous_menus=[\''\''];\r\n''),
+            choix(
+               si(condition(egalstricte(menus2.__xva,'''')),alors()),
+               sinon(
+                  alors(
+                     #( this.__ig1.ma_trace1(''menus2='',menus2); ),
+                     affectop(''+='',contenu_fichier2,concat(menus2.__xva,''\r\n'')),
+                     affectop(''+='',contenu_fichier2,concat('''',''\r\n''))
+                  )
+               )
+            ),
+            affectop(''+='',contenu_fichier2,''        if(les_menu1 !== \''\''){\r\n''),
+            affectop(''+='',contenu_fichier2,concat(''            les_menu1=\''<ul data-rev_menu="1" class="vv_nav_centre_defilement" style="display:none;"  id="v2_menu_pour_acces_'',chi_id_acces,''">\'' + les_menu1 + \''</ul>\'';\r\n'')),
+            affectop(''+='',contenu_fichier2,''        }\r\n''),
+            affectop(''+='',contenu_fichier2,''        return les_menu1;\r\n''),
+            affectop(''+='',contenu_fichier2,''\r\n''),
+            affectop(''+='',contenu_fichier2,''    }\r\n''),
+            affectop(''+='',contenu_fichier2,''}\r\n''),
+            affectop(
+               ''+='',
+               contenu_fichier2,
+               concat(
+                  ''export{v2_menu_pour_acces_'',
+                  chi_id_acces,
+                  '' as v2_menu_pour_acces_'',
+                  chi_id_acces,
+                  ''};\r\n''
+               )
+            ),
+            affectop(''+='',contenu_fichier2,''\r\n''),
+            declare_variable(fichier2,''''),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.donnees_retournees._CA_,2)),
+                  alors(affecte(fichier2,concat(''../rev_2/__fichiers_generes/__v2_menu_pour_acces_'',chi_id_acces,''.js'')))
+               ),
+               sinon(
+                  alors(
+                     affecte(
+                        fichier2,
+                        concat(
+                           ''../rev_'',
+                           this.__ig1.donnees_retournees.chi_id_projet,
+                           ''/__fichiers_generes/__v2_menu_pour_acces_'',
+                           chi_id_acces,
+                           ''.js''
+                        )
+                     )
+                  )
+               )
+            ),
+            essayer(
+               faire(
+                  await(appelf(element(this.__ig1),nomf(file_put_contents),p(fichier2),p(contenu_fichier2)))
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p(e)),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(enregister_le_menu_de_l_acces2),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.donnees_retournees.chi_id_utilisateur,1)),
+                  alors(
+                     choix(
+                        si(
+                           condition(sup(this.__ig1.donnees_retournees.chi_id_acces,2)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''Le développeur ne peut que modifier son menu ainsi que celui de l\''admin ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               ),
+               sinonsi(
+                  condition(egalstricte(this.__ig1.donnees_retournees.chi_id_utilisateur,2)),
+                  alors(
+                     choix(
+                        si(
+                           condition(
+                              non(
+                                 ou(
+                                    sup(tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces'')),2),
+                                    egalstricte(tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces'')),0)
+                                 )
+                              )
+                           ),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''l\''admin peut modifier les menus >2  ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               ),
+               sinon(
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''seuls l\''administrateur et le développeur peuvent modifier un menu  ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(le_json,tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''le_json''))),
+            declare_variable(le_html,tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''le_html''))),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_travail)))
+            ),
+            declare_variable(
+               criteres_1136,
+               obj(
+                  #(  ),
+                  ("T0_chi_id_acces",tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces'')))
+               )
+            ),
+            declare_variable(
+               tt1136,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1136),
+                     p(criteres_1136),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1136.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(nouveau,obj()),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces'')),null)
+                  ),
+                  alors(
+                     affecte(
+                        nouveau,
+                        obj(
+                           #(  ),
+                           ("le_json_du_menu",le_json),
+                           ("le_html_ul_li_du_menu",le_html)
+                        )
+                     )
+                  )
+               ),
+               sinon(
+                  alors(
+                     affecte(
+                        nouveau,
+                        appelf(
+                           element(JSON),
+                           nomf(parse),
+                           p(tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces'')))
+                        )
+                     ),
+                     affecte(tableau(nomt(nouveau),p(''le_json_du_menu'')),le_json),
+                     affecte(tableau(nomt(nouveau),p(''le_html_ul_li_du_menu'')),le_html)
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_1154,
+               obj(
+                  ("c_chi_id_acces",tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces''))),
+                  ("n_cht_parametres_acces",appelf(element(JSON),nomf(stringify),p(nouveau)))
+               )
+            ),
+            declare_variable(
+               tt1154,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1154),
+                     p(criteres_1154),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1154.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(this),
+                     nomf(produire_le_menu),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",obj.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(construit_html_du_menu),argument(les_elements_du_menu_actuel),argument(id_interne_parent)),
+         contenu(
+            declare_variable(t,''''),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),les_elements_du_menu_actuel)),
+               faire(
+                  declare_variable(v1,les_elements_du_menu_actuel[k1]),
+                  choix(
+                     si(
+                        condition(
+                           egalstricte(tableau(nomt(v1),p(''id_interne_parent'')),id_interne_parent)
+                        ),
+                        alors(
+                           choix(
+                              si(
+                                 condition(
+                                    non(
+                                       ou(
+                                          appelf(
+                                             element(tableau(nomt(v1),p(''attributs''))),
+                                             nomf(hasOwnProperty),
+                                             p(''data-liste_des_menus'')
+                                          ),
+                                          egalstricte(
+                                             tableau(
+                                                nomt(tableau(nomt(v1),p(''attributs''))),
+                                                p(''data-liste_des_menus'')
+                                             ),
+                                             null
+                                          )
+                                       )
+                                    )
+                                 ),
+                                 alors(
+                                    choix(
+                                       si(
+                                          condition(
+                                             et(
+                                                appelf(
+                                                   element(tableau(nomt(v1),p(''attributs''))),
+                                                   nomf(hasOwnProperty),
+                                                   p(''data-cht_libelle_menu'')
+                                                ),
+                                                diffstricte(
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-cht_libelle_menu'')
+                                                   ),
+                                                   null
+                                                )
+                                             )
+                                          ),
+                                          alors(
+                                             affectop(''+='',t,''<li''),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chi_id_source="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chi_id_source'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chp_nom_source="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chp_nom_source'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chp_methode_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chp_methode_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chi_id_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chi_id_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-cht_initialisation_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-cht_initialisation_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chp_titre_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chp_titre_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-cht_condition_js_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-cht_condition_js_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-cht_condition_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-cht_condition_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   '' data-chx_autorisation_menu="'',
+                                                   tableau(
+                                                      nomt(tableau(nomt(v1),p(''attributs''))),
+                                                      p(''data-chx_autorisation_menu'')
+                                                   ),
+                                                   ''"''
+                                                )
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat('' data-separateur="'',tableau(nomt(v1),p(''separateur'')),''"'')
+                                             ),
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(
+                                                   ''>'',
+                                                   appelf(
+                                                      element(
+                                                         tableau(
+                                                            nomt(tableau(nomt(v1),p(''attributs''))),
+                                                            p(''data-cht_libelle_menu'')
+                                                         )
+                                                      ),
+                                                      nomf(replace),
+                                                      p(''height:25px;width:25px;''),
+                                                      p('''')
+                                                   )
+                                                )
+                                             ),
+                                             affectop(''+='',t,''</li>'')
+                                          )
+                                       )
+                                    )
+                                 )
+                              ),
+                              sinon(
+                                 alors(
+                                    choix(
+                                       si(
+                                          condition(
+                                             ou(
+                                                egalstricte(tableau(nomt(v1),p(''separateur'')),''1''),
+                                                egalstricte(tableau(nomt(v1),p(''separateur'')),1)
+                                             )
+                                          ),
+                                          alors(
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(''<li data-liste_des_menus="1" data-separateur="1">'',tableau(nomt(v1),p(''contenu'')))
+                                             )
+                                          )
+                                       ),
+                                       sinon(
+                                          alors(
+                                             affectop(
+                                                ''+='',
+                                                t,
+                                                concat(''<li data-liste_des_menus="1">'',tableau(nomt(v1),p(''contenu'')))
+                                             )
+                                          )
+                                       )
+                                    ),
+                                    affectop(''+='',t,''<ul>''),
+                                    affectop(
+                                       ''+='',
+                                       t,
+                                       appelf(
+                                          element(this),
+                                          nomf(construit_html_du_menu),
+                                          p(les_elements_du_menu_actuel),
+                                          p(tableau(nomt(v1),p(''id_interne'')))
+                                       )
+                                    ),
+                                    affectop(''+='',t,''</ul>''),
+                                    affectop(''+='',t,''</li>'')
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(t)
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(recuperer_les_menus_d_un_acces),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_acces,-1),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_acces''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              ),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(4)
+                                 ),
+                                 0
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_acces,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(chi_id_acces,-1)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_travail)))
+            ),
+            declare_variable(liste_des_menus,[]),
+            choix(
+               si(
+                  condition(egalstricte(chi_id_acces,0)),
+                  alors(
+                     #(
+                       pour les utilisateurs anonymes, tbl_autorisation.chx_acces_autorisation === null
+                       SELECT 
+                       `T0`.`cht_libelle_menu` , `T0`.`chp_titre_menu` , `T0`.`chp_methode_menu` , `T0`.`chi_id_menu` , `T0`.`cht_initialisation_menu` , 
+                       `T1`.`chx_source_autorisation` , `T2`.`chp_nom_source` , `T0`.`cht_condition_menu` , `T0`.`cht_condition_js_menu` , `T0`.`chx_autorisation_menu`
+                       FROM b1.tbl_menus T0
+                       LEFT JOIN b1.tbl_autorisations T1 ON T1.chi_id_autorisation = T0.chx_autorisation_menu
+                       
+                       LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T1.chx_source_autorisation
+                       
+                       WHERE (`T1`.`chx_acces_autorisation` = 0);              
+                       
+                     ),
+                     declare_variable(criteres_1164,obj()),
+                     declare_variable(
+                        tt1164,
+                        await(
+                           appelf(
+                              element(this.__ig1),
+                              nomf(sql_iij),
+                              p(1164),
+                              p(criteres_1164),
+                              p(__db1)
+                           )
+                        )
+                     ),
+                     #( this.__ig1.ma_trace1( "tt1164=" , tt1164 ); ),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(k1,null()),tt1164[__xva])),
+                        faire(
+                           declare_variable(v1,tableau(nomt(tt1164[__xva]),p(k1))),
+                           appelf(
+                              element(liste_des_menus),
+                              nomf(push),
+                              p(
+                                 obj(
+                                    ("chi_id_source",tableau(nomt(v1),p(''T1_chx_source_autorisation''))),
+                                    ("cht_libelle_menu",tableau(nomt(v1),p(''T0_cht_libelle_menu''))),
+                                    ("chp_titre_menu",tableau(nomt(v1),p(''T0_chp_titre_menu''))),
+                                    ("chp_methode_menu",tableau(nomt(v1),p(''T0_chp_methode_menu''))),
+                                    ("chp_nom_source",tableau(nomt(v1),p(''T2_chp_nom_source''))),
+                                    ("chi_id_menu",tableau(nomt(v1),p(''T0_chi_id_menu''))),
+                                    ("cht_initialisation_menu",tableau(nomt(v1),p(''T0_cht_initialisation_menu''))),
+                                    ("cht_condition_menu",tableau(nomt(v1),p(''T0_cht_condition_menu''))),
+                                    ("cht_condition_js_menu",tableau(nomt(v1),p(''T0_cht_condition_js_menu''))),
+                                    ("chx_autorisation_menu",tableau(nomt(v1),p(''T0_chx_autorisation_menu'')))
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     #( this.__ig1.ma_trace1("liste_des_menus=",liste_des_menus); )
+                  )
+               ),
+               sinon(
+                  alors(
+                     declare_variable(
+                        criteres_1153,
+                        obj(
+                           #(  ),
+                           ("T2_chi_id_acces",chi_id_acces)
+                        )
+                     ),
+                     declare_variable(
+                        tt1153,
+                        await(
+                           appelf(
+                              element(this.__ig1),
+                              nomf(sql_iij),
+                              p(1153),
+                              p(criteres_1153),
+                              p(__db1)
+                           )
+                        )
+                     ),
+                     #( this.__ig1.ma_trace1( "tt1153=" , tt1153 ); ),
+                     choix(
+                        si(
+                           condition(diffstricte(tt1153.__xst,__xsu)),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     #( this.__ig1.ma_trace1(''tt1153[__xva]='',tt1153[__xva]); ),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(k1,null()),tt1153[__xva])),
+                        faire(
+                           declare_variable(v1,tableau(nomt(tt1153[__xva]),p(k1))),
+                           appelf(
+                              element(liste_des_menus),
+                              nomf(push),
+                              p(
+                                 obj(
+                                    ("chi_id_source",tableau(nomt(v1),p(''T1_chx_source_autorisation''))),
+                                    ("cht_libelle_menu",tableau(nomt(v1),p(''T0_cht_libelle_menu''))),
+                                    ("chp_titre_menu",tableau(nomt(v1),p(''T0_chp_titre_menu''))),
+                                    ("chp_methode_menu",tableau(nomt(v1),p(''T0_chp_methode_menu''))),
+                                    ("chp_nom_source",tableau(nomt(v1),p(''T3_chp_nom_source''))),
+                                    ("chi_id_menu",tableau(nomt(v1),p(''T0_chi_id_menu''))),
+                                    ("cht_initialisation_menu",tableau(nomt(v1),p(''T0_cht_initialisation_menu''))),
+                                    ("cht_condition_menu",tableau(nomt(v1),p(''T0_cht_condition_menu''))),
+                                    ("cht_condition_js_menu",tableau(nomt(v1),p(''T0_cht_condition_js_menu''))),
+                                    ("chx_autorisation_menu",tableau(nomt(v1),p(''T0_chx_autorisation_menu'')))
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_1136,
+               obj(
+                  #(  ),
+                  ("T0_chi_id_acces",chi_id_acces)
+               )
+            ),
+            declare_variable(
+               tt1136,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1136),
+                     p(criteres_1136),
+                     p(__db1)
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1("tt1136=",tt1136); ),
+            choix(
+               si(
+                  condition(diffstricte(tt1136.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(les_elements_du_menu_actuel,[]),
+            declare_variable(cht_parametres_acces,[]),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces'')),null)
+                  ),
+                  alors(affecte(cht_parametres_acces,[]))
+               ),
+               sinon(
+                  alors(
+                     declare_variable(
+                        nouveau,
+                        appelf(
+                           element(JSON),
+                           nomf(parse),
+                           p(tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces'')))
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(appelf(element(nouveau),nomf(hasOwnProperty),p(''le_html_ul_li_du_menu''))),
+                           alors(
+                              affecte(cht_parametres_acces,tableau(nomt(nouveau),p(''le_html_ul_li_du_menu'')))
+                           )
+                        ),
+                        sinon(alors(affecte(cht_parametres_acces,[])))
+                     ),
+                     choix(
+                        si(
+                           condition(appelf(element(nouveau),nomf(hasOwnProperty),p(''le_json_du_menu''))),
+                           alors(
+                              choix(
+                                 si(
+                                    condition(
+                                       egalstricte(
+                                          Typeof(tableau(nomt(nouveau),p(''le_json_du_menu''))),
+                                          ''string''
+                                       )
+                                    ),
+                                    alors(
+                                       affecte(
+                                          les_elements_du_menu_actuel,
+                                          appelf(
+                                             element(JSON),
+                                             nomf(parse),
+                                             p(tableau(nomt(nouveau),p(''le_json_du_menu'')))
+                                          )
+                                       )
+                                    )
+                                 ),
+                                 sinon(
+                                    alors(
+                                       affecte(les_elements_du_menu_actuel,tableau(nomt(nouveau),p(''le_json_du_menu'')))
+                                    )
+                                 )
+                              ),
+                              #( this.__ig1.ma_trace1("les_elements_du_menu_actuel=",les_elements_du_menu_actuel); )
+                           )
+                        ),
+                        sinon(alors(affecte(les_elements_du_menu_actuel,[])))
+                     )
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1(''les_elements_du_menu_actuel='',les_elements_du_menu_actuel); ),
+            #( this.__ig1.ma_trace1(''liste_des_menus'',liste_des_menus); ),
+            #( 1°] on vérifie que les_elements_du_menu_actuel ne contient que des éléments de liste_des_menus ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),les_elements_du_menu_actuel)),
+               faire(
+                  declare_variable(v1,les_elements_du_menu_actuel[k1]),
+                  choix(
+                     si(
+                        condition(
+                           non(
+                              appelf(
+                                 element(tableau(nomt(v1),p(''attributs''))),
+                                 nomf(hasOwnProperty),
+                                 p(''data-liste_des_menus'')
+                              )
+                           )
+                        ),
+                        alors(
+                           #( si ce n''est pas un dossier ),
+                           declare_variable(trouve,false),
+                           boucle_sur_objet_dans(
+                              pourChaque(dans(declare_variable(k2,null()),liste_des_menus)),
+                              faire(
+                                 declare_variable(v2,liste_des_menus[k2]),
+                                 #( this.__ig1.ma_trace1(''v2='',v2); ),
+                                 choix(
+                                    si(
+                                       condition(
+                                          egal(
+                                             tableau(
+                                                nomt(tableau(nomt(v1),p(''attributs''))),
+                                                p(''data-chi_id_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''chi_id_menu''))
+                                          )
+                                       ),
+                                       alors(
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-cht_libelle_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''cht_libelle_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-chp_titre_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''chp_titre_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-cht_initialisation_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''cht_initialisation_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-chp_methode_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''chp_methode_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-chp_nom_source'')
+                                             ),
+                                             tableau(nomt(v2),p(''chp_nom_source''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-chi_id_source'')
+                                             ),
+                                             tableau(nomt(v2),p(''chi_id_source''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-cht_condition_js_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''cht_condition_js_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-cht_condition_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''cht_condition_menu''))
+                                          ),
+                                          affecte(
+                                             tableau(
+                                                nomt(tableau(nomt(les_elements_du_menu_actuel[k1]),p(''attributs''))),
+                                                p(''data-chx_autorisation_menu'')
+                                             ),
+                                             tableau(nomt(v2),p(''chx_autorisation_menu''))
+                                          ),
+                                          affecte(trouve,true),
+                                          break()
+                                       )
+                                    )
+                                 )
+                              )
+                           ),
+                           choix(
+                              si(
+                                 condition(egalstricte(trouve,false)),
+                                 alors(
+                                    #( bizarre ),
+                                    debugger()
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),liste_des_menus)),
+               faire(
+                  declare_variable(v1,liste_des_menus[k1]),
+                  declare_variable(trouve,false),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(k2,null()),les_elements_du_menu_actuel)),
+                     faire(
+                        declare_variable(v2,les_elements_du_menu_actuel[k2]),
+                        choix(
+                           si(
+                              condition(
+                                 et(
+                                    appelf(
+                                       element(tableau(nomt(v2),p(''attributs''))),
+                                       nomf(hasOwnProperty),
+                                       p(''data-chi_id_menu'')
+                                    ),
+                                    egal(
+                                       tableau(
+                                          nomt(tableau(nomt(v2),p(''attributs''))),
+                                          p(''data-chi_id_menu'')
+                                       ),
+                                       tableau(nomt(v1),p(''chi_id_menu''))
+                                    )
+                                 )
+                              ),
+                              alors(affecte(trouve,true),break())
+                           )
+                        )
+                     )
+                  ),
+                  choix(
+                     si(
+                        condition(egalstricte(trouve,false)),
+                        alors(
+                           declare_variable(id_interne,les_elements_du_menu_actuel.length),
+                           appelf(
+                              element(les_elements_du_menu_actuel),
+                              nomf(push),
+                              p(
+                                 obj(
+                                    ("id_interne",id_interne),
+                                    ("id_interne_parent",0),
+                                    ("replie",0),
+                                    ("contient_des_enfants",0),
+                                    ("contenu",tableau(nomt(v1),p(''cht_libelle_menu''))),
+                                    ("separateur",0),
+                                    (
+                                       "attributs",
+                                       obj(
+                                          ("data-chi_id_source",tableau(nomt(v1),p(''chi_id_source''))),
+                                          ("data-chp_nom_source",tableau(nomt(v1),p(''chp_nom_source''))),
+                                          ("data-chp_methode_menu",tableau(nomt(v1),p(''chp_methode_menu''))),
+                                          ("data-chi_id_menu",tableau(nomt(v1),p(''chi_id_menu''))),
+                                          ("data-cht_initialisation_menu",tableau(nomt(v1),p(''cht_initialisation_menu''))),
+                                          ("data-chp_titre_menu",tableau(nomt(v1),p(''chp_titre_menu''))),
+                                          ("data-cht_libelle_menu",tableau(nomt(v1),p(''cht_libelle_menu''))),
+                                          ("data-cht_condition_menu",tableau(nomt(v1),p(''cht_condition_menu''))),
+                                          ("data-cht_condition_js_menu",tableau(nomt(v1),p(''cht_condition_js_menu''))),
+                                          ("data-chx_autorisation_menu",tableau(nomt(v1),p(''chx_autorisation_menu'')))
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1(''les_elements_du_menu_actuel='',les_elements_du_menu_actuel); ),
+            declare_variable(le_nouveau_html,appelf(element(this),nomf(construit_html_du_menu),p(les_elements_du_menu_actuel),p(0))),
+            #( this.__ig1.ma_trace1(''le_nouveau_html=''+le_nouveau_html); ),
+            #( this.__ig1.ma_trace1(''le_nouveau_html='',le_nouveau_html); ),
+            affecte(tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''liste_des_menus'')),liste_des_menus),
+            affecte(tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''cht_parametres_acces'')),cht_parametres_acces),
+            affecte(tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''le_nouveau_html'')),le_nouveau_html),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_et_tests_avant_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     et(
+                        sup(this.__ig1.donnees_retournees._CA_,2),
+                        sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1),
+                        infeg(tableau(nomt(__xva_avant),p(''T0_chi_id_acces'')),2)
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' vous ne pouvez pas modifier l\''accès ('',tableau(nomt(__xva_avant),p(''T0_chi_id_acces'')),'')'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(fo1),p(''chi_id_acces'')),2)
+                  ),
+                  alors(
+                     choix(
+                        si(
+                           condition(
+                              egalstricte(tableau(nomt(fo1),p(''che_actif_acces'')),0)
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''l\''accès admin doit toujours être actif'')))
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(
+                              diffstricte(tableau(nomt(fo1),p(''chx_groupe_acces'')),2)
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''l\''accès admin doit toujours être sur le groupe admin(2)'')))
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(
+                              diffstricte(tableau(nomt(fo1),p(''chx_metier_acces'')),2)
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''l\''accès admin doit toujours être sur le métier admin(2)'')))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(fo1),p(''chi_id_acces'')),1)
+                  ),
+                  alors(
+                     choix(
+                        si(
+                           condition(
+                              diffstricte(tableau(nomt(fo1),p(''chx_groupe_acces'')),1)
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''l\''accès dev doit toujours être sur le groupe dev(1)'')))
+                           )
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(
+                              diffstricte(tableau(nomt(fo1),p(''chx_metier_acces'')),1)
+                           ),
+                           alors(
+                              retourner(obj(("__xst",__xer),("__xme",''l\''accès dev doit toujours être sur le métier dev(1)'')))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste'')))
+                  ),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj())
+                  )
+               )
+            ),
+            affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''acces_pas_dans'')),''(-1)''),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''acces_pas_dans'')),''(1,2)'')
+                  )
+               )
+            ),
+            retourner(
+               await(appelf(element(this),nomf(filtre1),p(mat),p(d)))
+            )
+         )
+      )
+   )
+)','class acces1{
+    /*
+      =============================================================================================================
+    */
+    construit_menu_vjs2( id_interne_parent , le_tableau_du_menu , niveau , parent_est_select=false ){
+        let contenu_menu1='''';
+        for(let k1 in le_tableau_du_menu){
+            let v1=le_tableau_du_menu[k1];
+            if(v1[''id_interne_parent''] === id_interne_parent){
+                if(v1[''contient_des_enfants''] === 0){
+                    if(parent_est_select === true){
+                        let bb='''';
+                        if(v1[''attributs''].hasOwnProperty( ''data-chp_nom_source'' )
+                               && v1[''attributs''][''data-chp_nom_source''].indexOf( ''_c.js'' ) >= 0
+                        ){
+                            let la_classe=''yy_b1'';
+                            if(v1[''contenu''].indexOf( ''<svg'' ) >= 0){
+                                la_classe=''yy_svg1'';
+                            }
+                            bb+=''<li>'';
+                            bb+=''<button id="menu_'' + v1[''id_interne''] + ''"  '';
+                            bb+='' data-id_auto="'' + v1[''attributs''][''data-chx_autorisation_menu''] + ''"'';
+                            bb+='' data-id_menu="'' + v1[''attributs''][''data-chi_id_menu''] + ''"'';
+                            bb+='' data-id_source="'' + v1[''attributs''][''data-chi_id_source''] + ''"'';
+                            bb+='' class="'' + la_classe + ''" '';
+                            bb+='' title="'' + v1[''attributs''][''data-chp_titre_menu''] + ''"'';
+                            bb+='' rev_clic1="'';
+                            bb+=''m1(n1('' + v1[''attributs''][''data-chp_nom_source''].replace( ''_c.js'' , '''' ) + '')'';
+                            bb+='',f1('' + v1[''attributs''][''data-chp_methode_menu''];
+                            if(v1[''attributs''][''data-cht_initialisation_menu''] === ''null''){
+                                bb+=''()'';
+                            }else{
+                                bb+=''('';
+                                bb+=v1[''attributs''][''data-cht_initialisation_menu''];
+                                bb+='')'';
+                            }
+                            bb+=''))'';
+                            bb+=''"'';
+                            bb+=''>'' + v1[''contenu''].replace( ''height:25px;width:25px;'' , '''' ) + ''</button></li>'';
+                            /* let xx=var_export(bb,true); */
+                            let xx=''`'' + bb.replace( /`/ , ''\\`'' ) + ''`'';
+                            if(xx.substr( 0 , 1 ) === "\r"){
+                                xx=xx.substr( 1 );
+                            }
+                            if(xx.substr( 0 , 1 ) === "\n"){
+                                xx=xx.substr( 1 );
+                            }
+                            if(v1[''attributs''][''data-cht_condition_menu''] === ''''){
+                                /* contenu_menu1 += ''le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; */
+                                contenu_menu1+=''les_sous_menus['' + (niveau - 1) + '']+='' + xx + '';'';
+                            }else{
+                                /*
+                                  contenu_menu1 += ''/*'' + ''\r\n'';
+                                  contenu_menu1 += ''  a =================='' + ''\r\n'';
+                                  contenu_menu1 += ''* /'' + ''\r\n'';
+                                */
+                                let cht_condition_js_menu=v1[''attributs''][''data-cht_condition_js_menu''];
+                                if(cht_condition_js_menu !== null && cht_condition_js_menu.trim() !== '''' && cht_condition_js_menu !== ''null''){
+                                    if(cht_condition_js_menu.slice( -1 ) === ";"){
+                                        cht_condition_js_menu=cht_condition_js_menu.substr( 0 , cht_condition_js_menu.length - 1 );
+                                    }
+                                    if(cht_condition_js_menu.substr( 0 , 1 ) === "\r"){
+                                        cht_condition_js_menu=cht_condition_js_menu.substr( 1 );
+                                    }
+                                    if(cht_condition_js_menu.substr( 0 , 1 ) === "\n"){
+                                        cht_condition_js_menu=cht_condition_js_menu.substr( 1 );
+                                    }
+                                    contenu_menu1+=''        if('' + cht_condition_js_menu + ''){'' + ''\r\n'';
+                                    /* repere0 */
+                                    /* contenu_menu1 += ''            le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; */
+                                    contenu_menu1+=''            les_sous_menus['' + (niveau - 1) + '']+='' + xx + '';'' + ''\r\n'';
+                                    contenu_menu1+=''        }'' + ''\r\n'';
+                                }else{
+                                    /* contenu_menu1 += ''        le_sous_menu1_'' + (niveau - 1) + ''+='' + xx + '';'' + ''\r\n''; */
+                                    contenu_menu1+=''        les_sous_menus['' + (niveau - 1) + '']+='' + xx + '';'' + ''\r\n'';
+                                }
+                            }
+                        }else{
+                            if(v1[''separateur''] === ''1'' || v1[''separateur''] === 1){
+                                /* this.__ig1.ma_trace1(''v1='',v1); */
+                                let bb='''';
+                                bb+=''<li data-separateur="'' + v1[''separateur''] + ''">'' + v1[''contenu''].replace( ''class="yy_b1"'' , '''' ).replace( ''height:25px;width:25px;'' , '''' ) + ''</li>'';
+                                let xx=''`'' + bb.replace( /`/g , ''\\`'' ) + ''`'';
+                                if(xx.substr( 0 , 1 ) === "\r"){
+                                    xx=xx.substr( 1 );
+                                }
+                                if(xx.substr( 0 , 1 ) === "\n"){
+                                    xx=xx.substr( 1 );
+                                }
+                                let nom_de_la_variable=''les_menu1'';
+                                if(niveau >= 1){
+                                    nom_de_la_variable=''les_sous_menus['' + (niveau - 1) + '']'';
+                                }
+                                contenu_menu1+=''        '' + nom_de_la_variable + ''+='' + xx + '';'' + ''\r\n'';
+                            }
+                        }
+                    }else{
+                        if(v1[''attributs''].hasOwnProperty( ''data-liste_des_menus'' ) && v1[''attributs''][''data-liste_des_menus''] === ''1''){
+                            if(v1[''separateur''] === ''1'' || v1[''separateur''] === 1){
+                                /* c''est un séparateur */
+                                let bb='''';
+                                bb+=''<li data-separateur="'' + v1[''separateur''] + ''">'' + v1[''contenu''].replace( ''class="yy_b1"'' , '''' ).replace( ''height:25px;width:25px;'' , '''' ) + ''</li>'';
+                                let xx=''`'' + bb.replace( /`/g , ''\\`'' ) + ''`'';
+                                if(xx.substr( 0 , 1 ) === "\r"){
+                                    xx=xx.substr( 1 );
+                                }
+                                if(xx.substr( 0 , 1 ) === "\n"){
+                                    xx=xx.substr( 1 );
+                                }
+                                let nom_de_la_variable=''les_menu1'';
+                                if(niveau >= 1){
+                                    nom_de_la_variable=''les_sous_menus['' + (niveau - 1) + '']'';
+                                    /* ''le_sous_menu1_'' + (niveau - 1); */
+                                }
+                                contenu_menu1+=''        '' + nom_de_la_variable + ''+='' + xx + '';'' + ''\r\n'';
+                            }
+                            /*
+                              c''est une branche qui n''a pas d''enfants
+                            */
+                        }else{
+                            if(v1[''attributs''].hasOwnProperty( ''data-chp_nom_source'' ) && v1[''attributs''][''data-chp_nom_source''].indexOf( ''.js'' ) >= 0){
+                                let la_classe=''yy_b1'';
+                                if(v1[''contenu''].indexOf( ''<svg'' ) >= 0){
+                                    la_classe=''yy_svg1'';
+                                }
+                                let bb='''';
+                                bb+=''<li'';
+                                if(v1[''separateur''] === ''1''){
+                                    bb+='' data-separateur="'' + v1[''separateur''] + ''"'';
+                                }
+                                bb+=''><button id="menu_'' + v1[''id_interne''] + ''"'';
+                                bb+='' data-id_auto="'' + v1[''attributs''][''data-chx_autorisation_menu''] + ''"'';
+                                bb+='' data-id_menu="'' + v1[''attributs''][''data-chi_id_menu''] + ''"'';
+                                bb+='' data-id_source="'' + v1[''attributs''][''data-chi_id_source''] + ''"'';
+                                if(v1[''separateur''] === ''1''){
+                                    bb+='' data-separateur="'' + v1[''separateur''] + ''"'';
+                                }
+                                bb+='' class="'' + la_classe + ''"'';
+                                bb+='' rev_clic1="'';
+                                bb+=''m1(n1('' + v1[''attributs''][''data-chp_nom_source''].replace( ''_c.js'' , '''' ) + '')'';
+                                bb+='',f1('' + v1[''attributs''][''data-chp_methode_menu''];
+                                if(v1[''attributs''][''data-cht_initialisation_menu''] === ''null''){
+                                    bb+=''()'';
+                                }else{
+                                    bb+=''('';
+                                    bb+=v1[''attributs''][''data-cht_initialisation_menu''];
+                                    bb+='')'';
+                                }
+                                bb+=''))'';
+                                bb+=''"'';
+                                bb+='' title="'' + v1[''attributs''][''data-chp_titre_menu''] + ''"'';
+                                bb+=''>'' + v1[''contenu''].replace( ''class="yy_b1"'' , '''' ).replace( ''height:25px;width:25px;'' , '''' ) + ''</button></li>'';
+                                let xx=''`'' + bb.replace( /`/g , ''\\`'' ) + ''`'';
+                                if(xx.substr( 0 , 1 ) === "\r"){
+                                    xx=xx.substr( 1 );
+                                }
+                                if(xx.substr( 0 , 1 ) === "\n"){
+                                    xx=xx.substr( 1 );
+                                }
+                                let nom_de_la_variable=''les_menu1'';
+                                if(niveau >= 1){
+                                    nom_de_la_variable=''les_sous_menus['' + (niveau - 1) + ''];'';
+                                    /* ''le_sous_menu1_'' + (niveau - 1); */
+                                }
+                                if(v1[''attributs''][''data-cht_condition_menu''] === ''''){
+                                    contenu_menu1+='''' + nom_de_la_variable + ''+='' + xx + '';'' + ''\r\n'';
+                                }else{
+                                    /*
+                                      contenu_menu1 += ''/*'' + ''\r\n'';
+                                      contenu_menu1 += ''  b =================='' + ''\r\n'';
+                                      contenu_menu1 += ''* /'' + ''\r\n'';
+                                    */
+                                    let cht_condition_js_menu=v1[''attributs''][''data-cht_condition_js_menu''];
+                                    if(cht_condition_js_menu !== null && cht_condition_js_menu.trim() !== '''' && cht_condition_js_menu !== ''null''){
+                                        if(cht_condition_js_menu.substr( 0 , 1 ) === "\r"){
+                                            cht_condition_js_menu=cht_condition_js_menu.substr( 1 );
+                                        }
+                                        if(cht_condition_js_menu.substr( 0 , 1 ) === "\n"){
+                                            cht_condition_js_menu=cht_condition_js_menu.substr( 1 );
+                                        }
+                                        if(cht_condition_js_menu.slice( -1 ) === ";"){
+                                            cht_condition_js_menu=cht_condition_js_menu.substr( 0 , cht_condition_js_menu.length - 1 );
+                                        }
+                                        /*#
+                                          if(xx.indexOf( ''taches1_c'' ) >= 0){
+                                              this.__ig1.ma_trace1( ''v1='' , v1 );
+                                          }
+                                        */
+                                        contenu_menu1+=''        if('' + cht_condition_js_menu + ''){'' + ''\r\n'';
+                                        /* repere1 */
+                                        contenu_menu1+=''            '' + nom_de_la_variable + ''+='' + xx + '';'' + ''\r\n'';
+                                        contenu_menu1+=''        }'' + ''\r\n'';
+                                    }else{
+                                        contenu_menu1+=''        '' + nom_de_la_variable + ''+='' + xx + '';'' + ''\r\n'';
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }else{
+                    let bb='''';
+                    contenu_menu1+=''        /* ================== */'' + ''\r\n'';
+                    if(niveau >= 1){
+                        contenu_menu1+=''        les_sous_menus.push(\''\'');\r\n'';
+                    }
+                    /* contenu_menu1 += ''le_sous_menu1_'' + niveau + ''=\''\'';'' + ''\r\n''; */
+                    /*
+                      =============================================================================
+                      Appel au récursif
+                      =============================================================================
+                    */
+                    let le_contenu_recursif=this.construit_menu_vjs2( v1[''id_interne''] , le_tableau_du_menu , niveau + 1 , true );
+                    /*
+                      =============================================================================
+                      Appel au récursif
+                      =============================================================================
+                    */
+                    if(le_contenu_recursif.__xst !== __xsu){
+                        return({
+                                "__xst" : __xer ,
+                                "__xme" : (le_contenu_recursif.hasOwnProperty( ''__xme'' ) ? ( le_contenu_recursif.__xma ) : ( '''' )) + ''['' + this.__ig1.nl2() + '']''
+                            });
+                    }
+                    contenu_menu1+=le_contenu_recursif.__xva;
+                    contenu_menu1+=''        /* niveau '' + niveau + '' */'' + ''\r\n'';
+                    let nom_de_la_variable=''les_menu1'';
+                    if(niveau >= 1){
+                        nom_de_la_variable=''les_sous_menus['' + (niveau - 1) + '']'';
+                        /* ''le_sous_menu1_'' + (niveau - 1)+''''; */
+                    }
+                    contenu_menu1+=''        if(les_sous_menus['' + niveau + ''] !== \''\''){'' + ''\r\n'';
+                    contenu_menu1+=''            '' + nom_de_la_variable + ''+=\''<li><div data-separateur="0" data-libelle_noeud_menu1="'' + niveau + ''">'' + v1[''contenu''] + ''</div>\'';'' + ''\r\n'';
+                    bb+=''<ul id="menu_'' + v1[''id_interne''] + ''"'';
+                    bb+='' data-id_menu="'' + v1[''id_interne''] + ''"'';
+                    bb+=''>'';
+                    /* contenu_menu1 += ''    '' + nom_de_la_variable + ''+='' + var_export(bb,true) + '';'' + ''\r\n''; */
+                    /* let xx=''`''+bb.replace(/`/g,''\\`'')+''`''; */
+                    contenu_menu1+=''            '' + nom_de_la_variable + ''+=`'' + bb.replace( /`/g , ''\\`'' ) + ''`;'' + ''\r\n'';
+                    contenu_menu1+=''            '' + nom_de_la_variable + ''+=les_sous_menus['' + niveau + ''];'' + ''\r\n'';
+                    bb='''';
+                    bb+=''</ul>'';
+                    /* contenu_menu1 += ''    '' + nom_de_la_variable + ''+='' + var_export(bb,true) + '';'' + ''\r\n''; */
+                    contenu_menu1+=''            '' + nom_de_la_variable + ''+=`'' + bb.replace( /`/g , ''\\`'' ) + ''`;'' + ''\r\n'';
+                    contenu_menu1+=''            '' + nom_de_la_variable + ''+=\''</li>\'';'' + ''\r\n'';
+                    contenu_menu1+=''        }'' + ''\r\n'';
+                    contenu_menu1+=''        les_sous_menus.pop();\r\n'';
+                }
+            }
+        }
+        if(niveau === 0){
+            /* return(this.__ig1.bug1(''valeur de contenu_menu1 ='',contenu_menu1)) */
+        }
+        return({"__xst" : __xsu ,"__xva" : contenu_menu1});
+    }
+    /*
+      =============================================================================================================
+    */
+    async produire_le_menu( mat , d , __db1 ){
+        let chi_id_acces=this.__ig1.donnees_recues[__xva][''chi_id_acces''];
+        let criteres_1136={
+             /*  */
+            "T0_chi_id_acces" : chi_id_acces
+        };
+        let tt1136=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_acces` , `T0`.`chp_nom_acces` , `T0`.`chx_groupe_acces` , `T0`.`chx_metier_acces` , `T0`.`cht_parametres_acces` , 
+        `T1`.`chp_nom_groupe` , `T2`.`chp_nom_metier` , `T0`.`che_actif_acces`
+         FROM b1.tbl_acces T0
+         LEFT JOIN b1.tbl_groupes T1 ON T1.chi_id_groupe = T0.chx_groupe_acces
+        
+         LEFT JOIN b1.tbl_metiers T2 ON T2.chi_id_metier = T0.chx_metier_acces
+        
+        WHERE `T0`.`chi_id_acces` = :T0_chi_id_acces
+        ;
+        */
+        /*sql_inclure_fin*/ 1136 , criteres_1136 , __db1 );
+        if(tt1136.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1136.__xme});
+        }
+        let le_contenu_du_menu='''';
+        let cht_parametres_acces=tt1136[__xva][0][''T0_cht_parametres_acces''];
+        if(cht_parametres_acces === null){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }else{
+            cht_parametres_acces=JSON.parse( cht_parametres_acces );
+        }
+        let le_tableau_du_menu={};
+        if(cht_parametres_acces.hasOwnProperty( ''le_json_du_menu'' )){
+            if( typeof cht_parametres_acces.le_json_du_menu === ''string''){
+                le_tableau_du_menu=JSON.parse( cht_parametres_acces[''le_json_du_menu''] );
+            }else{
+                le_tableau_du_menu=cht_parametres_acces[''le_json_du_menu''];
+            }
+        }
+        /* this.__ig1.ma_trace1(''le_tableau_du_menu='',le_tableau_du_menu); */
+        let menus2=this.construit_menu_vjs2( 0 , le_tableau_du_menu , 0 );
+        if(menus2.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : menus2.__xme + ''['' + this.__ig1.nl2() + '']''});
+        }
+        let contenu_fichier2='''';
+        contenu_fichier2+=''class v2_menu_pour_acces_'' + chi_id_acces + ''{\r\n'';
+        contenu_fichier2+=''    /*\r\n'';
+        contenu_fichier2+=''      =============================================================================================================\r\n'';
+        contenu_fichier2+=''    */\r\n'';
+        contenu_fichier2+=''    __ig1=null;\r\n'';
+        contenu_fichier2+=''    constructor(__ig1){\r\n'';
+        contenu_fichier2+=''        this.__ig1=__ig1;\r\n'';
+        contenu_fichier2+=''    }\r\n'';
+        contenu_fichier2+=''    /*\r\n'';
+        contenu_fichier2+=''      =============================================================================================================\r\n'';
+        contenu_fichier2+=''    */\r\n'';
+        contenu_fichier2+=''    obtenir_le_html_des_menus( donnees_retournees ){\r\n'';
+        contenu_fichier2+=''        let les_menu1=\''\'';\r\n'';
+        contenu_fichier2+=''        /* contenu initialisé avec une chaine vide pour indice 0 */\r\n'';
+        contenu_fichier2+=''        let les_sous_menus=[\''\''];\r\n'';
+        if(menus2.__xva === ''''){
+        }else{
+            /* this.__ig1.ma_trace1(''menus2='',menus2); */
+            contenu_fichier2+=menus2.__xva + ''\r\n'';
+            contenu_fichier2+='''' + ''\r\n'';
+        }
+        contenu_fichier2+=''        if(les_menu1 !== \''\''){\r\n'';
+        contenu_fichier2+=''            les_menu1=\''<ul data-rev_menu="1" class="vv_nav_centre_defilement" style="display:none;"  id="v2_menu_pour_acces_'' + chi_id_acces + ''">\'' + les_menu1 + \''</ul>\'';\r\n'';
+        contenu_fichier2+=''        }\r\n'';
+        contenu_fichier2+=''        return les_menu1;\r\n'';
+        contenu_fichier2+=''\r\n'';
+        contenu_fichier2+=''    }\r\n'';
+        contenu_fichier2+=''}\r\n'';
+        contenu_fichier2+=''export{v2_menu_pour_acces_'' + chi_id_acces + '' as v2_menu_pour_acces_'' + chi_id_acces + ''};\r\n'';
+        contenu_fichier2+=''\r\n'';
+        let fichier2='''';
+        if(this.__ig1.donnees_retournees._CA_ === 2){
+            fichier2=''../rev_2/__fichiers_generes/__v2_menu_pour_acces_'' + chi_id_acces + ''.js'';
+        }else{
+            fichier2=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__fichiers_generes/__v2_menu_pour_acces_'' + chi_id_acces + ''.js'';
+        }
+        try{
+            await this.__ig1.file_put_contents( fichier2 , contenu_fichier2 );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2( e ) + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async enregister_le_menu_de_l_acces2( mat , d ){
+        if(this.__ig1.donnees_retournees.chi_id_utilisateur === 1){
+            if(this.__ig1.donnees_retournees.chi_id_acces > 2){
+                return({"__xst" : __xer ,"__xme" : ''Le développeur ne peut que modifier son menu ainsi que celui de l\''admin ['' + this.__ig1.nl2() + '']''});
+            }
+        }else if(this.__ig1.donnees_retournees.chi_id_utilisateur === 2){
+            if(!(this.__ig1.donnees_recues[__xva][''chi_id_acces''] > 2 || this.__ig1.donnees_recues[__xva][''chi_id_acces''] === 0)){
+                return({"__xst" : __xer ,"__xme" : ''l\''admin peut modifier les menus >2  ['' + this.__ig1.nl2() + '']''});
+            }
+        }else{
+            return({"__xst" : __xer ,"__xme" : ''seuls l\''administrateur et le développeur peuvent modifier un menu  ['' + this.__ig1.nl2() + '']''});
+        }
+        let le_json=this.__ig1.donnees_recues[__xva][''le_json''];
+        let le_html=this.__ig1.donnees_recues[__xva][''le_html''];
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
+        let criteres_1136={
+             /*  */
+            "T0_chi_id_acces" : this.__ig1.donnees_recues[__xva][''chi_id_acces'']
+        };
+        let tt1136=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_acces` , `T0`.`chp_nom_acces` , `T0`.`chx_groupe_acces` , `T0`.`chx_metier_acces` , `T0`.`cht_parametres_acces` , 
+        `T1`.`chp_nom_groupe` , `T2`.`chp_nom_metier` , `T0`.`che_actif_acces`
+         FROM b1.tbl_acces T0
+         LEFT JOIN b1.tbl_groupes T1 ON T1.chi_id_groupe = T0.chx_groupe_acces
+        
+         LEFT JOIN b1.tbl_metiers T2 ON T2.chi_id_metier = T0.chx_metier_acces
+        
+        WHERE `T0`.`chi_id_acces` = :T0_chi_id_acces
+        ;
+        */
+        /*sql_inclure_fin*/ 1136 , criteres_1136 , __db1 );
+        if(tt1136.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }
+        let nouveau={};
+        if(tt1136[__xva][0][''T0_cht_parametres_acces''] === null){
+            nouveau={
+                 /*  */
+                "le_json_du_menu" : le_json ,
+                "le_html_ul_li_du_menu" : le_html
+            };
+        }else{
+            nouveau=JSON.parse( tt1136[__xva][0][''T0_cht_parametres_acces''] );
+            nouveau[''le_json_du_menu'']=le_json;
+            nouveau[''le_html_ul_li_du_menu'']=le_html;
+        }
+        let criteres_1154={"c_chi_id_acces" : this.__ig1.donnees_recues[__xva][''chi_id_acces''] ,"n_cht_parametres_acces" : JSON.stringify( nouveau )};
+        let tt1154=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        UPDATE b1.tbl_acces SET 
+           `cht_parametres_acces` = :n_cht_parametres_acces
+        WHERE `chi_id_acces` = :c_chi_id_acces ;
+        */
+        /*sql_inclure_fin*/ 1154 , criteres_1154 , __db1 );
+        if(tt1154.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }
+        let obj=await this.produire_le_menu( mat , d , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : obj.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    construit_html_du_menu( les_elements_du_menu_actuel , id_interne_parent ){
+        let t='''';
+        for(let k1 in les_elements_du_menu_actuel){
+            let v1=les_elements_du_menu_actuel[k1];
+            if(v1[''id_interne_parent''] === id_interne_parent){
+                if(!(v1[''attributs''].hasOwnProperty( ''data-liste_des_menus'' ) || v1[''attributs''][''data-liste_des_menus''] === null)){
+                    if(v1[''attributs''].hasOwnProperty( ''data-cht_libelle_menu'' ) && v1[''attributs''][''data-cht_libelle_menu''] !== null){
+                        t+=''<li'';
+                        t+='' data-chi_id_source="'' + v1[''attributs''][''data-chi_id_source''] + ''"'';
+                        t+='' data-chp_nom_source="'' + v1[''attributs''][''data-chp_nom_source''] + ''"'';
+                        t+='' data-chp_methode_menu="'' + v1[''attributs''][''data-chp_methode_menu''] + ''"'';
+                        t+='' data-chi_id_menu="'' + v1[''attributs''][''data-chi_id_menu''] + ''"'';
+                        t+='' data-cht_initialisation_menu="'' + v1[''attributs''][''data-cht_initialisation_menu''] + ''"'';
+                        t+='' data-chp_titre_menu="'' + v1[''attributs''][''data-chp_titre_menu''] + ''"'';
+                        t+='' data-cht_condition_js_menu="'' + v1[''attributs''][''data-cht_condition_js_menu''] + ''"'';
+                        t+='' data-cht_condition_menu="'' + v1[''attributs''][''data-cht_condition_menu''] + ''"'';
+                        t+='' data-chx_autorisation_menu="'' + v1[''attributs''][''data-chx_autorisation_menu''] + ''"'';
+                        t+='' data-separateur="'' + v1[''separateur''] + ''"'';
+                        t+=''>'' + v1[''attributs''][''data-cht_libelle_menu''].replace( ''height:25px;width:25px;'' , '''' );
+                        t+=''</li>'';
+                    }
+                }else{
+                    if(v1[''separateur''] === ''1'' || v1[''separateur''] === 1){
+                        t+=''<li data-liste_des_menus="1" data-separateur="1">'' + v1[''contenu''];
+                    }else{
+                        t+=''<li data-liste_des_menus="1">'' + v1[''contenu''];
+                    }
+                    t+=''<ul>'';
+                    t+=this.construit_html_du_menu( les_elements_du_menu_actuel , v1[''id_interne''] );
+                    t+=''</ul>'';
+                    t+=''</li>'';
+                }
+            }
+        }
+        return t;
+    }
+    /*
+      =============================================================================================================
+    */
+    async recuperer_les_menus_d_un_acces( mat , d ){
+        let chi_id_acces=-1;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_acces''
+                   && mat[i][2] === ''f''
+                   && mat[i][8] === 1
+                   && mat[i + 1][2] === ''c''
+                   && mat[i + 1][4] === 0
+            ){
+                chi_id_acces=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(chi_id_acces === -1){
+            return({"__xst" : __xer ,"__xme" : '' ['' + this.__ig1.nl2() + '']''});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
+        let liste_des_menus=[];
+        if(chi_id_acces === 0){
+            /*
+              pour les utilisateurs anonymes, tbl_autorisation.chx_acces_autorisation === null
+              SELECT 
+              `T0`.`cht_libelle_menu` , `T0`.`chp_titre_menu` , `T0`.`chp_methode_menu` , `T0`.`chi_id_menu` , `T0`.`cht_initialisation_menu` , 
+              `T1`.`chx_source_autorisation` , `T2`.`chp_nom_source` , `T0`.`cht_condition_menu` , `T0`.`cht_condition_js_menu` , `T0`.`chx_autorisation_menu`
+              FROM b1.tbl_menus T0
+              LEFT JOIN b1.tbl_autorisations T1 ON T1.chi_id_autorisation = T0.chx_autorisation_menu
+              
+              LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T1.chx_source_autorisation
+              
+              WHERE (`T1`.`chx_acces_autorisation` = 0);              
+              
+            */
+            let criteres_1164={};
+            let tt1164=await this.__ig1.sql_iij(
+            /*sql_inclure_deb*/ /*#
+            SELECT 
+            `T0`.`cht_libelle_menu` , `T0`.`chp_titre_menu` , `T0`.`chp_methode_menu` , `T0`.`chi_id_menu` , `T0`.`cht_initialisation_menu` , 
+            `T1`.`chx_source_autorisation` , `T2`.`chp_nom_source` , `T0`.`cht_condition_menu` , `T0`.`cht_condition_js_menu` , `T0`.`chx_autorisation_menu` , 
+            `T2`.`cht_condition_js_source` , `T2`.`cht_notification_ko_source` , `T0`.`cht_condition_js_menu`
+             FROM b1.tbl_menus T0
+             LEFT JOIN b1.tbl_autorisations T1 ON T1.chi_id_autorisation = T0.chx_autorisation_menu
+            
+             LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T1.chx_source_autorisation
+            
+            WHERE (`T1`.`chx_acces_autorisation` = 0)
+            ;
+            */
+            /*sql_inclure_fin*/ 1164 , criteres_1164 , __db1 );
+            /* this.__ig1.ma_trace1( "tt1164=" , tt1164 ); */
+            for(let k1 in tt1164[__xva]){
+                let v1=tt1164[__xva][k1];
+                liste_des_menus.push( {
+                        "chi_id_source" : v1[''T1_chx_source_autorisation''] ,
+                        "cht_libelle_menu" : v1[''T0_cht_libelle_menu''] ,
+                        "chp_titre_menu" : v1[''T0_chp_titre_menu''] ,
+                        "chp_methode_menu" : v1[''T0_chp_methode_menu''] ,
+                        "chp_nom_source" : v1[''T2_chp_nom_source''] ,
+                        "chi_id_menu" : v1[''T0_chi_id_menu''] ,
+                        "cht_initialisation_menu" : v1[''T0_cht_initialisation_menu''] ,
+                        "cht_condition_menu" : v1[''T0_cht_condition_menu''] ,
+                        "cht_condition_js_menu" : v1[''T0_cht_condition_js_menu''] ,
+                        "chx_autorisation_menu" : v1[''T0_chx_autorisation_menu'']
+                    } );
+            }
+            /* this.__ig1.ma_trace1("liste_des_menus=",liste_des_menus); */
+        }else{
+            let criteres_1153={
+                 /*  */
+                "T2_chi_id_acces" : chi_id_acces
+            };
+            let tt1153=await this.__ig1.sql_iij(
+            /*sql_inclure_deb*/ /*#
+            SELECT 
+            `T1`.`chx_source_autorisation` , `T0`.`chp_titre_menu` , `T0`.`chp_methode_menu` , `T3`.`chp_nom_source` , `T0`.`cht_libelle_menu` , 
+            `T0`.`cht_initialisation_menu` , `T0`.`chi_id_menu` , `T0`.`cht_condition_menu` , `T0`.`cht_condition_js_menu` , `T0`.`chx_autorisation_menu` , 
+            `T3`.`cht_condition_js_source`
+             FROM b1.tbl_menus T0 , 
+                  b1.tbl_autorisations T1
+             LEFT JOIN b1.tbl_acces T2 ON T2.chi_id_acces = T1.chx_acces_autorisation
+            
+             LEFT JOIN b1.tbl_sources T3 ON T3.chi_id_source = T1.chx_source_autorisation
+            
+            WHERE (   `T2`.`chi_id_acces` = :T2_chi_id_acces
+               AND T1.chi_id_autorisation = T0.chx_autorisation_menu)
+            ;
+            */
+            /*sql_inclure_fin*/ 1153 , criteres_1153 , __db1 );
+            /* this.__ig1.ma_trace1( "tt1153=" , tt1153 ); */
+            if(tt1153.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+            }
+            /* this.__ig1.ma_trace1(''tt1153[__xva]='',tt1153[__xva]); */
+            for(let k1 in tt1153[__xva]){
+                let v1=tt1153[__xva][k1];
+                liste_des_menus.push( {
+                        "chi_id_source" : v1[''T1_chx_source_autorisation''] ,
+                        "cht_libelle_menu" : v1[''T0_cht_libelle_menu''] ,
+                        "chp_titre_menu" : v1[''T0_chp_titre_menu''] ,
+                        "chp_methode_menu" : v1[''T0_chp_methode_menu''] ,
+                        "chp_nom_source" : v1[''T3_chp_nom_source''] ,
+                        "chi_id_menu" : v1[''T0_chi_id_menu''] ,
+                        "cht_initialisation_menu" : v1[''T0_cht_initialisation_menu''] ,
+                        "cht_condition_menu" : v1[''T0_cht_condition_menu''] ,
+                        "cht_condition_js_menu" : v1[''T0_cht_condition_js_menu''] ,
+                        "chx_autorisation_menu" : v1[''T0_chx_autorisation_menu'']
+                    } );
+            }
+        }
+        let criteres_1136={
+             /*  */
+            "T0_chi_id_acces" : chi_id_acces
+        };
+        let tt1136=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_acces` , `T0`.`chp_nom_acces` , `T0`.`chx_groupe_acces` , `T0`.`chx_metier_acces` , `T0`.`cht_parametres_acces` , 
+        `T1`.`chp_nom_groupe` , `T2`.`chp_nom_metier` , `T0`.`che_actif_acces`
+         FROM b1.tbl_acces T0
+         LEFT JOIN b1.tbl_groupes T1 ON T1.chi_id_groupe = T0.chx_groupe_acces
+        
+         LEFT JOIN b1.tbl_metiers T2 ON T2.chi_id_metier = T0.chx_metier_acces
+        
+        WHERE `T0`.`chi_id_acces` = :T0_chi_id_acces
+        ;
+        */
+        /*sql_inclure_fin*/ 1136 , criteres_1136 , __db1 );
+        /* this.__ig1.ma_trace1("tt1136=",tt1136); */
+        if(tt1136.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }
+        let les_elements_du_menu_actuel=[];
+        let cht_parametres_acces=[];
+        if(tt1136[__xva][0][''T0_cht_parametres_acces''] === null){
+            cht_parametres_acces=[];
+        }else{
+            let nouveau=JSON.parse( tt1136[__xva][0][''T0_cht_parametres_acces''] );
+            if(nouveau.hasOwnProperty( ''le_html_ul_li_du_menu'' )){
+                cht_parametres_acces=nouveau[''le_html_ul_li_du_menu''];
+            }else{
+                cht_parametres_acces=[];
+            }
+            if(nouveau.hasOwnProperty( ''le_json_du_menu'' )){
+                if( typeof nouveau[''le_json_du_menu''] === ''string''){
+                    les_elements_du_menu_actuel=JSON.parse( nouveau[''le_json_du_menu''] );
+                }else{
+                    les_elements_du_menu_actuel=nouveau[''le_json_du_menu''];
+                }
+                /* this.__ig1.ma_trace1("les_elements_du_menu_actuel=",les_elements_du_menu_actuel); */
+            }else{
+                les_elements_du_menu_actuel=[];
+            }
+        }
+        /* this.__ig1.ma_trace1(''les_elements_du_menu_actuel='',les_elements_du_menu_actuel); */
+        /* this.__ig1.ma_trace1(''liste_des_menus'',liste_des_menus); */
+        /* 1°] on vérifie que les_elements_du_menu_actuel ne contient que des éléments de liste_des_menus */
+        for(let k1 in les_elements_du_menu_actuel){
+            let v1=les_elements_du_menu_actuel[k1];
+            if(!v1[''attributs''].hasOwnProperty( ''data-liste_des_menus'' )){
+                /* si ce n''est pas un dossier */
+                let trouve=false;
+                for(let k2 in liste_des_menus){
+                    let v2=liste_des_menus[k2];
+                    /* this.__ig1.ma_trace1(''v2='',v2); */
+                    if(v1[''attributs''][''data-chi_id_menu''] == v2[''chi_id_menu'']){
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-cht_libelle_menu'']=v2[''cht_libelle_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-chp_titre_menu'']=v2[''chp_titre_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-cht_initialisation_menu'']=v2[''cht_initialisation_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-chp_methode_menu'']=v2[''chp_methode_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-chp_nom_source'']=v2[''chp_nom_source''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-chi_id_source'']=v2[''chi_id_source''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-cht_condition_js_menu'']=v2[''cht_condition_js_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-cht_condition_menu'']=v2[''cht_condition_menu''];
+                        les_elements_du_menu_actuel[k1][''attributs''][''data-chx_autorisation_menu'']=v2[''chx_autorisation_menu''];
+                        trouve=true;
+                        break;
+                    }
+                }
+                if(trouve === false){
+                    /* bizarre */
+                    debugger;
+                }
+            }
+        }
+        /*
+        */
+        for(let k1 in liste_des_menus){
+            let v1=liste_des_menus[k1];
+            let trouve=false;
+            for(let k2 in les_elements_du_menu_actuel){
+                let v2=les_elements_du_menu_actuel[k2];
+                if(v2[''attributs''].hasOwnProperty( ''data-chi_id_menu'' ) && v2[''attributs''][''data-chi_id_menu''] == v1[''chi_id_menu'']){
+                    trouve=true;
+                    break;
+                }
+            }
+            if(trouve === false){
+                let id_interne=les_elements_du_menu_actuel.length;
+                les_elements_du_menu_actuel.push( {
+                        "id_interne" : id_interne ,
+                        "id_interne_parent" : 0 ,
+                        "replie" : 0 ,
+                        "contient_des_enfants" : 0 ,
+                        "contenu" : v1[''cht_libelle_menu''] ,
+                        "separateur" : 0 ,
+                        "attributs" : {
+                            "data-chi_id_source" : v1[''chi_id_source''] ,
+                            "data-chp_nom_source" : v1[''chp_nom_source''] ,
+                            "data-chp_methode_menu" : v1[''chp_methode_menu''] ,
+                            "data-chi_id_menu" : v1[''chi_id_menu''] ,
+                            "data-cht_initialisation_menu" : v1[''cht_initialisation_menu''] ,
+                            "data-chp_titre_menu" : v1[''chp_titre_menu''] ,
+                            "data-cht_libelle_menu" : v1[''cht_libelle_menu''] ,
+                            "data-cht_condition_menu" : v1[''cht_condition_menu''] ,
+                            "data-cht_condition_js_menu" : v1[''cht_condition_js_menu''] ,
+                            "data-chx_autorisation_menu" : v1[''chx_autorisation_menu'']
+                        }
+                    } );
+            }
+        }
+        /* this.__ig1.ma_trace1(''les_elements_du_menu_actuel='',les_elements_du_menu_actuel); */
+        let le_nouveau_html=this.construit_html_du_menu( les_elements_du_menu_actuel , 0 );
+        /* this.__ig1.ma_trace1(''le_nouveau_html=''+le_nouveau_html); */
+        /* this.__ig1.ma_trace1(''le_nouveau_html='',le_nouveau_html); */
+        this.__ig1.donnees_retournees[__xva][''liste_des_menus'']=liste_des_menus;
+        this.__ig1.donnees_retournees[__xva][''cht_parametres_acces'']=cht_parametres_acces;
+        this.__ig1.donnees_retournees[__xva][''le_nouveau_html'']=le_nouveau_html;
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async actions_et_tests_avant_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        if(this.__ig1.donnees_retournees._CA_ > 2
+               && this.__ig1.donnees_retournees.chi_id_utilisateur > 1
+               && __xva_avant[''T0_chi_id_acces''] <= 2
+        ){
+            return({"__xst" : __xer ,"__xme" : '' vous ne pouvez pas modifier l\''accès ('' + __xva_avant[''T0_chi_id_acces''] + '')''});
+        }
+        if(fo1[''chi_id_acces''] === 2){
+            if(fo1[''che_actif_acces''] === 0){
+                return({"__xst" : __xer ,"__xme" : ''l\''accès admin doit toujours être actif''});
+            }
+            if(fo1[''chx_groupe_acces''] !== 2){
+                return({"__xst" : __xer ,"__xme" : ''l\''accès admin doit toujours être sur le groupe admin(2)''});
+            }
+            if(fo1[''chx_metier_acces''] !== 2){
+                return({"__xst" : __xer ,"__xme" : ''l\''accès admin doit toujours être sur le métier admin(2)''});
+            }
+        }
+        if(fo1[''chi_id_acces''] === 1){
+            if(fo1[''chx_groupe_acces''] !== 1){
+                return({"__xst" : __xer ,"__xme" : ''l\''accès dev doit toujours être sur le groupe dev(1)''});
+            }
+            if(fo1[''chx_metier_acces''] !== 1){
+                return({"__xst" : __xer ,"__xme" : ''l\''accès dev doit toujours être sur le métier dev(1)''});
+            }
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        }
+        this.__ig1.donnees_recues.__xva.__complements_sous_liste[''acces_pas_dans'']=''(-1)'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva.__complements_sous_liste[''acces_pas_dans'']=''(1,2)'';
+        }
+        return(await this.filtre1( mat , d ));
+    }
+}','0',NULL,'les accès','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1045','taches1_c.js','definition_de_classe(
+   nom_classe(taches1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(f1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            bascule(
+               quand(mat[d][1]),
+               est(valeur(''réordonner1''),faire()),
+               est(valeur(''ajouter_01_a_la_tache''),faire()),
+               est(valeur(''retrancher_01''),faire()),
+               est(
+                  valeur(''priorite_a''),
+                  faire(
+                     appelf(
+                        element(this),
+                        nomf(aller_a_la_page),
+                        p(null),
+                        p(null),
+                        p(''__num_page''),
+                        p(''__num_page'')
+                     ),
+                     break()
+                  )
+               ),
+               est(
+                  valeurNonPrevue(),
+                  faire(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat(''dans l\''interface client "'',mat[d][1],''" n\''est pas traitée ou bien comporte une erreur'')))
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
+         contenu(
+            affecte(this.__ig1,__ig1),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
+               faire(
+                  affecte(this.filtres[i],obj()),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
+                     faire(
+                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               aa,
+               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi,''_liste1'')))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(aa,null)),
+                  alors(
+                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.liste1)),
+                        faire(affecte(this.filtres.liste1[i],??(jso[i],this.tableau_des_filtres.liste1[i].défaut)))
+                     )
+                  )
+               )
+            ),
+            affectop(
+               ''+='',
+               this.vv_ecran_liste_boutons_avant,
+               concat(
+                  ''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('',
+                  this.moi,
+                  ''),f1(page_creer1()))" title="création'',
+                  this.DUN_DUNE_ELEMENT_GERE,
+                  ''" >'',
+                  this.__ig1.les_svg.nouveau_document,
+                  ''</button>''
+               )
+            ),
+            affectop(
+               ''+='',
+               this.vv_ecran_liste_boutons_avant,
+               concat(
+                  ''<button class="yy_svg1 yy__xdv" data-indicateur_graphique2="réordonner" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(réordonner1())))" title="réordonner" >'',
+                  this.__ig1.les_svg.reordonner,
+                  ''</button>''
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     ou(
+                        egalstricte(le_colis1,null),
+                        non(appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''liste1'')))
+                     )
+                  ),
+                  alors(
+                     choix(
+                        si(
+                           condition(appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''__nbEnregs''))),
+                           alors()
+                        ),
+                        sinon(
+                           alors(
+                              appelf(
+                                 element(this.__ig1),
+                                 nomf(ajoute_message),
+                                 p(
+                                    obj(("__xst",__xer),("__xme",concat(''il manque les données pour la liste de '',this.moi)))
+                                 )
+                              ),
+                              appelf(element(this.__ig1),nomf(affiche_les_messages),p()),
+                              retourner(obj(("__xst",__xsu)))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(o1,''''),
+            declare_variable(initialisation_fait,false),
+            declare_variable(a,appelf(element(document),nomf(getElementById),p(''vv_titre_de_la_page''))),
+            choix(
+               si(
+                  condition(egalstricte(a,null)),
+                  alors(appelf(element(this.__ig1),nomf(initialisation_des_zones),p(this.moi),p(''chi_id_tache'')),affecte(initialisation_fait,true))
+               )
+            ),
+            affecte(a,appelf(element(document),nomf(getElementById),p(''vv_titre_de_la_page''))),
+            choix(
+               si(
+                  condition(
+                     et(
+                        egalstricte(a.innerHTML,this.LISTE_DES_ELEMENTS_GERES),
+                        egalstricte(appelf(element(a),nomf(getAttribute),p(''data-contexte'')),this.moi)
+                     )
+                  ),
+                  alors()
+               ),
+               sinon(
+                  alors(
+                     choix(
+                        si(
+                           condition(egalstricte(initialisation_fait,false)),
+                           alors(
+                              appelf(element(this.__ig1),nomf(initialisation_des_zones),p(this.moi),p(''chi_id_tache'')),
+                              affecte(a,appelf(element(document),nomf(getElementById),p(''vv_titre_de_la_page'')))
+                           )
+                        )
+                     ),
+                     affecte(a.innerHTML,this.LISTE_DES_ELEMENTS_GERES),
+                     appelf(element(this.__ig1),nomf(afficher_les_zones),p(''vv_ecran_liste''))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance1,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance1=",this.__ig1.temps_performance1)),p(moins(this.__ig1.temps_performance1,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            appelf(
+               element(this),
+               nomf(zones_filtres1),
+               p(mat),
+               p(d),
+               p(le_colis1)
+            ),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance2,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance2=",this.__ig1.temps_performance2)),p(moins(this.__ig1.temps_performance2,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            appelf(
+               element(this.__ig1),
+               nomf(vv_ecran_liste_zones_navigation1),
+               p(le_colis1),
+               p(this.vv_ecran_liste_boutons_avant),
+               p(''liste1'')
+            ),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance3,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance3=",this.__ig1.temps_performance3)),p(moins(this.__ig1.temps_performance3,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            declare_variable(tt,appelf(element(this),nomf(zones_liste1),p(le_colis1))),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance6,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance6=",this.__ig1.temps_performance6)),p(moins(this.__ig1.temps_performance6,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            appelf(element(this.__ig1),nomf(maj_htm2),p(''vv_ecran_liste_zone_contenu''),p(tt)),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance7,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance7=",this.__ig1.temps_performance7)),p(moins(this.__ig1.temps_performance7,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            appelf(element(this.__ig1),nomf(maj_hash),p(mat),p(0)),
+            appelf(element(this.__ig1),nomf(maj_title_htm1),p(this.LISTE_DES_ELEMENTS_GERES)),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance8,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance8=",this.__ig1.temps_performance8)),p(moins(this.__ig1.temps_performance8,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            affectop(''+='',lst,''<div class="yy_act1">''),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(page_confirmation_supprimer1(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  '')))))">'',
+                  this.__ig1.les_svg.poubelle,
+                  ''</button>''
+               )
+            ),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(page_modification1(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  '')))))">'',
+                  this.__ig1.les_svg.editer,
+                  ''</button>''
+               )
+            ),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(priorite_a(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  ''),valeur(99)))))"  title="99">99</button>''
+               )
+            ),
+            affectop(''+='',lst,''<button class="yy_b1 yy__1" rev_clic1="''),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(priorite_a(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  ''),valeur(0)))))''
+               )
+            ),
+            affectop(''+='',lst,''" title="0">00</button>''),
+            affectop(''+='',lst,''<button class="yy_b1 yy__4" rev_clic1="''),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(ajouter_01_a_la_tache(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  '')))))''
+               )
+            ),
+            affectop(''+='',lst,''" title="+1">+1</button>''),
+            affectop(''+='',lst,''<button class="yy_b1 yy__4" rev_clic1="''),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(retrancher_01(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  '')))))''
+               )
+            ),
+            affectop(''+='',lst,''"  title="-1">-1</button>''),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(page_duplication1(chi_id_tache('',
+                  tup.T0_chi_id_tache,
+                  '')))))">'',
+                  this.__ig1.les_svg.dupliquer,
+                  ''</button>''
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(zones_liste1),argument(le_colis1)),
+         contenu(
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance4,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance4=",this.__ig1.temps_performance4)),p(moins(this.__ig1.temps_performance4,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            declare_variable(o1,''''),
+            choix(
+               si(
+                  condition(
+                     et(diffstricte(le_colis1,null),appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''liste1'')))
+                  ),
+                  alors(
+                     declare_variable(lst,''''),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),le_colis1.__xva.liste1.__xva)),
+                        faire(
+                           declare_variable(tup,le_colis1.__xva.liste1.__xva[i]),
+                           affectop(''+='',lst,''<tr>''),
+                           #(
+                             ===============================================================
+                           ),
+                           affectop(''+='',lst,''<td>''),
+                           affectop(''+='',lst,appelf(element(this),nomf(liste_des_boutons_action1),p(tup),p(le_colis1))),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                             ===============================================================
+                           ),
+                           affectop(''+='',lst,''<td style="text-align:center;">''),
+                           #( cas 9.1.0 ),
+                           affectop(
+                              ''+='',
+                              lst,
+                              concat(
+                                 ''<span data-chi_id_tache="'',
+                                 appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chi_id_tache)),
+                                 ''">'',
+                                 appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chi_id_tache)),
+                                 ''</span>''
+                              )
+                           ),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                             ===============================================================
+                           ),
+                           #(
+                             ===============================================================
+                             combinaison priorite texte
+                           ),
+                           affectop(''+='',lst,''<td style="text-align: left; overflow-wrap: break-word;">''),
+                           #( cas 9.0.1 ),
+                           affectop(
+                              ''+='',
+                              lst,
+                              concat(''<span class="yy__1" style="display:inline-block;min-width:1.8em;text-align:center;">'',appelf(element(this.__ig1),nomf(fi2),p(tup.T0_che_priorite_tache)),''</span>'')
+                           ),
+                           affectop(
+                              ''+='',
+                              lst,
+                              concat(
+                                 ''<span class="" style="">'',
+                                 appelf(
+                                    element(appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_texte_tache))),
+                                    nomf(substr),
+                                    p(0),
+                                    p(200)
+                                 ),
+                                 ''</span>''
+                              )
+                           ),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                             ===============================================================
+                           ),
+                           affectop(''+='',lst,''</tr>'')
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(lst,'''')),
+                           alors(
+                              affectop(''+='',o1,''<div class="yy_conteneur_table">''),
+                              affectop(''+='',o1,''<table>''),
+                              affectop(''+='',o1,''<tr>''),
+                              affectop(''+='',o1,''<th>action</th>''),
+                              affectop(
+                                 ''+='',
+                                 o1,
+                                 #( chi_id_tache ),
+                                 ''<th>id</th>''
+                              ),
+                              affectop(
+                                 ''+='',
+                                 o1,
+                                 #( combinaison ),
+                                 ''<th>priorite texte</th>''
+                              ),
+                              affectop(''+='',o1,''</tr>''),
+                              affectop(''+='',o1,lst),
+                              affectop(''+='',o1,''</table>''),
+                              affectop(''+='',o1,''</div>'')
+                           )
+                        ),
+                        sinon(
+                           alors(
+                              affectop(''+='',o1,appelf(element(this.__ig1),nomf(la_liste_est_vide),p()))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.__deverminage,2)),
+                  alors(
+                     affecte(this.__ig1.temps_performance5,appelf(element(performance),nomf(now),p())),
+                     appelf(element(console),nomf(log),p(concat("this.__ig1.temps_performance5=",this.__ig1.temps_performance5)),p(moins(this.__ig1.temps_performance5,this.__ig1.temps_performance0)))
+                  )
+               )
+            ),
+            retourner(o1)
+         )
+      )
+   )
+)','class taches1{
+    /*
+      =============================================================================================================
+    */
+    f1( mat , d , le_colis1=null ){
+        switch (mat[d][1]){
+            case ''réordonner1'' : 
+            case ''ajouter_01_a_la_tache'' : 
+            case ''retrancher_01'' : 
+            case ''priorite_a'' : this.aller_a_la_page( null , null , ''__num_page'' , ''__num_page'' );
+                break;
+            default:
+                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
+                
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    constructor( mat , d , __ig1 ){
+        this.__ig1=__ig1;
+        for(let i in this.tableau_des_filtres){
+            this.filtres[i]={};
+            for(let j in this.tableau_des_filtres[i]){
+                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
+            }
+        }
+        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi + ''_liste1'' );
+        if(aa !== null){
+            let jso=JSON.parse( aa );
+            for(let i in this.tableau_des_filtres.liste1){
+                this.filtres.liste1[i]=jso[i]??this.tableau_des_filtres.liste1[i].défaut;
+            }
+        }
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_svg1 yy__xif" rev_clic1="m1(n1('' + this.moi + ''),f1(page_creer1()))" title="création'' + this.DUN_DUNE_ELEMENT_GERE + ''" >'' + this.__ig1.les_svg.nouveau_document + ''</button>'';
+        this.vv_ecran_liste_boutons_avant+=''<button class="yy_svg1 yy__xdv" data-indicateur_graphique2="réordonner" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(réordonner1())))" title="réordonner" >'' + this.__ig1.les_svg.reordonner + ''</button>'';
+    }
+    /*
+      =============================================================================================================
+    */
+    liste1( mat , d , le_colis1=null ){
+        if(le_colis1 === null || !le_colis1.__xva.hasOwnProperty( ''liste1'' )){
+            if(le_colis1.__xva.hasOwnProperty( ''__nbEnregs'' )){
+            }else{
+                this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : ''il manque les données pour la liste de '' + this.moi} );
+                this.__ig1.affiche_les_messages();
+                return({"__xst" : __xsu});
+            }
+        }
+        let o1='''';
+        let initialisation_fait=false;
+        let a=document.getElementById( ''vv_titre_de_la_page'' );
+        if(a === null){
+            this.__ig1.initialisation_des_zones( this.moi , ''chi_id_tache'' );
+            initialisation_fait=true;
+        }
+        a=document.getElementById( ''vv_titre_de_la_page'' );
+        if(a.innerHTML === this.LISTE_DES_ELEMENTS_GERES && a.getAttribute( ''data-contexte'' ) === this.moi){
+        }else{
+            if(initialisation_fait === false){
+                this.__ig1.initialisation_des_zones( this.moi , ''chi_id_tache'' );
+                a=document.getElementById( ''vv_titre_de_la_page'' );
+            }
+            a.innerHTML=this.LISTE_DES_ELEMENTS_GERES;
+            this.__ig1.afficher_les_zones( ''vv_ecran_liste'' );
+        }
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance1=performance.now();
+            console.log( "this.__ig1.temps_performance1=" + this.__ig1.temps_performance1 , this.__ig1.temps_performance1 - this.__ig1.temps_performance0 );
+        }
+        this.zones_filtres1( mat , d , le_colis1 );
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance2=performance.now();
+            console.log( "this.__ig1.temps_performance2=" + this.__ig1.temps_performance2 , this.__ig1.temps_performance2 - this.__ig1.temps_performance0 );
+        }
+        this.__ig1.vv_ecran_liste_zones_navigation1( le_colis1 , this.vv_ecran_liste_boutons_avant , ''liste1'' );
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance3=performance.now();
+            console.log( "this.__ig1.temps_performance3=" + this.__ig1.temps_performance3 , this.__ig1.temps_performance3 - this.__ig1.temps_performance0 );
+        }
+        let tt=this.zones_liste1( le_colis1 );
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance6=performance.now();
+            console.log( "this.__ig1.temps_performance6=" + this.__ig1.temps_performance6 , this.__ig1.temps_performance6 - this.__ig1.temps_performance0 );
+        }
+        this.__ig1.maj_htm2( ''vv_ecran_liste_zone_contenu'' , tt );
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance7=performance.now();
+            console.log( "this.__ig1.temps_performance7=" + this.__ig1.temps_performance7 , this.__ig1.temps_performance7 - this.__ig1.temps_performance0 );
+        }
+        this.__ig1.maj_hash( mat , 0 );
+        this.__ig1.maj_title_htm1( this.LISTE_DES_ELEMENTS_GERES );
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance8=performance.now();
+            console.log( "this.__ig1.temps_performance8=" + this.__ig1.temps_performance8 , this.__ig1.temps_performance8 - this.__ig1.temps_performance0 );
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        lst+=''<div class="yy_act1">'';
+        lst+=''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_tache('' + tup.T0_chi_id_tache + '')))))">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_tache('' + tup.T0_chi_id_tache + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+        lst+=''<button class="yy_b1 yy__1" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(priorite_a(chi_id_tache('' + tup.T0_chi_id_tache + ''),valeur(99)))))"  title="99">99</button>'';
+        lst+=''<button class="yy_b1 yy__1" rev_clic1="'';
+        lst+=''pm1(m1(n1('' + this.moi + ''),f1(priorite_a(chi_id_tache('' + tup.T0_chi_id_tache + ''),valeur(0)))))'';
+        lst+=''" title="0">00</button>'';
+        lst+=''<button class="yy_b1 yy__4" rev_clic1="'';
+        lst+=''pm1(m1(n1('' + this.moi + ''),f1(ajouter_01_a_la_tache(chi_id_tache('' + tup.T0_chi_id_tache + '')))))'';
+        lst+=''" title="+1">+1</button>'';
+        lst+=''<button class="yy_b1 yy__4" rev_clic1="'';
+        lst+=''pm1(m1(n1('' + this.moi + ''),f1(retrancher_01(chi_id_tache('' + tup.T0_chi_id_tache + '')))))'';
+        lst+=''"  title="-1">-1</button>'';
+        lst+=''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_duplication1(chi_id_tache('' + tup.T0_chi_id_tache + '')))))">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        lst+=''</div>'';
+        return lst;
+    }
+    /*
+      =============================================================================================================
+    */
+    zones_liste1( le_colis1 ){
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance4=performance.now();
+            console.log( "this.__ig1.temps_performance4=" + this.__ig1.temps_performance4 , this.__ig1.temps_performance4 - this.__ig1.temps_performance0 );
+        }
+        let o1='''';
+        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''liste1'' )){
+            let lst='''';
+            for(let i in le_colis1.__xva.liste1.__xva){
+                let tup=le_colis1.__xva.liste1.__xva[i];
+                lst+=''<tr>'';
+                /*
+                  =====================================================================================
+                */
+                lst+=''<td>'';
+                lst+=this.liste_des_boutons_action1( tup , le_colis1 );
+                lst+=''</td>'';
+                /*
+                  =====================================================================================
+                */
+                lst+=''<td style="text-align:center;">'';
+                /* cas 9.1.0 */
+                lst+=''<span data-chi_id_tache="'' + this.__ig1.fi2( tup.T0_chi_id_tache ) + ''">'' + this.__ig1.fi2( tup.T0_chi_id_tache ) + ''</span>'';
+                lst+=''</td>'';
+                /*
+                  =====================================================================================
+                */
+                /*
+                  =====================================================================================
+                  combinaison priorite texte
+                */
+                lst+=''<td style="text-align: left; overflow-wrap: break-word;">'';
+                /* cas 9.0.1 */
+                lst+=''<span class="yy__1" style="display:inline-block;min-width:1.8em;text-align:center;">'' + this.__ig1.fi2( tup.T0_che_priorite_tache ) + ''</span>'';
+                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T0_chp_texte_tache ).substr( 0 , 200 ) + ''</span>'';
+                lst+=''</td>'';
+                /*
+                  =====================================================================================
+                */
+                lst+=''</tr>'';
+            }
+            if(lst !== ''''){
+                o1+=''<div class="yy_conteneur_table">'';
+                o1+=''<table>'';
+                o1+=''<tr>'';
+                o1+=''<th>action</th>'';
+                o1+=/* chi_id_tache */''<th>id</th>'';
+                o1+=/* combinaison */''<th>priorite texte</th>'';
+                o1+=''</tr>'';
+                o1+=lst;
+                o1+=''</table>'';
+                o1+=''</div>'';
+            }else{
+                o1+=this.__ig1.la_liste_est_vide();
+            }
+        }
+        if(this.__ig1.__deverminage === 2){
+            this.__ig1.temps_performance5=performance.now();
+            console.log( "this.__ig1.temps_performance5=" + this.__ig1.temps_performance5 , this.__ig1.temps_performance5 - this.__ig1.temps_performance0 );
+        }
+        return o1;
+    }
+}','0',NULL,'mes tâches','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1046','taches1_s.js','definition_de_classe(
+   nom_classe(taches1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(retrancher_01),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_tache,''''),
+            declare_constante(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_tache''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_tache,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        et(appelf(element(this.__ig1),nomf(est_entier_positif),p(chi_id_tache)),sup(chi_id_tache,0))
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''chi_id_tache='',
+                                 chi_id_tache,
+                                 ''['',
+                                 appelf(element(this.__ig1),nomf(nl2),p()),
+                                 '']''
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_variable(criteres_select_1112,obj(("T0_chi_id_tache",chi_id_tache))),
+            declare_variable(
+               tt1112,
+               await(appelf(element(this),nomf(recup_chi_id_tache),p(criteres_select_1112),p(__db1)))
+            ),
+            choix(
+               si(
+                  condition(ou(diffstricte(tt1112.__xst,__xsu),diffstricte(tt1112.__xva.length,1))),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1112.__xme)))
+                  )
+               )
+            ),
+            declare_variable(
+               tt1158,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1158),
+                     p(obj(("c_chi_id_tache",chi_id_tache),("c_chx_utilisateur_tache",this.__ig1.donnees_retournees.chi_id_utilisateur))),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1158.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1158.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ajouter_01_a_la_tache),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_tache,''''),
+            declare_constante(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_tache''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_tache,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        et(appelf(element(this.__ig1),nomf(est_entier_positif),p(chi_id_tache)),sup(chi_id_tache,0))
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''chi_id_tache='',
+                                 chi_id_tache,
+                                 ''['',
+                                 appelf(element(this.__ig1),nomf(nl2),p()),
+                                 '']''
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_variable(criteres_select_1112,obj(("T0_chi_id_tache",chi_id_tache))),
+            declare_variable(
+               tt1112,
+               await(appelf(element(this),nomf(recup_chi_id_tache),p(criteres_select_1112),p(__db1)))
+            ),
+            choix(
+               si(
+                  condition(ou(diffstricte(tt1112.__xst,__xsu),diffstricte(tt1112.__xva.length,1))),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1112.__xme)))
+                  )
+               )
+            ),
+            declare_variable(
+               tt1159,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1159),
+                     p(obj(("c_chi_id_tache",chi_id_tache))),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1159.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1159.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(priorite_a),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(valeur,0),
+            declare_variable(chi_id_tache,0),
+            declare_constante(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_tache''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_tache,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     ),
+                     sinonsi(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''valeur''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              valeur,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        et(appelf(element(this.__ig1),nomf(est_entier_positif),p(valeur)),supeg(valeur,0))
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''valeur='',
+                                 valeur,
+                                 ''['',
+                                 appelf(element(this.__ig1),nomf(nl2),p()),
+                                 '']''
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        et(appelf(element(this.__ig1),nomf(est_entier_positif),p(chi_id_tache)),sup(chi_id_tache,0))
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''chi_id_tache='',
+                                 chi_id_tache,
+                                 ''['',
+                                 appelf(element(this.__ig1),nomf(nl2),p()),
+                                 '']''
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_variable(criteres_select_1112,obj(("T0_chi_id_tache",chi_id_tache))),
+            declare_variable(
+               tt1112,
+               await(appelf(element(this),nomf(recup_chi_id_tache),p(criteres_select_1112),p(__db1)))
+            ),
+            choix(
+               si(
+                  condition(ou(diffstricte(tt1112.__xst,__xsu),diffstricte(tt1112.__xva.length,1))),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1112.__xme)))
+                  )
+               )
+            ),
+            declare_variable(
+               tt1157,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1157),
+                     p(obj(("c_chi_id_tache",chi_id_tache),("c_chx_utilisateur_tache",this.__ig1.donnees_retournees.chi_id_utilisateur),("n_che_priorite_tache",valeur))),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1157.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1157.__xme)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(réordonner1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_variable(
+               tt1155,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1155),
+                     p(obj(("T0_che_priorite_tache",50))),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1155.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1155.__xme)))
+                  )
+               )
+            ),
+            declare_variable(nouvelle_priorite,1),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(k1,null()),tt1155.__xva)),
+               faire(
+                  choix(
+                     si(
+                        condition(inf(nouvelle_priorite,50)),
+                        alors(
+                           declare_variable(
+                              tt1156,
+                              await(
+                                 appelf(
+                                    element(this.__ig1),
+                                    nomf(sql_iij),
+                                    p(1156),
+                                    p(obj(("n_che_priorite_tache",nouvelle_priorite),("c_chi_id_tache",tt1155.__xva[k1].T0_chi_id_tache))),
+                                    p(__db1)
+                                 )
+                              )
+                           ),
+                           choix(
+                              si(
+                                 condition(egalstricte(tt1156.__xst,__xer)),
+                                 alors(
+                                    retourner(obj(("__xst",__xer),("__xme",tt1156.__xme)))
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  ),
+                  postinc(nouvelle_priorite)
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      )
+   )
+)','class taches1{
+    /*
+      =============================================================================================================
+    */
+    async retrancher_01( mat , d ){
+        let chi_id_tache='''';
+        const l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_tache'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_tache=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(!(this.__ig1.est_entier_positif( chi_id_tache ) && chi_id_tache > 0)){
+            return({"__xst" : __xer ,"__xme" : ''chi_id_tache='' + chi_id_tache + ''['' + this.__ig1.nl2() + '']''});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let criteres_select_1112={"T0_chi_id_tache" : chi_id_tache};
+        let tt1112=await this.recup_chi_id_tache( criteres_select_1112 , __db1 );
+        if(tt1112.__xst !== __xsu || tt1112.__xva.length !== 1){
+            return({"__xst" : __xer ,"__xme" : tt1112.__xme});
+        }
+        let tt1158=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        UPDATE b1.tbl_taches SET 
+           `che_priorite_tache` = (che_priorite_tache-1)
+        WHERE (`chi_id_tache` = :c_chi_id_tache
+           AND `chx_utilisateur_tache` = :c_chx_utilisateur_tache
+           AND `che_priorite_tache` >= 1) ;
+        */
+        /*sql_inclure_fin*/ 1158 , {"c_chi_id_tache" : chi_id_tache ,"c_chx_utilisateur_tache" : this.__ig1.donnees_retournees.chi_id_utilisateur} , __db1 );
+        if(tt1158.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1158.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async ajouter_01_a_la_tache( mat , d ){
+        let chi_id_tache='''';
+        const l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_tache'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_tache=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(!(this.__ig1.est_entier_positif( chi_id_tache ) && chi_id_tache > 0)){
+            return({"__xst" : __xer ,"__xme" : ''chi_id_tache='' + chi_id_tache + ''['' + this.__ig1.nl2() + '']''});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let criteres_select_1112={"T0_chi_id_tache" : chi_id_tache};
+        let tt1112=await this.recup_chi_id_tache( criteres_select_1112 , __db1 );
+        if(tt1112.__xst !== __xsu || tt1112.__xva.length !== 1){
+            return({"__xst" : __xer ,"__xme" : tt1112.__xme});
+        }
+        let tt1159=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        UPDATE b1.tbl_taches SET 
+           `che_priorite_tache` = (che_priorite_tache+1)
+        WHERE (`chi_id_tache` = :c_chi_id_tache
+           AND `chx_utilisateur_tache` = chi_id_utilisateur
+           AND `che_priorite_tache` < 99) ;
+        */
+        /*sql_inclure_fin*/ 1159 , {"c_chi_id_tache" : chi_id_tache} , __db1 );
+        if(tt1159.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1159.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async priorite_a( mat , d ){
+        let valeur=0;
+        let chi_id_tache=0;
+        const l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_tache'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_tache=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][1] === ''valeur'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                valeur=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(!(this.__ig1.est_entier_positif( valeur ) && valeur >= 0)){
+            return({"__xst" : __xer ,"__xme" : ''valeur='' + valeur + ''['' + this.__ig1.nl2() + '']''});
+        }
+        if(!(this.__ig1.est_entier_positif( chi_id_tache ) && chi_id_tache > 0)){
+            return({"__xst" : __xer ,"__xme" : ''chi_id_tache='' + chi_id_tache + ''['' + this.__ig1.nl2() + '']''});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let criteres_select_1112={"T0_chi_id_tache" : chi_id_tache};
+        let tt1112=await this.recup_chi_id_tache( criteres_select_1112 , __db1 );
+        if(tt1112.__xst !== __xsu || tt1112.__xva.length !== 1){
+            return({"__xst" : __xer ,"__xme" : tt1112.__xme});
+        }
+        let tt1157=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        UPDATE b1.tbl_taches SET 
+           `che_priorite_tache` = :n_che_priorite_tache , 
+           `chd__dtm_tache` = :n_chd__dtm_tache
+        WHERE (`chi_id_tache` = :c_chi_id_tache
+           AND `chx_utilisateur_tache` = :c_chx_utilisateur_tache) ;
+        */
+        /*sql_inclure_fin*/ 1157 , {
+            "c_chi_id_tache" : chi_id_tache ,
+            "c_chx_utilisateur_tache" : this.__ig1.donnees_retournees.chi_id_utilisateur ,
+            "n_che_priorite_tache" : valeur
+        } , __db1 );
+        if(tt1157.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1157.__xme});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async réordonner1( mat , d ){
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        let tt1155=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_tache` , `T0`.`chx_utilisateur_tache` , `T0`.`chp_texte_tache` , `T0`.`che_priorite_tache` , `T1`.`chp_nom_de_connexion_utilisateur`
+         FROM b1.tbl_taches T0
+         LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_tache
+        
+        WHERE (`T0`.`chx_utilisateur_tache` = chi_id_utilisateur
+           AND `T0`.`che_priorite_tache` < :T0_che_priorite_tache) 
+        ORDER BY `T0`.`che_priorite_tache` ASC
+        ;
+        */
+        /*sql_inclure_fin*/ 1155 , {"T0_che_priorite_tache" : 50} , __db1 );
+        if(tt1155.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1155.__xme});
+        }
+        let nouvelle_priorite=1;
+        for(let k1 in tt1155.__xva){
+            if(nouvelle_priorite < 50){
+                let tt1156=await this.__ig1.sql_iij(
+                /*sql_inclure_deb*/ /*#
+                UPDATE b1.tbl_taches SET 
+                   `che_priorite_tache` = :n_che_priorite_tache
+                WHERE (chi_id_tache = :c_chi_id_tache
+                   AND chx_utilisateur_tache = chi_id_utilisateur) ;
+                */
+                /*sql_inclure_fin*/ 1156 , {"n_che_priorite_tache" : nouvelle_priorite ,"c_chi_id_tache" : tt1155.__xva[k1].T0_chi_id_tache} , __db1 );
+                if(tt1156.__xst === __xer){
+                    return({"__xst" : __xer ,"__xme" : tt1156.__xme});
+                }
+            }
+            nouvelle_priorite++;
+        }
+        return({"__xst" : __xsu});
+    }
+}','0',NULL,'mes tâches','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1047','groupes1_c.js','definition_de_classe(
+   nom_classe(groupes1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            affectop(''+='',lst,''<div class="yy_act1">''),
+            #( fonctions_spéciales1(ne_pas_supprimer_id_un(...)) ),
+            choix(
+               si(
+                  condition(
+                     appelf(
+                        element(
+                           defTab(
+                              #( tbel ),
+                              p(0),
+                              p(1),
+                              p(2)
+                           )
+                        ),
+                        nomf(includes),
+                        p(tup.T0_chi_id_groupe)
+                     )
+                  ),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     affectop(''+='',lst,''<button class="yy_svg1 yy__2" rev_clic1="''),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_confirmation_supprimer1(chi_id_groupe('',
+                           tup.T0_chi_id_groupe,
+                           '')))))''
+                        )
+                     ),
+                     affectop(''+='',lst,concat(''">'',this.__ig1.les_svg.poubelle,''</button>''))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(sup(le_colis1._CA_,2),sup(le_colis1.chi_id_utilisateur,1),infeg(tup.T0_chi_id_groupe,2))),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'',this.__ig1.les_svg.editer,''</button>'')),affectop(''+='',lst,concat(''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'',this.__ig1.les_svg.dupliquer,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_modification1(chi_id_groupe('',
+                           tup.T0_chi_id_groupe,
+                           '')))))">'',
+                           this.__ig1.les_svg.editer,
+                           ''</button>''
+                        )
+                     ),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_duplication1(chi_id_groupe('',
+                           tup.T0_chi_id_groupe,
+                           '')))))">'',
+                           this.__ig1.les_svg.dupliquer,
+                           ''</button>''
+                        )
+                     )
+                  )
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      )
+   )
+)','class groupes1{
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        lst+=''<div class="yy_act1">'';
+        /* fonctions_spéciales1(ne_pas_supprimer_id_un(...)) */
+        if([
+                /* tbel */
+                0,1,2].includes( tup.T0_chi_id_groupe )){
+            lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__2" rev_clic1="'';
+            lst+=''pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_groupe('' + tup.T0_chi_id_groupe + '')))))'';
+            lst+=''">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }
+        if(le_colis1._CA_ > 2 && le_colis1.chi_id_utilisateur > 1 && tup.T0_chi_id_groupe <= 2){
+            lst+=''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_groupe('' + tup.T0_chi_id_groupe + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_duplication1(chi_id_groupe('' + tup.T0_chi_id_groupe + '')))))">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }
+        lst+=''</div>'';
+        return lst;
+    }
+}','0',NULL,'les groupes','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1048','groupes1_s.js','definition_de_classe(
+   nom_classe(groupes1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_et_tests_avant_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1),infeg(__xva_avant.T0_chi_id_groupe,2))),
+                  alors(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat('' vous ne pouvez pas modifier le groupe ('',__xva_avant.T0_chi_id_groupe,'')'')))
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     ou(et(egalstricte(fo1.chx_parent_groupe,1),diffstricte(fo1.chi_id_groupe,1)),et(diffstricte(fo1.chx_parent_groupe,2),egalstricte(fo1.chi_id_groupe,2)))
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''pgm : seul les groupes 1 et 2 peuvent être rattaché à eux même'')))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     et(
+                        non(ou(egalstricte(fo1.chx_parent_groupe,1),egalstricte(fo1.chx_parent_groupe,2))),
+                        egalstricte(fo1.chi_id_groupe,fo1.chx_parent_groupe)
+                     )
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''pgm : un groupe ne peut pas être rattaché à lui même'')))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_avant_creer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(ou(egalstricte(fo1.chx_parent_groupe,0),egalstricte(fo1.chx_parent_groupe,1))),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''vous ne pouvez pas créer un groupe dont le parent est 0 ou 1'')))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(liste1),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(__db1,defaut(null))
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste'')))
+                  ),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj())
+                  )
+               )
+            ),
+            affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''groupe_mini'')),0),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''groupe_mini'')),3)
+                  )
+               )
+            ),
+            retourner(
+               await(
+                  appelf(
+                     element(this),
+                     nomf(filtre1),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            )
+         )
+      )
+   )
+)','class groupes1{
+    /*
+      =============================================================================================================
+    */
+    async actions_et_tests_avant_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        if(this.__ig1.donnees_retournees._CA_ > 2
+               && this.__ig1.donnees_retournees.chi_id_utilisateur > 1
+               && __xva_avant.T0_chi_id_groupe <= 2
+        ){
+            return({"__xst" : __xer ,"__xme" : '' vous ne pouvez pas modifier le groupe ('' + __xva_avant.T0_chi_id_groupe + '')''});
+        }
+        if(fo1.chx_parent_groupe === 1 && fo1.chi_id_groupe !== 1 || fo1.chx_parent_groupe !== 2 && fo1.chi_id_groupe === 2){
+            return({"__xst" : __xer ,"__xme" : ''pgm : seul les groupes 1 et 2 peuvent être rattaché à eux même''});
+        }
+        if(!(fo1.chx_parent_groupe === 1 || fo1.chx_parent_groupe === 2) && fo1.chi_id_groupe === fo1.chx_parent_groupe){
+            return({"__xst" : __xer ,"__xme" : ''pgm : un groupe ne peut pas être rattaché à lui même''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async tests_avant_creer( mat , d , fo1 , __db1 ){
+        if(fo1.chx_parent_groupe === 0 || fo1.chx_parent_groupe === 1){
+            return({"__xst" : __xer ,"__xme" : ''vous ne pouvez pas créer un groupe dont le parent est 0 ou 1''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d , __db1=null ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        }
+        this.__ig1.donnees_recues.__xva.__complements_sous_liste[''groupe_mini'']=0;
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva.__complements_sous_liste[''groupe_mini'']=3;
+        }
+        return(await this.filtre1( mat , d , __db1 ));
+    }
+}','0',NULL,'les groupes','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1049','groupes2_s.js','definition_de_classe(
+   nom_classe(groupes2),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
+         contenu(
+            affecte(tableau(nomt(criteres_xxxx),p(''groupe_a_exclure'')),''-1''),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     #( on peut sélectionner le groupe admin comme parent ),
+                     affecte(tableau(nomt(criteres_xxxx),p(''groupe_a_exclure'')),''0,1'')
+                  )
+               )
+            )
+         )
+      )
+   )
+)','class groupes2{
+    /*
+      =============================================================================================================
+    */
+    ajoute_criteres_sous_liste2( criteres_xxxx ){
+        criteres_xxxx[''groupe_a_exclure'']=''-1'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            /* on peut sélectionner le groupe admin comme parent */
+            criteres_xxxx[''groupe_a_exclure'']=''0,1'';
+        }
+    }
+}','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1050','metiers1_c.js','definition_de_classe(
+   nom_classe(metiers1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            affectop(''+='',lst,''<div class="yy_act1">''),
+            #( fonctions_spéciales1(ne_pas_supprimer_id_un(...)) ),
+            choix(
+               si(
+                  condition(
+                     appelf(
+                        element(
+                           defTab(
+                              #( tbel ),
+                              p(1),
+                              p(2)
+                           )
+                        ),
+                        nomf(includes),
+                        p(tup.T0_chi_id_metier)
+                     )
+                  ),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     affectop(''+='',lst,''<button class="yy_svg1 yy__2" rev_clic1="''),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_confirmation_supprimer1(chi_id_metier('',
+                           tup.T0_chi_id_metier,
+                           '')))))''
+                        )
+                     ),
+                     affectop(''+='',lst,concat(''">'',this.__ig1.les_svg.poubelle,''</button>''))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(sup(le_colis1._CA_,2),sup(le_colis1.chi_id_utilisateur,1),infeg(tup.T0_chi_id_metier,2))),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'',this.__ig1.les_svg.editer,''</button>'')),affectop(''+='',lst,concat(''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'',this.__ig1.les_svg.dupliquer,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_modification1(chi_id_metier('',
+                           tup.T0_chi_id_metier,
+                           '')))))">'',
+                           this.__ig1.les_svg.editer,
+                           ''</button>''
+                        )
+                     ),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_duplication1(chi_id_metier('',
+                           tup.T0_chi_id_metier,
+                           '')))))">'',
+                           this.__ig1.les_svg.dupliquer,
+                           ''</button>''
+                        )
+                     )
+                  )
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      )
+   )
+)','class metiers1{
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        lst+=''<div class="yy_act1">'';
+        /* fonctions_spéciales1(ne_pas_supprimer_id_un(...)) */
+        if([
+                /* tbel */
+                1,2].includes( tup.T0_chi_id_metier )){
+            lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__2" rev_clic1="'';
+            lst+=''pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_metier('' + tup.T0_chi_id_metier + '')))))'';
+            lst+=''">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }
+        if(le_colis1._CA_ > 2 && le_colis1.chi_id_utilisateur > 1 && tup.T0_chi_id_metier <= 2){
+            lst+=''<button class="yy_svg1 yy__3 yy__3_inactif" disabled="true">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4 yy__4_inactif" disabled="true">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_metier('' + tup.T0_chi_id_metier + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+            lst+=''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_duplication1(chi_id_metier('' + tup.T0_chi_id_metier + '')))))">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        }
+        lst+=''</div>'';
+        return lst;
+    }
+}','0',NULL,'les métiers','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1051','metiers1_s.js','definition_de_classe(
+   nom_classe(metiers1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_et_tests_avant_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1),infeg(__xva_avant.T0_chi_id_metier,2))),
+                  alors(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat('' vous ne pouvez pas modifier le metier ('',__xva_avant.T0_chi_id_metier,'')'')))
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     ou(et(egalstricte(fo1.chx_parent_metier,1),diffstricte(fo1.chi_id_metier,1)),et(diffstricte(fo1.chx_parent_metier,2),egalstricte(fo1.chi_id_metier,2)))
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''pgm : seul les metiers 1 et 2 peuvent être rattaché à eux même'')))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     et(
+                        non(ou(egalstricte(fo1.chx_parent_metier,1),egalstricte(fo1.chx_parent_metier,2))),
+                        egalstricte(fo1.chi_id_metier,fo1.chx_parent_metier)
+                     )
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''pgm : un metier ne peut pas être rattaché à lui même'')))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================== fragment ========================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_avant_creer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(ou(egalstricte(fo1.chx_parent_metier,0),egalstricte(fo1.chx_parent_metier,1))),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''vous ne pouvez pas créer un metier dont le parent est 0 ou 1'')))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste'')))
+                  ),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj())
+                  )
+               )
+            ),
+            affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''metier_mini'')),0),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva.__complements_sous_liste),p(''metier_mini'')),3)
+                  )
+               )
+            ),
+            retourner(
+               await(appelf(element(this),nomf(filtre1),p(mat),p(d)))
+            )
+         )
+      )
+   )
+)','class metiers1{
+    /*
+      =============================================================================================================
+    */
+    async actions_et_tests_avant_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        if(this.__ig1.donnees_retournees._CA_ > 2
+               && this.__ig1.donnees_retournees.chi_id_utilisateur > 1
+               && __xva_avant.T0_chi_id_metier <= 2
+        ){
+            return({"__xst" : __xer ,"__xme" : '' vous ne pouvez pas modifier le metier ('' + __xva_avant.T0_chi_id_metier + '')''});
+        }
+        if(fo1.chx_parent_metier === 1 && fo1.chi_id_metier !== 1 || fo1.chx_parent_metier !== 2 && fo1.chi_id_metier === 2){
+            return({"__xst" : __xer ,"__xme" : ''pgm : seul les metiers 1 et 2 peuvent être rattaché à eux même''});
+        }
+        if(!(fo1.chx_parent_metier === 1 || fo1.chx_parent_metier === 2) && fo1.chi_id_metier === fo1.chx_parent_metier){
+            return({"__xst" : __xer ,"__xme" : ''pgm : un metier ne peut pas être rattaché à lui même''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =========================== fragment ========================================================================
+    */
+    async tests_avant_creer( mat , d , fo1 , __db1 ){
+        if(fo1.chx_parent_metier === 0 || fo1.chx_parent_metier === 1){
+            return({"__xst" : __xer ,"__xme" : ''vous ne pouvez pas créer un metier dont le parent est 0 ou 1''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        }
+        this.__ig1.donnees_recues.__xva.__complements_sous_liste[''metier_mini'']=0;
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva.__complements_sous_liste[''metier_mini'']=3;
+        }
+        return(await this.filtre1( mat , d ));
+    }
+}','0',NULL,'les métiers','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1052','metiers2_s.js','definition_de_classe(
+   nom_classe(metiers2),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
+         contenu(
+            affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''-1''),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     #( on peut sélectionner le metier admin comme parent ),
+                     affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''0,1'')
+                  )
+               )
+            )
+         )
+      )
+   )
+)','class metiers2{
+    /*
+      =============================================================================================================
+    */
+    ajoute_criteres_sous_liste2( criteres_xxxx ){
+        criteres_xxxx[''metier_a_exclure'']=''-1'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            /* on peut sélectionner le metier admin comme parent */
+            criteres_xxxx[''metier_a_exclure'']=''0,1'';
+        }
+    }
+}','0',NULL,'les métiers','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1053','metiers2_c.js','definition_de_classe(
+   nom_classe(metiers2),
+   contenu(
+      #(
+        ref_liste_ecran=1217;
+        ref_select=;
+        ref_insert=;
+        ref_update=;
+        ref_delete=;
+        pour_sous_liste_uniquement=1;
+      ),
+      variable_publique(moi,''metiers2''),
+      variable_publique(DUN_DUNE_ELEMENT_GERE,''d\''un metier''),
+      variable_publique(LISTE_DES_ELEMENTS_GERES,''liste des metiers''),
+      variable_publique(__ig1,null),
+      #(
+        filtres liste
+      ),
+      variable_publique(
+         tableau_des_filtres,
+         obj(
+            (
+               "sous_liste2",
+               obj(
+                  ("__num_page",obj(("nom",''__num_page''),("taille",9),("défaut",0),("masqué",true))),
+                  ("T0_chi_id_metier",obj(("nom",''id''),("taille",9),("défaut",''''),("masqué",false))),
+                  ("T0_chp_nom_metier",obj(("nom",''nom''),("taille",9),("défaut",''''),("masqué",false))),
+                  ("T0_chx_parent_metier",obj(("nom",''id parent''),("taille",9),("défaut",''''),("masqué",false))),
+                  ("T1_chp_nom_metier",obj(("nom",''métier parent''),("taille",9),("défaut",''''),("masqué",false)))
+               )
+            )
+         )
+      ),
+      #(
+      ),
+      variable_publique(filtres,obj()),
+      variable_publique(__variables_module,obj()),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(f1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            bascule(
+               quand(mat[d][1]),
+               est(
+                  valeur(''xxxxx''),
+                  faire(
+                     #(
+                       this.__ig1.fermer_la_sous_fenetre();
+                       this.entree_module( null );
+                     ),
+                     break()
+                  )
+               ),
+               est(
+                  valeurNonPrevue(),
+                  faire(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat(''dans l\''interface client "'',mat[d][1],''" n\''est pas traitée ou bien comporte une erreur'')))
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
+         contenu(
+            affecte(this.__ig1,__ig1),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
+               faire(
+                  affecte(this.filtres[i],obj()),
+                  boucle_sur_objet_dans(
+                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
+                     faire(
+                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               aa,
+               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi)))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(aa,null)),
+                  alors(
+                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.sous_liste2)),
+                        faire(affecte(this.filtres.sous_liste2[i],??(jso[i],this.tableau_des_filtres.sous_liste2[i].défaut)))
+                     )
+                  )
+               ),
+               sinon(
+                  alors(
+                     appelf(
+                        element(sessionStorage),
+                        nomf(setItem),
+                        p(concat(this.__ig1.cle_lst0,''_'',this.moi)),
+                        p(
+                           appelf(
+                              element(JSON),
+                              nomf(stringify),
+                              p(obj(("filtres",this.filtres)))
+                           )
+                        )
+                     )
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(entree_module),argument(mat),argument(d)),
+         contenu(
+            appelf(
+               element(this.__ig1),
+               nomf(recupere_liste_initiale),
+               p(mat),
+               p(d),
+               p(this)
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(zones_sous_liste2),argument(mat),argument(d),argument(le_colis1)),
+         contenu(
+            declare_variable(o1,''''),
+            declare_variable(
+               obj2,
+               appelf(
+                  element(this.__ig1),
+                  nomf(construire_les_zones_filtres2),
+                  p(mat),
+                  p(d),
+                  p(le_colis1),
+                  p(this),
+                  p(''grandeurs2'')
+               )
+            ),
+            affectop(''+='',o1,obj2.html2),
+            choix(
+               si(
+                  condition(
+                     et(diffstricte(le_colis1,null),appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''sous_liste2'')))
+                  ),
+                  alors(
+                     declare_variable(la_methode,''''),
+                     declare_variable(contient_une_methode,false),
+                     choix(
+                        si(
+                           condition(
+                              et(
+                                 appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''methode_sur_click2'')),
+                                 diffstricte(appelf(element(le_colis1.__xva.methode_sur_click2),nomf(trim),p()),'''')
+                              )
+                           ),
+                           alors(
+                              declare_variable(methode_sur_click2,appelf(element(le_colis1.__xva.methode_sur_click2),nomf(trim),p())),
+                              affecte(
+                                 methode_sur_click2,
+                                 concat(
+                                    ''m1('',
+                                    appelf(element(methode_sur_click2),nomf(substr),p(methode_sur_click2),p(moins(methode_sur_click2.length,2)))
+                                 )
+                              ),
+                              affecte(la_methode,concat('''',methode_sur_click2)),
+                              affecte(contient_une_methode,true)
+                           )
+                        ),
+                        sinon(alors(affecte(la_methode,''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('')))
+                     ),
+                     declare_variable(lst,''''),
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),le_colis1.__xva.sous_liste2.__xva)),
+                        faire(
+                           declare_variable(tup,le_colis1.__xva.sous_liste2.__xva[i]),
+                           affectop(''+='',lst,''<tr>''),
+                           affectop(''+='',lst,''<td style="text-wrap-mode: nowrap;">''),
+                           declare_variable(parametres,''''),
+                           affectop(''+='',parametres,la_methode),
+                           affectop(''+='',parametres,concat('' nom_champ_dans_parent2('',obj2.nom_champ_dans_parent2,'')'')),
+                           affectop(''+='',parametres,concat('' nom_libelle_dans_parent2('',obj2.nom_libelle_dans_parent2,'')'')),
+                           affectop(''+='',parametres,concat('' id2('',tup.T0_chi_id_metier,'')'')),
+                           declare_variable(libelle2,''''),
+                           affectop(''+='',libelle2,concat(''('',tup.T0_chi_id_metier,'') '')),
+                           affectop(
+                              ''+='',
+                              libelle2,
+                              testEnLigne(
+                                 condition(tup.T0_chp_nom_metier),
+                                 siVrai(
+                                    concat('' , '',appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_nom_metier)))
+                                 ),
+                                 siFaux('''')
+                              )
+                           ),
+                           affectop(
+                              ''+='',
+                              parametres,
+                              concat(
+                                 '' libelle2(\'''',
+                                 appelf(
+                                    element(
+                                       appelf(
+                                          element(appelf(element(this.__ig1),nomf(fi1),p(libelle2))),
+                                          nomf(replace),
+                                          p(/\\/g),
+                                          p(''\\\\'')
+                                       )
+                                    ),
+                                    nomf(replace),
+                                    p(/\''/g),
+                                    p(''\\\'''')
+                                 ),
+                                 ''\'')''
+                              )
+                           ),
+                           affectop(''+='',parametres,'')))''),
+                           affectop(''+='',lst,concat(''  <button class="yy_b1 yy__2" rev_clic1="'',parametres,''">=&gt;</button>'')),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                           ),
+                           affectop(''+='',lst,''<td style="text-align:center;">''),
+                           #( cas liste2 4.2 ),
+                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chi_id_metier))),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                           ),
+                           affectop(''+='',lst,''<td style="text-align:center;">''),
+                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_nom_metier))),
+                           affectop(''+='',lst,''</td>''),
+                           #(
+                           ),
+                           #( combinaison ),
+                           affectop(''+='',lst,''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">''),
+                           #( cas liste2 4.1 ),
+                           affectop(
+                              ''+='',
+                              lst,
+                              concat(''('',appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chx_parent_metier)),'') '')
+                           ),
+                           #( cas liste2 5.1 ),
+                           affectop(
+                              ''+='',
+                              lst,
+                              concat(''<span class="" style="">'',appelf(element(this.__ig1),nomf(fi2),p(tup.T1_chp_nom_metier)),''</span>'')
+                           ),
+                           affectop(''+='',lst,''</td>''),
+                           affectop(''+='',lst,''</tr>'')
+                        )
+                     ),
+                     choix(
+                        si(
+                           condition(diffstricte(lst,'''')),
+                           alors(
+                              affectop(''+='',o1,''<div class="yy_conteneur_table">''),
+                              affectop(''+='',o1,''<table>''),
+                              affectop(''+='',o1,''<tr>''),
+                              affectop(''+='',o1,''<th>action</th>''),
+                              affectop(
+                                 ''+='',
+                                 o1,
+                                 #( chi_id_metier ),
+                                 ''<th>id</th>''
+                              ),
+                              affectop(
+                                 ''+='',
+                                 o1,
+                                 #( chp_nom_metier ),
+                                 ''<th>nom</th>''
+                              ),
+                              affectop(
+                                 ''+='',
+                                 o1,
+                                 #( combinaison ),
+                                 ''<th>parent</th>''
+                              ),
+                              affectop(''+='',o1,''</tr>''),
+                              affectop(''+='',o1,lst),
+                              affectop(''+='',o1,''</table>''),
+                              affectop(''+='',o1,''</div>'')
+                           )
+                        ),
+                        sinon(
+                           alors(
+                              affectop(''+='',o1,appelf(element(this.__ig1),nomf(la_liste_est_vide),p()))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            appelf(
+               element(this.__ig1),
+               nomf(initialisation_filtre_sous_fenetre2),
+               p(''sous_liste2''),
+               p(o1),
+               p(this.DUN_DUNE_ELEMENT_GERE)
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      )
+   )
+),
+exporter(locale(metiers2),nom_de_classe(metiers2))','class metiers2{
+    /*
+      ref_liste_ecran=1217;
+      ref_select=;
+      ref_insert=;
+      ref_update=;
+      ref_delete=;
+      pour_sous_liste_uniquement=1;
+    */
+    moi=''metiers2'';
+    DUN_DUNE_ELEMENT_GERE=''d\''un metier'';
+    LISTE_DES_ELEMENTS_GERES=''liste des metiers'';
+    __ig1=null;
+    /*
+      filtres liste
+    */
+    tableau_des_filtres={
+        "sous_liste2" : {
+            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
+            "T0_chi_id_metier" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
+            "T0_chp_nom_metier" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
+            "T0_chx_parent_metier" : {"nom" : ''id parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
+            "T1_chp_nom_metier" : {"nom" : ''métier parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false}
+        }
+    };
+    /*
+    */
+    filtres={};
+    __variables_module={};
+    /*
+      =============================================================================================================
+    */
+    f1( mat , d , le_colis1=null ){
+        switch (mat[d][1]){
+            case ''xxxxx'' :
+                /*
+                  this.__ig1.fermer_la_sous_fenetre();
+                  this.entree_module( null );
+                */
+                break;
+                
+            default:
+                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
+                
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    constructor( mat , d , __ig1 ){
+        this.__ig1=__ig1;
+        for(let i in this.tableau_des_filtres){
+            this.filtres[i]={};
+            for(let j in this.tableau_des_filtres[i]){
+                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
+            }
+        }
+        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
+        if(aa !== null){
+            let jso=JSON.parse( aa );
+            for(let i in this.tableau_des_filtres.sous_liste2){
+                this.filtres.sous_liste2[i]=jso[i]??this.tableau_des_filtres.sous_liste2[i].défaut;
+            }
+        }else{
+            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
+        }
+    }
+    /*
+      =============================================================================================================
+    */
+    entree_module( mat , d ){
+        this.__ig1.recupere_liste_initiale( mat , d , this );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    zones_sous_liste2( mat , d , le_colis1 ){
+        let o1='''';
+        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
+        o1+=obj2.html2;
+        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
+            let la_methode='''';
+            let contient_une_methode=false;
+            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
+                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
+                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
+                la_methode='''' + methode_sur_click2;
+                contient_une_methode=true;
+            }else{
+                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
+            }
+            let lst='''';
+            for(let i in le_colis1.__xva.sous_liste2.__xva){
+                let tup=le_colis1.__xva.sous_liste2.__xva[i];
+                lst+=''<tr>'';
+                lst+=''<td style="text-wrap-mode: nowrap;">'';
+                let parametres='''';
+                parametres+=la_methode;
+                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
+                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
+                parametres+='' id2('' + tup.T0_chi_id_metier + '')'';
+                let libelle2='''';
+                libelle2+=''('' + tup.T0_chi_id_metier + '') '';
+                libelle2+=tup.T0_chp_nom_metier ? ( '' , '' + this.__ig1.fi2( tup.T0_chp_nom_metier ) ) : ( '''' );
+                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
+                parametres+='')))'';
+                lst+=''  <button class="yy_b1 yy__2" rev_clic1="'' + parametres + ''">=&gt;</button>'';
+                lst+=''</td>'';
+                /*
+                */
+                lst+=''<td style="text-align:center;">'';
+                /* cas liste2 4.2 */
+                lst+=this.__ig1.fi2( tup.T0_chi_id_metier );
+                lst+=''</td>'';
+                /*
+                */
+                lst+=''<td style="text-align:center;">'';
+                lst+=this.__ig1.fi2( tup.T0_chp_nom_metier );
+                lst+=''</td>'';
+                /*
+                */
+                /* combinaison */
+                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
+                /* cas liste2 4.1 */
+                lst+=''('' + this.__ig1.fi2( tup.T0_chx_parent_metier ) + '') '';
+                /* cas liste2 5.1 */
+                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T1_chp_nom_metier ) + ''</span>'';
+                lst+=''</td>'';
+                lst+=''</tr>'';
+            }
+            if(lst !== ''''){
+                o1+=''<div class="yy_conteneur_table">'';
+                o1+=''<table>'';
+                o1+=''<tr>'';
+                o1+=''<th>action</th>'';
+                o1+=/* chi_id_metier */''<th>id</th>'';
+                o1+=/* chp_nom_metier */''<th>nom</th>'';
+                o1+=/* combinaison */''<th>parent</th>'';
+                o1+=''</tr>'';
+                o1+=lst;
+                o1+=''</table>'';
+                o1+=''</div>'';
+            }else{
+                o1+=this.__ig1.la_liste_est_vide();
+            }
+        }
+        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+}
+export{metiers2 as metiers2};','0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1054','metiers2_s.js','declare_constante(
+   __xer,
+   #( code erreur ),
+   0
+),
+declare_constante(
+   __xsu,
+   #( code succès ),
+   1
+),
+declare_constante(
+   __xal,
+   #( code alarme ),
+   2
+),
+declare_constante(
+   __xif,
+   #( code information ),
+   3
+),
+declare_constante(
+   __xdv,
+   #( code déverminage ),
+   4
+),
+declare_constante(
+   __xst,
+   #( statut ),
+   ''__xst''
+),
+declare_constante(
+   __xva,
+   #( valeurs ),
+   ''__xva''
+),
+declare_constante(
+   __xsi,
+   #( signaux ),
+   ''__xsi''
+),
+declare_constante(
+   __xac,
+   #( actions ),
+   ''__xac''
+),
+#(
+  =====================================================================================================================
+),
+definition_de_classe(
+   nom_classe(metiers2),
+   contenu(
+      #(
+        =========================== extrait =========================================================================
+      ),
+      méthode(
+         definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
+         contenu(
+            affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''-1''),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     #( on peut sélectionner le metier admin comme parent ),
+                     affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''0,1'')
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(sous_liste2),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(contexte,''''),
+            declare_variable(nom_de_variable,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(et(egalstricte(mat[i][1],''methode_sur_click2''),egalstricte(mat[i][2],''f''))),
+                        alors(
+                           boucle(
+                              initialisation(declare_variable(j,plus(i,1))),
+                              condition(inf(j,l01)),
+                              increment(affecte(j,mat[j][12])),
+                              faire(
+                                 choix(
+                                    si(
+                                       condition(et(egalstricte(mat[j][1],''f1''),egalstricte(mat[j][2],''f''))),
+                                       alors(
+                                          boucle(
+                                             initialisation(declare_variable(k,plus(j,1))),
+                                             condition(inf(k,l01)),
+                                             increment(affecte(k,mat[k][12])),
+                                             faire(
+                                                choix(
+                                                   si(
+                                                      condition(et(egalstricte(mat[k][1],''nom_du_contexte''),egalstricte(mat[k][2],''f''))),
+                                                      alors(
+                                                         affecte(contexte,''nom_du_contexte''),
+                                                         boucle(
+                                                            initialisation(declare_variable(l,plus(k,1))),
+                                                            condition(inf(l,l01)),
+                                                            increment(affecte(l,mat[l][12])),
+                                                            faire(
+                                                               choix(
+                                                                  si(
+                                                                     condition(
+                                                                        et(
+                                                                           egalstricte(mat[l][1],''nom_de_variable''),
+                                                                           egalstricte(mat[l][2],''f''),
+                                                                           egalstricte(mat[l][8],1),
+                                                                           egalstricte(
+                                                                              tableau(
+                                                                                 nomt(
+                                                                                    tableau(nomt(mat),p(plus(l,1)))
+                                                                                 ),
+                                                                                 p(2)
+                                                                              ),
+                                                                              ''c''
+                                                                           )
+                                                                        )
+                                                                     ),
+                                                                     alors(
+                                                                        affecte(
+                                                                           nom_de_variable,
+                                                                           appelf(
+                                                                              nomf(parseInt),
+                                                                              p(
+                                                                                 tableau(
+                                                                                    nomt(
+                                                                                       tableau(nomt(mat),p(plus(l,1)))
+                                                                                    ),
+                                                                                    p(1)
+                                                                                 )
+                                                                              ),
+                                                                              p(10)
+                                                                           )
+                                                                        )
+                                                                     )
+                                                                  )
+                                                               )
+                                                            )
+                                                         )
+                                                      )
+                                                   )
+                                                )
+                                             )
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_constante(__nbMax,40),
+            declare_variable(__num_page,0),
+            declare_variable(liste2,obj()),
+            declare_variable(criteres_xxxx,obj()),
+            affecte(tableau(nomt(criteres_xxxx),p(''quantitee'')),__nbMax),
+            appelf(element(this),nomf(ajoute_criteres_sous_liste2),p(criteres_xxxx)),
+            choix(
+               si(
+                  condition(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste''))),
+                  alors(
+                     boucle_sur_objet_dans(
+                        pourChaque(dans(declare_variable(i,null()),this.__ig1.donnees_recues.__xva.__complements_sous_liste)),
+                        faire(affecte(criteres_xxxx[i],this.__ig1.donnees_recues.__xva.__complements_sous_liste[i]))
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(ou(true,egalstricte(contexte,''nom_du_contexte''))),
+                  alors(
+                     #( on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js ),
+                     affecte(
+                        liste2,
+                        await(
+                           appelf(
+                              element(this.__ig1),
+                              nomf(generique_sous_liste2),
+                              p(mat),
+                              p(d),
+                              p(1217),
+                              p(criteres_xxxx),
+                              p(__nbMax),
+                              p(__db1)
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(liste2.__xst,__xsu)),
+                  alors(
+                     #( faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva ),
+                     #( voir par exemple dossiers1_s.js )
+                  )
+               )
+            ),
+            retourner(liste2)
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      variable_publique(moi,''metiers2''),
+      variable_publique(__ig1,null),
+      variable_publique(__variables_module,obj()),
+      #(
+        =========================================================================================================
+      ),
+      méthode(definition(nom(constructor),argument(__ig1)),contenu(affecte(this.__ig1,__ig1))),
+      #(
+        =========================================================================================================
+      )
+   )
+),
+exporter(locale(metiers2),nom_de_classe(metiers2))','const __xer=/* code erreur */0;
+const __xsu=/* code succès */1;
+const __xal=/* code alarme */2;
+const __xif=/* code information */3;
+const __xdv=/* code déverminage */4;
+const __xst=/* statut */''__xst'';
+const __xva=/* valeurs */''__xva'';
+const __xsi=/* signaux */''__xsi'';
+const __xac=/* actions */''__xac'';
+/*
+  =====================================================================================================================
+*/
+class metiers2{
+    /*
+      =========================== extrait =========================================================================
+    */
+    ajoute_criteres_sous_liste2( criteres_xxxx ){
+        criteres_xxxx[''metier_a_exclure'']=''-1'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            /* on peut sélectionner le metier admin comme parent */
+            criteres_xxxx[''metier_a_exclure'']=''0,1'';
+        }
+    }
+    /*
+      =============================================================================================================
+    */
+    async sous_liste2( mat , d ){
+        let contexte='''';
+        let nom_de_variable=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''methode_sur_click2'' && mat[i][2] === ''f''){
+                for( let j=i + 1 ; j < l01 ; j=mat[j][12] ){
+                    if(mat[j][1] === ''f1'' && mat[j][2] === ''f''){
+                        for( let k=j + 1 ; k < l01 ; k=mat[k][12] ){
+                            if(mat[k][1] === ''nom_du_contexte'' && mat[k][2] === ''f''){
+                                contexte=''nom_du_contexte'';
+                                for( let l=k + 1 ; l < l01 ; l=mat[l][12] ){
+                                    if(mat[l][1] === ''nom_de_variable'' && mat[l][2] === ''f'' && mat[l][8] === 1 && mat[l + 1][2] === ''c''){
+                                        nom_de_variable=parseInt( mat[l + 1][1] , 10 );
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        const __nbMax=40;
+        let __num_page=0;
+        let liste2={};
+        let criteres_xxxx={};
+        criteres_xxxx[''quantitee'']=__nbMax;
+        this.ajoute_criteres_sous_liste2( criteres_xxxx );
+        if(this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            for(let i in this.__ig1.donnees_recues.__xva.__complements_sous_liste){
+                criteres_xxxx[i]=this.__ig1.donnees_recues.__xva.__complements_sous_liste[i];
+            }
+        }
+        if(true || contexte === ''nom_du_contexte''){
+            /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
+            liste2=await this.__ig1.generique_sous_liste2( mat , d , 1217 , criteres_xxxx , __nbMax , __db1 );
+        }
+        if(liste2.__xst === __xsu){
+            /* faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
+            /* voir par exemple dossiers1_s.js */
+        }
+        return liste2;
+    }
+    /*
+      =============================================================================================================
+    */
+    moi=''metiers2'';
+    __ig1=null;
+    __variables_module={};
+    /*
+      =============================================================================================================
+    */
+    constructor( __ig1 ){
+        this.__ig1=__ig1;
+    }
+    /*
+      =============================================================================================================
+    */
+}
+export{metiers2 as metiers2};','0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1055','utilisateurs1_c.js','definition_de_classe(
+   nom_classe(utilisateurs1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(ecran_changer_le_mot_de_passe),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            declare_variable(chi_id_utilisateur,0),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,mat.length)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_utilisateur''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_utilisateur,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(chi_id_utilisateur,0)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p()))
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(o1,''''),
+            affectop(''+='',o1,''<h1>Changer le mot de passe</h1>''),
+            affectop(''+='',o1,''<div id="formulaire_mot_de_passe">''),
+            affectop(''+='',o1,''mot de passe sur 7 caractères minimum : ''),
+            affectop(''+='',o1,''<br/>''),
+            affectop(''+='',o1,''<input id="chp_mot_de_passe_utilisateur1" type="password" value="" autocomplete="new-password" class="yy_input1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />''),
+            affectop(''+='',o1,''<br/>''),
+            affectop(''+='',o1,''mot de passe (encore)''),
+            affectop(''+='',o1,''<br/>''),
+            affectop(''+='',o1,''<input id="chp_mot_de_passe_utilisateur2" type="password" value="" autocomplete="new-password" class="yy_input1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />''),
+            affectop(''+='',o1,''<br/>''),
+            affectop(
+               ''+='',
+               o1,
+               concat(
+                  ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(formulaire_mot_de_passe),pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(modifier_le_mot_de_passe(chi_id_utilisateur('',
+                  chi_id_utilisateur,
+                  ''))))))" title="">modifier</button>''
+               )
+            ),
+            affectop(''+='',o1,''</div>''),
+            appelf(element(this.__ig1),nomf(affiche_sous_fenetre1),p(o1)),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(f1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
+         contenu(
+            bascule(
+               quand(mat[d][1]),
+               est(
+                  valeur(''modifier_le_mot_de_passe''),
+                  faire(appelf(element(this.__ig1),nomf(fermer_la_sous_fenetre),p()),appelf(element(this),nomf(entree_module),p(null)),break())
+               ),
+               est(
+                  valeurNonPrevue(),
+                  faire(
+                     retourner(
+                        obj(("__xst",__xer),("__xme",concat(''dans l\''interface client "'',mat[d][1],''" n\''est pas traitée ou bien comporte une erreur'')))
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste_des_boutons_action1),argument(tup),argument(le_colis1)),
+         contenu(
+            declare_variable(lst,''''),
+            affectop(''+='',lst,''<div class="yy_act1">''),
+            #( fonctions_spéciales1(ne_pas_supprimer_id_un(...)) ),
+            choix(
+               si(
+                  condition(
+                     appelf(
+                        element(
+                           defTab(
+                              #( tbel ),
+                              p(1),
+                              p(2)
+                           )
+                        ),
+                        nomf(includes),
+                        p(tup.T0_chi_id_utilisateur)
+                     )
+                  ),
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'',this.__ig1.les_svg.poubelle,''</button>'')))
+               ),
+               sinon(
+                  alors(
+                     affectop(''+='',lst,''<button class="yy_svg1 yy__2" rev_clic1="''),
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''pm1(m1(n1('',
+                           this.moi,
+                           ''),f1(page_confirmation_supprimer1(chi_id_utilisateur('',
+                           tup.T0_chi_id_utilisateur,
+                           '')))))''
+                        )
+                     ),
+                     affectop(''+='',lst,concat(''">'',this.__ig1.les_svg.poubelle,''</button>''))
+                  )
+               )
+            ),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(page_modification1(chi_id_utilisateur('',
+                  tup.T0_chi_id_utilisateur,
+                  '')))))">'',
+                  this.__ig1.les_svg.editer,
+                  ''</button>''
+               )
+            ),
+            affectop(
+               ''+='',
+               lst,
+               concat(
+                  ''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('',
+                  this.moi,
+                  ''),f1(page_duplication1(chi_id_utilisateur('',
+                  tup.T0_chi_id_utilisateur,
+                  '')))))">'',
+                  this.__ig1.les_svg.dupliquer,
+                  ''</button>''
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     ou(sup(tup.T0_chi_id_utilisateur,1),et(supeg(le_colis1._CA_,3),egalstricte(le_colis1.chi_id_utilisateur,2)))
+                  ),
+                  alors(
+                     affectop(
+                        ''+='',
+                        lst,
+                        concat(
+                           ''<button class="yy_svg1 yy__0" rev_clic1="m1(n1('',
+                           this.moi,
+                           ''),f1(ecran_changer_le_mot_de_passe(chi_id_utilisateur('',
+                           tup.T0_chi_id_utilisateur,
+                           ''))))">''
+                        )
+                     ),
+                     affectop(''+='',lst,this.__ig1.les_svg.cle),
+                     affectop(''+='',lst,''</button>'')
+                  )
+               ),
+               sinon(
+                  alors(affectop(''+='',lst,concat(''<button class="yy_svg1 yy__2 yy__0_inactif" disabled="true">'',this.__ig1.les_svg.cle,''</button>'')))
+               )
+            ),
+            affectop(''+='',lst,''</div>''),
+            retourner(lst)
+         )
+      )
+   )
+)','class utilisateurs1{
+    /*
+      =============================================================================================================
+    */
+    ecran_changer_le_mot_de_passe( mat , d , le_colis1=null ){
+        let chi_id_utilisateur=0;
+        for( let i=d + 1 ; i < mat.length ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_utilisateur'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_utilisateur=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(chi_id_utilisateur === 0){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+        }
+        let o1='''';
+        o1+=''<h1>Changer le mot de passe</h1>'';
+        o1+=''<div id="formulaire_mot_de_passe">'';
+        o1+=''mot de passe sur 7 caractères minimum : '';
+        o1+=''<br/>'';
+        o1+=''<input id="chp_mot_de_passe_utilisateur1" type="password" value="" autocomplete="new-password" class="yy_input1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />'';
+        o1+=''<br/>'';
+        o1+=''mot de passe (encore)'';
+        o1+=''<br/>'';
+        o1+=''<input id="chp_mot_de_passe_utilisateur2" type="password" value="" autocomplete="new-password" class="yy_input1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />'';
+        o1+=''<br/>'';
+        o1+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(formulaire_mot_de_passe),pm1(m1(n1('' + this.moi + ''),f1(modifier_le_mot_de_passe(chi_id_utilisateur('' + chi_id_utilisateur + ''))))))" title="">modifier</button>'';
+        o1+=''</div>'';
+        this.__ig1.affiche_sous_fenetre1( o1 );
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    f1( mat , d , le_colis1=null ){
+        switch (mat[d][1]){
+            case ''modifier_le_mot_de_passe'' :
+                this.__ig1.fermer_la_sous_fenetre();
+                this.entree_module( null );
+                break;
+                
+            default:
+                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
+                
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    liste_des_boutons_action1( tup , le_colis1 ){
+        let lst='''';
+        lst+=''<div class="yy_act1">'';
+        /* fonctions_spéciales1(ne_pas_supprimer_id_un(...)) */
+        if([
+                /* tbel */
+                1,2].includes( tup.T0_chi_id_utilisateur )){
+            lst+=''<button class="yy_svg1 yy__2 yy__2_inactif" disabled="true">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__2" rev_clic1="'';
+            lst+=''pm1(m1(n1('' + this.moi + ''),f1(page_confirmation_supprimer1(chi_id_utilisateur('' + tup.T0_chi_id_utilisateur + '')))))'';
+            lst+=''">'' + this.__ig1.les_svg.poubelle + ''</button>'';
+        }
+        lst+=''<button class="yy_svg1 yy__3" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_modification1(chi_id_utilisateur('' + tup.T0_chi_id_utilisateur + '')))))">'' + this.__ig1.les_svg.editer + ''</button>'';
+        lst+=''<button class="yy_svg1 yy__4" rev_clic1="pm1(m1(n1('' + this.moi + ''),f1(page_duplication1(chi_id_utilisateur('' + tup.T0_chi_id_utilisateur + '')))))">'' + this.__ig1.les_svg.dupliquer + ''</button>'';
+        if(tup.T0_chi_id_utilisateur > 1 || le_colis1._CA_ >= 3 && le_colis1.chi_id_utilisateur === 2){
+            lst+=''<button class="yy_svg1 yy__0" rev_clic1="m1(n1('' + this.moi + ''),f1(ecran_changer_le_mot_de_passe(chi_id_utilisateur('' + tup.T0_chi_id_utilisateur + ''))))">'';
+            lst+=this.__ig1.les_svg.cle;
+            lst+=''</button>'';
+        }else{
+            lst+=''<button class="yy_svg1 yy__2 yy__0_inactif" disabled="true">'' + this.__ig1.les_svg.cle + ''</button>'';
+        }
+        lst+=''</div>'';
+        return lst;
+    }
+}','0',NULL,'les utilisteurs','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1056','utilisateurs1_s.js','definition_de_classe(
+   nom_classe(utilisateurs1),
+   contenu(
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(modifier_le_mot_de_passe),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_utilisateur,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_utilisateur''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_utilisateur,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        ou(sup(chi_id_utilisateur,1),et(supeg(this.__ig1.donnees_retournees._CA_,3),egalstricte(this.__ig1.donnees_retournees.chi_id_utilisateur,2)))
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''vous ne pouvez pas modifier le mot de passe de cet utilisateur ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(nom_formulaire,tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__co1''))),
+            declare_variable(
+               form,
+               tableau(
+                  nomt(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__fo1''))),
+                  p(nom_formulaire)
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     non(
+                        et(
+                           egalstricte(form.chp_mot_de_passe_utilisateur1,form.chp_mot_de_passe_utilisateur2),
+                           supeg(tableau(nomt(form),p(''chp_mot_de_passe_utilisateur1''),prop(length)),7)
+                        )
+                     )
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''les deux mots de passe doivent être identiques et faire au moins 7 caractères ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
+            ),
+            declare_constante(
+               mdp,
+               await(appelf(nomf(crypte_mot),p(form.chp_mot_de_passe_utilisateur1)))
+            ),
+            declare_variable(criteres_1150,obj(("c_chi_id_utilisateur",chi_id_utilisateur),("n_chp_mot_de_passe_utilisateur",mdp))),
+            declare_variable(
+               tt1150,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1150),
+                     p(criteres_1150),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1150.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''erreur de maj du mot de passe ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(actions_et_tests_avant_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(et(egalstricte(__xva_avant.T0_chi_id_utilisateur,1),diffstricte(fo1.che_actif_utilisateur,1))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' l\''utilisateur 1 doit toujours être actif ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(egalstricte(__xva_avant.T0_chi_id_utilisateur,1),diffstricte(fo1.chx_acces_utilisateur,1))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' l\''utilisateur 1 doit toujours être sur l\''accès 1 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(diffstricte(fo1.chi_id_utilisateur,1),egalstricte(fo1.chx_acces_utilisateur,1))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' seul l\''utilisateur 1 peut avoir l\''accès 1 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(egalstricte(fo1.chi_id_utilisateur,2),diffstricte(fo1.chx_acces_utilisateur,2))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' admin doit avoir l\''accès 2 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(diffstricte(fo1.chi_id_utilisateur,2),egalstricte(fo1.chx_acces_utilisateur,2))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' seul admin doit avoir l\''accès 2 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_avant_creer),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__db1)
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(et(diffstricte(fo1.chi_id_utilisateur,1),egalstricte(fo1.chx_acces_utilisateur,1))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' seul dev peut avoir l\''accès 1 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(et(diffstricte(fo1.chi_id_utilisateur,2),egalstricte(fo1.chx_acces_utilisateur,2))),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat('' seul admin peut avoir l\''accès 2 ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(
+            nom(liste1),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(__db1,defaut(null))
+         ),
+         contenu(
+            choix(
+               si(
+                  condition(
+                     non(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste'')))
+                  ),
+                  alors(
+                     affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj())
+                  )
+               )
+            ),
+            affecte(
+               tableau(
+                  nomt(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste''))),
+                  p(''acces_pas_dans'')
+               ),
+               ''(-1)''
+            ),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(
+                        tableau(
+                           nomt(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste''))),
+                           p(''acces_pas_dans'')
+                        ),
+                        ''(1,2)''
+                     )
+                  )
+               )
+            ),
+            retourner(
+               await(
+                  appelf(
+                     element(this),
+                     nomf(filtre1),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            )
+         )
+      )
+   )
+)','class utilisateurs1{
+    /*
+      =============================================================================================================
+    */
+    async modifier_le_mot_de_passe( mat , d ){
+        let chi_id_utilisateur=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_utilisateur'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                chi_id_utilisateur=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(!(chi_id_utilisateur > 1
+                   || this.__ig1.donnees_retournees._CA_ >= 3
+                       && this.__ig1.donnees_retournees.chi_id_utilisateur === 2)
+        ){
+            return({"__xst" : __xer ,"__xme" : ''vous ne pouvez pas modifier le mot de passe de cet utilisateur ['' + this.__ig1.nl2() + '']''});
+        }
+        let nom_formulaire=this.__ig1.donnees_recues.__xva[''__co1''];
+        let form=this.__ig1.donnees_recues.__xva[''__fo1''][nom_formulaire];
+        if(!(form.chp_mot_de_passe_utilisateur1 === form.chp_mot_de_passe_utilisateur2
+                   && form[''chp_mot_de_passe_utilisateur1''].length >= 7)
+        ){
+            return({
+                    "__xst" : __xer ,
+                    "__xme" : ''les deux mots de passe doivent être identiques et faire au moins 7 caractères ['' + this.__ig1.nl2() + '']''
+                });
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
+        const mdp=await crypte_mot( form.chp_mot_de_passe_utilisateur1 );
+        let criteres_1150={"c_chi_id_utilisateur" : chi_id_utilisateur ,"n_chp_mot_de_passe_utilisateur" : mdp};
+        let tt1150=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        UPDATE b1.tbl_utilisateurs SET 
+           `chp_mot_de_passe_utilisateur` = :n_chp_mot_de_passe_utilisateur
+        WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;
+        */
+        /*sql_inclure_fin*/ 1150 , criteres_1150 , __db1 );
+        if(tt1150.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''erreur de maj du mot de passe ['' + this.__ig1.nl2() + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async actions_et_tests_avant_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        if(__xva_avant.T0_chi_id_utilisateur === 1 && fo1.che_actif_utilisateur !== 1){
+            return({"__xst" : __xer ,"__xme" : '' l\''utilisateur 1 doit toujours être actif ['' + this.__ig1.nl2() + '']''});
+        }
+        if(__xva_avant.T0_chi_id_utilisateur === 1 && fo1.chx_acces_utilisateur !== 1){
+            return({"__xst" : __xer ,"__xme" : '' l\''utilisateur 1 doit toujours être sur l\''accès 1 ['' + this.__ig1.nl2() + '']''});
+        }
+        if(fo1.chi_id_utilisateur !== 1 && fo1.chx_acces_utilisateur === 1){
+            return({"__xst" : __xer ,"__xme" : '' seul l\''utilisateur 1 peut avoir l\''accès 1 ['' + this.__ig1.nl2() + '']''});
+        }
+        if(fo1.chi_id_utilisateur === 2 && fo1.chx_acces_utilisateur !== 2){
+            return({"__xst" : __xer ,"__xme" : '' admin doit avoir l\''accès 2 ['' + this.__ig1.nl2() + '']''});
+        }
+        if(fo1.chi_id_utilisateur !== 2 && fo1.chx_acces_utilisateur === 2){
+            return({"__xst" : __xer ,"__xme" : '' seul admin doit avoir l\''accès 2 ['' + this.__ig1.nl2() + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async tests_avant_creer( mat , d , fo1 , __db1 ){
+        if(fo1.chi_id_utilisateur !== 1 && fo1.chx_acces_utilisateur === 1){
+            return({"__xst" : __xer ,"__xme" : '' seul dev peut avoir l\''accès 1 ['' + this.__ig1.nl2() + '']''});
+        }
+        if(fo1.chi_id_utilisateur !== 2 && fo1.chx_acces_utilisateur === 2){
+            return({"__xst" : __xer ,"__xme" : '' seul admin peut avoir l\''accès 2 ['' + this.__ig1.nl2() + '']''});
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d , __db1=null ){
+        if(!this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        }
+        this.__ig1.donnees_recues.__xva[''__complements_sous_liste''][''acces_pas_dans'']=''(-1)'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste''][''acces_pas_dans'']=''(1,2)'';
+        }
+        return(await this.filtre1( mat , d , __db1 ));
+    }
+}','0',NULL,'les utilisteurs','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1057','menus1_s.js','definition_de_classe(
+   nom_classe(menus1),
+   contenu(
+      #(
+        =========================== extrait =========================================================================
+      ),
+      méthode(
+         definition(nom(recupere_methodes1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            declare_variable(chi_id_autorisation,0),
+            declare_variable(l01,mat.length),
+            boucle(
+               initialisation(declare_variable(i,plus(d,1))),
+               condition(inf(i,l01)),
+               increment(affecte(i,mat[i][12])),
+               faire(
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''chi_id_autorisation''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              ),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(4)
+                                 ),
+                                 0
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              chi_id_autorisation,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(chi_id_autorisation,0)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''la valeur pour "autorisation" doit être renseignée ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               __db1,
+               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_de_travail)))
+            ),
+            declare_variable(criteres_select_1141,obj(("T0_chi_id_autorisation",chi_id_autorisation))),
+            declare_variable(
+               tt1141,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1141),
+                     p(criteres_select_1141),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1141.__xst,__xsu)),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",tt1141.__xme)))
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(tt1141[__xva][0]),p(''T2_che_binaire_source'')),1)
+                  ),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''on ne peut pas récupérer les méthodes d\''un fichier binaire ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               chemin_fichier,
+               concat(''../rev_'',this.__ig1.donnees_retournees.chi_id_projet,''/__programmes/'',tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source'')))
+            ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(
+                        appelf(
+                           element(tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source''))),
+                           nomf(substr),
+                           p(
+                              moins(tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source''),prop(length)),3)
+                           )
+                        ),
+                        ''.js''
+                     )
+                  ),
+                  alors(
+                     #(
+                       si c''est un source js, on retource le source et on fera le traitement dans c_menus1.js
+                     ),
+                     choix(
+                        si(
+                           condition(
+                              non(
+                                 await(appelf(element(this.__ig1),nomf(is_file),p(chemin_fichier)))
+                              )
+                           ),
+                           alors(
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    (
+                                       "__xme",
+                                       concat('' erreur sur la construction du chemin ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     ),
+                     affecte(
+                        tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''cht_genere_source'')),
+                        await(appelf(element(this.__ig1),nomf(file_get_contents),p(chemin_fichier)))
+                     ),
+                     affecte(tableau(nomt(this.__ig1.donnees_retournees[__xva]),p(''chp_nom_source'')),tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source''))),
+                     retourner(obj(("__xst",__xsu)))
+                  )
+               )
+            ),
+            retourner(
+               obj(
+                  ("__xst",__xer),
+                  (
+                     "__xme",
+                     concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================== extrait =========================================================================
+      ),
+      méthode(
+         definition(
+            nom(tests_et_actions_apres_modifier),
+            asynchrone(),
+            argument(mat),
+            argument(d),
+            argument(fo1),
+            argument(__xva_avant),
+            argument(__db1)
+         ),
+         contenu(
+            #(
+              après maj du menu, on met à jour le tri du menu
+            ),
+            declare_variable(
+               criteres_select_1141,
+               obj(
+                  ("T0_chi_id_autorisation",tableau(nomt(fo1),p(''chx_autorisation_menu'')))
+               )
+            ),
+            declare_variable(
+               tt1141,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1141),
+                     p(criteres_select_1141),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1141.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''enregistrement non trouvé : aucune modification effectuée ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1( ''tt1141='' , tt1141[__xva][0] ); ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(tableau(nomt(tt1141[__xva][0]),p(''T0_chx_acces_autorisation'')),null)
+                  ),
+                  alors(
+                     #( c''est un menu qui est pour les utilisateurs non connectés ),
+                     affecte(tableau(nomt(tt1141[__xva][0]),p(''T0_chx_acces_autorisation'')),0),
+                     #( return({"__xst" : __xsu}); )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(
+                     egalstricte(
+                        appelf(
+                           element(tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source''))),
+                           nomf(slice),
+                           p(-5)
+                        ),
+                        ''_s.js''
+                     )
+                  ),
+                  alors(
+                     retourner(obj(("__xst",__xer),("__xme",''l\''autorisation de ce menu pointe sur un source serveur et devrait pointer sur un source client'')))
+                  )
+               )
+            ),
+            declare_variable(
+               criteres_1136,
+               obj(
+                  #(  ),
+                  ("T0_chi_id_acces",tableau(nomt(tt1141[__xva][0]),p(''T0_chx_acces_autorisation'')))
+               )
+            ),
+            declare_variable(
+               tt1136,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1136),
+                     p(criteres_1136),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1136.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( this.__ig1.ma_trace1( ''tt1136='' , tt1136[__xva] ); ),
+            declare_variable(
+               json_de_l_acces,
+               appelf(
+                  element(JSON),
+                  nomf(parse),
+                  p(tableau(nomt(tt1136[__xva][0]),p(''T0_cht_parametres_acces'')))
+               )
+            ),
+            #( this.__ig1.ma_trace1(''json_de_l_acces='',json_de_l_acces); ),
+            declare_variable(le_json_du_menu,null),
+            choix(
+               si(
+                  condition(egalstricte(Typeof(json_de_l_acces.le_json_du_menu),''string'')),
+                  alors(
+                     affecte(le_json_du_menu,appelf(element(JSON),nomf(parse),p(json_de_l_acces.le_json_du_menu)))
+                  )
+               ),
+               sinon(alors(affecte(le_json_du_menu,json_de_l_acces.le_json_du_menu)))
+            ),
+            #( this.__ig1.ma_trace1(''le_json_du_menu='',JSON.stringify(le_json_du_menu,null,2)); ),
+            #(
+              {
+              "id_interne": 26,
+              "id_interne_parent": 22,
+              "replie": 0,
+              "contient_des_enfants": 0,
+              "contenu": "php",
+              "attributs": {
+              "data-chi_id_source": "522",
+              "data-chp_nom_source": "x_ecran_rev_vers_php1_c.js",
+              "data-chp_methode_menu": "ecran_rev_php",
+              "data-chi_id_menu": "4",
+              "data-cht_initialisation_menu": "null",
+              "data-chp_titre_menu": "convertion de php",
+              "data-cht_condition_js_menu": "null",
+              "data-cht_condition_menu": "null",
+              "data-chx_autorisation_menu": "40"
+              }
+              },
+            ),
+            boucle_sur_objet_dans(
+               pourChaque(dans(declare_variable(i,null()),le_json_du_menu)),
+               faire(
+                  #( this.__ig1.ma_trace1(''le_json_du_menu[i].attributs='',le_json_du_menu[i].attributs); ),
+                  choix(
+                     si(
+                        condition(
+                           et(
+                              appelf(element(le_json_du_menu[i].attributs),nomf(hasOwnProperty),p(''data-chi_id_menu'')),
+                              egalstricte(
+                                 appelf(
+                                    nomf(parseInt),
+                                    p(tableau(nomt(le_json_du_menu[i].attributs),p(''data-chi_id_menu''))),
+                                    p(10)
+                                 ),
+                                 appelf(
+                                    nomf(parseInt),
+                                    p(tableau(nomt(fo1),p(''chi_id_menu''))),
+                                    p(10)
+                                 )
+                              )
+                           )
+                        ),
+                        alors(
+                           #( this.__ig1.ma_trace1(''avant le_json_du_menu[i]='',le_json_du_menu[i]); ),
+                           affecte(le_json_du_menu[i].contenu,tableau(nomt(fo1),p(''cht_libelle_menu''))),
+                           affecte(tableau(nomt(le_json_du_menu[i].attributs),p(''data-chi_id_source'')),tableau(nomt(tt1141[__xva][0]),p(''T0_chx_source_autorisation''))),
+                           affecte(tableau(nomt(le_json_du_menu[i].attributs),p(''data-chp_nom_source'')),tableau(nomt(tt1141[__xva][0]),p(''T2_chp_nom_source''))),
+                           affecte(tableau(nomt(le_json_du_menu[i].attributs),p(''data-chp_methode_menu'')),tableau(nomt(fo1),p(''chp_methode_menu''))),
+                           affecte(
+                              tableau(nomt(le_json_du_menu[i].attributs),p(''data-chi_id_menu'')),
+                              appelf(
+                                 nomf(parseInt),
+                                 p(tableau(nomt(fo1),p(''chi_id_menu''))),
+                                 p(10)
+                              )
+                           ),
+                           affecte(tableau(nomt(le_json_du_menu[i].attributs),p(''data-chp_titre_menu'')),tableau(nomt(fo1),p(''chp_titre_menu''))),
+                           affecte(
+                              tableau(nomt(le_json_du_menu[i].attributs),p(''data-cht_initialisation_menu'')),
+                              testEnLigne(
+                                 condition(
+                                    egalstricte(tableau(nomt(fo1),p(''cht_initialisation_menu'')),'''')
+                                 ),
+                                 siVrai(null),
+                                 siFaux(tableau(nomt(fo1),p(''cht_initialisation_menu'')))
+                              )
+                           ),
+                           affecte(
+                              tableau(nomt(le_json_du_menu[i].attributs),p(''data-cht_condition_js_menu'')),
+                              testEnLigne(
+                                 condition(
+                                    egalstricte(tableau(nomt(fo1),p(''cht_condition_js_menu'')),'''')
+                                 ),
+                                 siVrai(null),
+                                 siFaux(tableau(nomt(fo1),p(''cht_condition_js_menu'')))
+                              )
+                           ),
+                           affecte(
+                              tableau(nomt(le_json_du_menu[i].attributs),p(''data-cht_condition_menu'')),
+                              testEnLigne(
+                                 condition(
+                                    egalstricte(tableau(nomt(fo1),p(''cht_condition_menu'')),'''')
+                                 ),
+                                 siVrai(null),
+                                 siFaux(tableau(nomt(fo1),p(''cht_condition_menu'')))
+                              )
+                           ),
+                           #( this.__ig1.ma_trace1(''après le_json_du_menu[i]='',le_json_du_menu[i]); ),
+                           affecte(json_de_l_acces.le_json_du_menu,le_json_du_menu),
+                           declare_variable(
+                              nouveau_json_texte,
+                              appelf(
+                                 element(JSON),
+                                 nomf(stringify),
+                                 p(json_de_l_acces),
+                                 p(null),
+                                 p(2)
+                              )
+                           ),
+                           #( this.__ig1.ma_trace1(''nouveau_json_texte='' , nouveau_json_texte ); ),
+                           declare_variable(
+                              criteres_1154,
+                              obj(
+                                 ("c_chi_id_acces",tableau(nomt(tt1141[__xva][0]),p(''T0_chx_acces_autorisation''))),
+                                 ("n_cht_parametres_acces",nouveau_json_texte)
+                              )
+                           ),
+                           declare_variable(
+                              tt1154,
+                              await(
+                                 appelf(
+                                    element(this.__ig1),
+                                    nomf(sql_iij),
+                                    p(1154),
+                                    p(criteres_1154),
+                                    p(__db1)
+                                 )
+                              )
+                           ),
+                           choix(
+                              si(
+                                 condition(diffstricte(tt1154.__xst,__xsu)),
+                                 alors(
+                                    retourner(
+                                       obj(
+                                          ("__xst",__xer),
+                                          (
+                                             "__xme",
+                                             concat(''['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                                          )
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #( l''id acces qui est passé au module acces pour régénération du menu ),
+            affecte(tableau(nomt(this.__ig1.donnees_recues[__xva]),p(''chi_id_acces'')),tableau(nomt(tt1141[__xva][0]),p(''T0_chx_acces_autorisation''))),
+            declare_variable(
+               m,
+               await(appelf(nomf(import),p(''./acces1_s.js'')))
+            ),
+            declare_variable(
+               o,
+               new(
+                  appelf(
+                     nomf(tableau(nomt(m),p(''acces1''))),
+                     p(this.__ig1)
+                  )
+               )
+            ),
+            declare_variable(
+               obj,
+               await(
+                  appelf(
+                     element(o),
+                     nomf(produire_le_menu),
+                     p(mat),
+                     p(d),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''erreur de génération du menu ['',appelf(element(this.__ig1),nomf(nl2),p()))
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(egalstricte(this.__ig1.donnees_retournees._CA_,this.__ig1.donnees_retournees.chi_id_projet)),
+                  alors(
+                     await(appelf(element(this.__ig1),nomf(obtenir_les_menus),p(mat),p(d)))
+                  )
+               )
+            ),
+            retourner(obj(("__xst",__xsu)))
+         )
+      ),
+      #(
+        =========================================================================================================
+      ),
+      méthode(
+         definition(nom(liste1),asynchrone(),argument(mat),argument(d)),
+         contenu(
+            affecte(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste'')),obj()),
+            affecte(
+               tableau(
+                  nomt(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste''))),
+                  p(''acces_pas_dans'')
+               ),
+               ''-1''
+            ),
+            choix(
+               si(
+                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
+                  alors(
+                     affecte(
+                        tableau(
+                           nomt(tableau(nomt(this.__ig1.donnees_recues.__xva),p(''__complements_sous_liste''))),
+                           p(''acces_pas_dans'')
+                        ),
+                        ''1,2''
+                     )
+                  )
+               )
+            ),
+            retourner(
+               await(appelf(element(this),nomf(filtre1),p(mat),p(d)))
+            )
+         )
+      )
+   )
+)','class menus1{
+    /*
+      =========================== extrait =========================================================================
+    */
+    async recupere_methodes1( mat , d ){
+        let chi_id_autorisation=0;
+        let l01=mat.length;
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === ''chi_id_autorisation''
+                   && mat[i][2] === ''f''
+                   && mat[i][8] === 1
+                   && mat[i + 1][2] === ''c''
+                   && mat[i + 1][4] === 0
+            ){
+                chi_id_autorisation=parseInt( mat[i + 1][1] , 10 );
+            }
+        }
+        if(chi_id_autorisation === 0){
+            return({"__xst" : __xer ,"__xme" : ''la valeur pour "autorisation" doit être renseignée ['' + this.__ig1.nl2() + '']''});
+        }
+        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
+        let criteres_select_1141={"T0_chi_id_autorisation" : chi_id_autorisation};
+        let tt1141=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_autorisation` , `T0`.`chx_acces_autorisation` , `T0`.`chx_source_autorisation` , `T0`.`che_pour_sous_liste_autorisation` , `T1`.`chp_nom_acces` , 
+        `T2`.`chp_nom_source` , `T2`.`che_binaire_source` , `T2`.`chx_dossier_id_source`
+         FROM b1.tbl_autorisations T0
+         LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_autorisation
+        
+         LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T0.chx_source_autorisation
+        
+        WHERE `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation
+        ;
+        */
+        /*sql_inclure_fin*/ 1141 , criteres_select_1141 , __db1 );
+        if(tt1141.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : tt1141.__xme});
+        }
+        if(tt1141[__xva][0][''T2_che_binaire_source''] === 1){
+            return({"__xst" : __xer ,"__xme" : ''on ne peut pas récupérer les méthodes d\''un fichier binaire ['' + this.__ig1.nl2() + '']''});
+        }
+        let chemin_fichier=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__programmes/'' + tt1141[__xva][0][''T2_chp_nom_source''];
+        if(tt1141[__xva][0][''T2_chp_nom_source''].substr( tt1141[__xva][0][''T2_chp_nom_source''].length - 3 ) === ''.js''){
+            /*
+              si c''est un source js, on retource le source et on fera le traitement dans c_menus1.js
+            */
+            if(!(await this.__ig1.is_file( chemin_fichier ))){
+                return({"__xst" : __xer ,"__xme" : '' erreur sur la construction du chemin ['' + this.__ig1.nl2() + '']''});
+            }
+            this.__ig1.donnees_retournees[__xva][''cht_genere_source'']=await this.__ig1.file_get_contents( chemin_fichier );
+            this.__ig1.donnees_retournees[__xva][''chp_nom_source'']=tt1141[__xva][0][''T2_chp_nom_source''];
+            return({"__xst" : __xsu});
+        }
+        return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+    }
+    /*
+      =========================== extrait =========================================================================
+    */
+    async tests_et_actions_apres_modifier( mat , d , fo1 , __xva_avant , __db1 ){
+        /*
+          après maj du menu, on met à jour le tri du menu
+        */
+        let criteres_select_1141={"T0_chi_id_autorisation" : fo1[''chx_autorisation_menu'']};
+        let tt1141=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_autorisation` , `T0`.`chx_acces_autorisation` , `T0`.`chx_source_autorisation` , `T0`.`che_pour_sous_liste_autorisation` , `T1`.`chp_nom_acces` , 
+        `T2`.`chp_nom_source` , `T2`.`che_binaire_source` , `T2`.`chx_dossier_id_source`
+         FROM b1.tbl_autorisations T0
+         LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_autorisation
+        
+         LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T0.chx_source_autorisation
+        
+        WHERE `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation
+        ;
+        */
+        /*sql_inclure_fin*/ 1141 , criteres_select_1141 , __db1 );
+        if(tt1141.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''enregistrement non trouvé : aucune modification effectuée ['' + this.__ig1.nl2() + '']''});
+        }
+        /* this.__ig1.ma_trace1( ''tt1141='' , tt1141[__xva][0] ); */
+        if(tt1141[__xva][0][''T0_chx_acces_autorisation''] === null){
+            /* c''est un menu qui est pour les utilisateurs non connectés */
+            tt1141[__xva][0][''T0_chx_acces_autorisation'']=0;
+            /* return({"__xst" : __xsu}); */
+        }
+        if(tt1141[__xva][0][''T2_chp_nom_source''].slice( -5 ) === ''_s.js''){
+            return({"__xst" : __xer ,"__xme" : ''l\''autorisation de ce menu pointe sur un source serveur et devrait pointer sur un source client''});
+        }
+        let criteres_1136={
+             /*  */
+            "T0_chi_id_acces" : tt1141[__xva][0][''T0_chx_acces_autorisation'']
+        };
+        let tt1136=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_acces` , `T0`.`chp_nom_acces` , `T0`.`chx_groupe_acces` , `T0`.`chx_metier_acces` , `T0`.`cht_parametres_acces` , 
+        `T1`.`chp_nom_groupe` , `T2`.`chp_nom_metier` , `T0`.`che_actif_acces`
+         FROM b1.tbl_acces T0
+         LEFT JOIN b1.tbl_groupes T1 ON T1.chi_id_groupe = T0.chx_groupe_acces
+        
+         LEFT JOIN b1.tbl_metiers T2 ON T2.chi_id_metier = T0.chx_metier_acces
+        
+        WHERE `T0`.`chi_id_acces` = :T0_chi_id_acces
+        ;
+        */
+        /*sql_inclure_fin*/ 1136 , criteres_1136 , __db1 );
+        if(tt1136.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+        }
+        /* this.__ig1.ma_trace1( ''tt1136='' , tt1136[__xva] ); */
+        let json_de_l_acces=JSON.parse( tt1136[__xva][0][''T0_cht_parametres_acces''] );
+        /* this.__ig1.ma_trace1(''json_de_l_acces='',json_de_l_acces); */
+        let le_json_du_menu=null;
+        if( typeof json_de_l_acces.le_json_du_menu === ''string''){
+            le_json_du_menu=JSON.parse( json_de_l_acces.le_json_du_menu );
+        }else{
+            le_json_du_menu=json_de_l_acces.le_json_du_menu;
+        }
+        /* this.__ig1.ma_trace1(''le_json_du_menu='',JSON.stringify(le_json_du_menu,null,2)); */
+        /*
+          {
+          "id_interne": 26,
+          "id_interne_parent": 22,
+          "replie": 0,
+          "contient_des_enfants": 0,
+          "contenu": "php",
+          "attributs": {
+          "data-chi_id_source": "522",
+          "data-chp_nom_source": "x_ecran_rev_vers_php1_c.js",
+          "data-chp_methode_menu": "ecran_rev_php",
+          "data-chi_id_menu": "4",
+          "data-cht_initialisation_menu": "null",
+          "data-chp_titre_menu": "convertion de php",
+          "data-cht_condition_js_menu": "null",
+          "data-cht_condition_menu": "null",
+          "data-chx_autorisation_menu": "40"
+          }
+          },
+        */
+        for(let i in le_json_du_menu){
+            /* this.__ig1.ma_trace1(''le_json_du_menu[i].attributs='',le_json_du_menu[i].attributs); */
+            if(le_json_du_menu[i].attributs.hasOwnProperty( ''data-chi_id_menu'' )
+                   && parseInt( le_json_du_menu[i].attributs[''data-chi_id_menu''] , 10 ) === parseInt( fo1[''chi_id_menu''] , 10 )
+            ){
+                /* this.__ig1.ma_trace1(''avant le_json_du_menu[i]='',le_json_du_menu[i]); */
+                le_json_du_menu[i].contenu=fo1[''cht_libelle_menu''];
+                le_json_du_menu[i].attributs[''data-chi_id_source'']=tt1141[__xva][0][''T0_chx_source_autorisation''];
+                le_json_du_menu[i].attributs[''data-chp_nom_source'']=tt1141[__xva][0][''T2_chp_nom_source''];
+                le_json_du_menu[i].attributs[''data-chp_methode_menu'']=fo1[''chp_methode_menu''];
+                le_json_du_menu[i].attributs[''data-chi_id_menu'']=parseInt( fo1[''chi_id_menu''] , 10 );
+                le_json_du_menu[i].attributs[''data-chp_titre_menu'']=fo1[''chp_titre_menu''];
+                le_json_du_menu[i].attributs[''data-cht_initialisation_menu'']=fo1[''cht_initialisation_menu''] === '''' ? ( null ) : ( fo1[''cht_initialisation_menu''] );
+                le_json_du_menu[i].attributs[''data-cht_condition_js_menu'']=fo1[''cht_condition_js_menu''] === '''' ? ( null ) : ( fo1[''cht_condition_js_menu''] );
+                le_json_du_menu[i].attributs[''data-cht_condition_menu'']=fo1[''cht_condition_menu''] === '''' ? ( null ) : ( fo1[''cht_condition_menu''] );
+                /* this.__ig1.ma_trace1(''après le_json_du_menu[i]='',le_json_du_menu[i]); */
+                json_de_l_acces.le_json_du_menu=le_json_du_menu;
+                let nouveau_json_texte=JSON.stringify( json_de_l_acces , null , 2 );
+                /* this.__ig1.ma_trace1(''nouveau_json_texte='' , nouveau_json_texte ); */
+                let criteres_1154={"c_chi_id_acces" : tt1141[__xva][0][''T0_chx_acces_autorisation''] ,"n_cht_parametres_acces" : nouveau_json_texte};
+                let tt1154=await this.__ig1.sql_iij(
+                /*sql_inclure_deb*/ /*#
+                UPDATE b1.tbl_acces SET 
+                   `cht_parametres_acces` = :n_cht_parametres_acces
+                WHERE `chi_id_acces` = :c_chi_id_acces ;
+                */
+                /*sql_inclure_fin*/ 1154 , criteres_1154 , __db1 );
+                if(tt1154.__xst !== __xsu){
+                    return({"__xst" : __xer ,"__xme" : ''['' + this.__ig1.nl2() + '']''});
+                }
+            }
+        }
+        /* l''id acces qui est passé au module acces pour régénération du menu */
+        this.__ig1.donnees_recues[__xva][''chi_id_acces'']=tt1141[__xva][0][''T0_chx_acces_autorisation''];
+        let m=await import( ''./acces1_s.js'' );
+        let o=new m[''acces1'']( this.__ig1 );
+        let obj=await o.produire_le_menu( mat , d , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''erreur de génération du menu ['' + this.__ig1.nl2()});
+        }
+        if(this.__ig1.donnees_retournees._CA_ === this.__ig1.donnees_retournees.chi_id_projet){
+            await this.__ig1.obtenir_les_menus( mat , d );
+        }
+        return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    async liste1( mat , d ){
+        this.__ig1.donnees_recues.__xva[''__complements_sous_liste'']={};
+        this.__ig1.donnees_recues.__xva[''__complements_sous_liste''][''acces_pas_dans'']=''-1'';
+        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
+            this.__ig1.donnees_recues.__xva[''__complements_sous_liste''][''acces_pas_dans'']=''1,2'';
+        }
+        return(await this.filtre1( mat , d ));
+    }
+}','0',NULL,'les menus','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0');
 /*================================================================================ FIN BLOC TABLE tbl_sources offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_autorisations offset 0 (53) */
-INSERT INTO tbl_autorisations (  chi_id_autorisation ,  chx_source_autorisation ,  chx_acces_autorisation ,  che_pour_sous_liste_autorisation ) VALUES
-('1','1011','1','0'),
-('3','101','1','0'),
-('4','105','1','0'),
-('5','96','1','0'),
-('6','107','1','0'),
-('7','99','1','0'),
-('9','94','1','0'),
-('10','88','1','0'),
-('11','991','1','0'),
-('12','88','2','0'),
-('13','1011','2','0'),
-('14','89','2','0'),
-('15','1012','2','0'),
-('16','98','1','0'),
-('17','106','1','0'),
-('18','95','1','0'),
-('19','108','1','0'),
-('20','97','1','0'),
-('21','1012','1','0'),
-('22','992','1','0'),
-('23','102','1','0'),
-('24','89','1','0'),
-('25','94','2','0'),
-('27','96','2','0'),
-('28','97','2','0'),
-('29','99','2','0'),
-('30','98','2','0'),
-('31','105','2','0'),
-('32','106','2','0'),
-('33','107','2','0'),
-('34','108','2','0'),
-('35','102','2','0'),
-('36','101','2','0'),
-('38','1000','0','0'),
-('41','95','2','0'),
-('43','1031','1','0'),
-('44','1032','1','0'),
-('45','1014','2','1'),
-('46','1015','2','1'),
-('47','1016','2','0'),
-('48','1017','2','0'),
-('49','1019','1','0'),
-('50','1020','1','0'),
-('51','1021','1','0'),
-('52','1022','1','0'),
-('53','1023','1','0'),
-('54','1024','1','0'),
-('55','1023','2','0'),
-('56','1024','2','0'),
-('57','1033','1','1'),
-('58','1034','1','1'),
-('59','1019','2','0'),
-('60','1020','2','0');
-/*================================================================================ FIN BLOC TABLE tbl_autorisations offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_menus offset 0 (22) */
-INSERT INTO tbl_menus (  chi_id_menu ,  cht_libelle_menu ,  chp_titre_menu ,  chx_autorisation_menu ,  chp_methode_menu ,  cht_initialisation_menu ,  cht_condition_menu ,  cht_condition_js_menu ) VALUES
-('1','mes tâches','tâches','1','entree_module',NULL,NULL,NULL),
-('2','sources','sources','43','entree_module',NULL,NULL,NULL),
-('3','utilisateurs','utilisateurs','3','entree_module',NULL,NULL,NULL),
-('4','autorisations','autorisations','4','entree_module',NULL,NULL,NULL),
-('5','métier','métier','5','entree_module',NULL,NULL,NULL),
-('6','menus','menus','6','entree_module',NULL,NULL,NULL),
-('7','accès','accès','7','entree_module',NULL,NULL,NULL),
-('8','<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><g style="stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;" transform="   "><circle cx="0" cy="-10" r="34"></circle><path d=" M -43 46 C -30 20 30 20 43 46 "></path><circle cx="-10" cy="-15" r="5"></circle><circle cx="10" cy="-15" r="5"></circle><path d=" M -10 0 C -15 10 15 10 10 0"></path><path d=" M 0 -10 V 0"></path><path d=" M -15 -15 H -30"></path><path d=" M 15 -15 H 30"></path><path d=" M -5 -15 c 0 -5 10 -5 10 0"></path></g><path d=" M -50 -50 h 100 v 100 h -100 v -100 " stroke="rgb(0, 0, 0)" stroke-width="0" fill="transparent" stroke-linejoin="round" stroke-linecap="round" transform="" style="stroke:black;fill:transparent;stroke-width:0.1;"></path></svg>','mes coordonnées','10','entree_module',NULL,NULL,NULL),
-('9','groupes','groupes','9','entree_module',NULL,NULL,NULL),
-('10','les tâches','les tâches','11','entree_module',NULL,NULL,NULL),
-('11','<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><g style="stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;" transform="   "><circle cx="0" cy="-10" r="34"></circle><path d=" M -43 46 C -30 20 30 20 43 46 "></path><circle cx="-10" cy="-15" r="5"></circle><circle cx="10" cy="-15" r="5"></circle><path d=" M -10 0 C -15 10 15 10 10 0"></path><path d=" M 0 -10 V 0"></path><path d=" M -15 -15 H -30"></path><path d=" M 15 -15 H 30"></path><path d=" M -5 -15 c 0 -5 10 -5 10 0"></path></g><path d=" M -50 -50 h 100 v 100 h -100 v -100 " stroke="rgb(0, 0, 0)" stroke-width="0" fill="transparent" stroke-linejoin="round" stroke-linecap="round" transform="" style="stroke:black;fill:transparent;stroke-width:0.1;"></path></svg>','mes coordonnées','12','entree_module',NULL,NULL,NULL),
-('12','mes tâches','tâches','13','entree_module',NULL,NULL,NULL),
-('13','groupes','groupes','25','entree_module',NULL,NULL,NULL),
-('14','métier','métier','27','entree_module',NULL,NULL,NULL),
-('15','accès','accès','29','entree_module',NULL,NULL,NULL),
-('16','autorisations','autorisations','31','entree_module',NULL,NULL,NULL),
-('17','à propos','à propos','38','entree_module',NULL,NULL,NULL),
-('18','menus','menus','33','entree_module',NULL,NULL,NULL),
-('19','utilisateurs','utilisateurs','36','entree_module',NULL,NULL,NULL),
-('20','acteurs','utilisateurs','47','entree_module',NULL,NULL,NULL),
-('21','paramètres','paramètres','49','entree_module',NULL,NULL,NULL),
-('22','param1','param1','59','entree_module',NULL,NULL,NULL);
-/*================================================================================ FIN BLOC TABLE tbl_menus offset 0 */
-
-
-/*========================================================================================================================*/
-
-/*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (1) */
-INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
-('1','',NULL,NULL,'0','1','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','0');
-/*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */
 
 
 /*========================================================================================================================*/
@@ -9702,200 +18667,135 @@ INSERT INTO tbl_bdds (  chi_id_basedd ,  chp_rev_travail_basedd ,  chp_fournisse
    genre_meta(base_de_données),
    default_charset(''''),
    collate(''''),
-   transform_base_sur_svg(translate(-58.5,-57.5))
+   transform_base_sur_svg(translate(112.5,-21.5))
 ),
 créer_table(
-   nom_de_la_table(''tbl_televersements''),
+   nom_de_la_table(''tbl_taches''),
    meta(
-      nom_de_la_table(''tbl_televersements''),
-      table(''tbl_televersements''),
+      nom_de_la_table(''tbl_taches''),
+      table(''tbl_taches''),
       genre_meta(table_de_base),
       rang_de_la_table(0),
-      permet_la_gestion_de(''televersement''),
-      distinction_pour_liste(''liste des televersements''),
-      distinction_pour_isad(''d\''un televersement''),
-      transform_base_sur_svg(translate(897,553))
+      permet_la_gestion_de(''tâche''),
+      distinction_pour_liste(''liste des tâches''),
+      distinction_pour_isad(''d\''une tâche''),
+      fonctions_coherence_sql1(''(et(supegal(che_priorite_tache,0),infegal(che_priorite_tache,99)))''),
+      transform_base_sur_svg(translate(866,414))
    ),
    champs(
       champ(
-         nom_du_champ(''chi_id_televersement''),
+         nom_du_champ(''chi_id_tache''),
          espece_du_champ(INTEGER),
          primary_key(1),
          non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chi_id_televersement''),
+            nom_du_champ(''chi_id_tache''),
             nom_bref_du_champ(''id''),
             libelle_du_champ(''id''),
+            entete_distant_du_champ(''id tâche''),
             typologie(chi),
             genre(2)
          )
       ),
       champ(
-         nom_du_champ(''che_bdd_televersement''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che_bdd_televersement''),
-            nom_bref_du_champ(''ref bdd''),
-            libelle_du_champ(''ref bdd''),
-            typologie(che),
-            genre(9)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_nom_table_televersement''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(64),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_nom_table_televersement''),
-            nom_bref_du_champ(''nom de la table''),
-            libelle_du_champ(''nom de la table''),
-            typologie(chp),
-            genre(3),
-            longueur_du_champ(64)
-         )
-      ),
-      champ(
-         nom_du_champ(''che_id_element_televersement''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che_id_element_televersement''),
-            nom_bref_du_champ(''id element''),
-            libelle_du_champ(''id element''),
-            typologie(che),
-            genre(9)
-         )
-      ),
-      champ(
-         nom_du_champ(''chx_utilisateur_televersement''),
+         nom_du_champ(''chx_utilisateur_tache''),
          espece_du_champ(INTEGER),
          non_nulle(1),
          references(tbl_utilisateurs,chi_id_utilisateur),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chx_utilisateur_televersement''),
+            nom_du_champ(''chx_utilisateur_tache''),
             nom_bref_du_champ(''utilisateur''),
             libelle_du_champ(''utilisateur''),
+            entete_distant_du_champ(''utilisateur tâche''),
             typologie(chx),
-            genre(4),
-            reference_externe(3,''tbl_utilisateurs'',''chi_id_utilisateur'')
+            genre(18)
          )
       ),
       champ(
-         nom_du_champ(''chp_champ_cle_televersement''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(64),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_champ_cle_televersement''),
-            nom_bref_du_champ(''champ cle''),
-            libelle_du_champ(''champ cle''),
-            typologie(chp),
-            genre(3),
-            longueur_du_champ(64)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_nom_original_televersement''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(255),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_nom_original_televersement''),
-            nom_bref_du_champ(''nom original''),
-            libelle_du_champ(''nom original''),
-            typologie(chp),
-            genre(17),
-            longueur_du_champ(255)
-         )
-      ),
-      champ(
-         nom_du_champ(''che_poids_televersement''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che_poids_televersement''),
-            nom_bref_du_champ(''poids''),
-            libelle_du_champ(''poids''),
-            typologie(che),
-            genre(9)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_nom_fichier_sur_disque_televersement''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(255),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_nom_fichier_sur_disque_televersement''),
-            nom_bref_du_champ(''nom fichier sur disque''),
-            libelle_du_champ(''nom fichier sur disque''),
-            typologie(chp),
-            genre(17),
-            longueur_du_champ(255)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_nom_du_dossier_televersement''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(255),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_nom_du_dossier_televersement''),
-            nom_bref_du_champ(''nom du dossier''),
-            libelle_du_champ(''nom du dossier''),
-            typologie(chp),
-            genre(17),
-            longueur_du_champ(255)
-         )
-      ),
-      champ(
-         nom_du_champ(''cht_comm_glob_televersement''),
+         nom_du_champ(''chp_texte_tache''),
          espece_du_champ(TEXT),
-         longueur_du_champ(3.100),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
+         non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''cht_comm_glob_televersement''),
-            nom_bref_du_champ(''commentaire global''),
-            libelle_du_champ(''commentaire global''),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(3.100)
+            nom_du_champ(''chp_texte_tache''),
+            nom_bref_du_champ(''texte''),
+            libelle_du_champ(''texte''),
+            entete_distant_du_champ(''texte tâche''),
+            typologie(chi),
+            genre(11),
+            est_libelle_lien(1),
+            longueur_du_champ(10.200)
          )
       ),
       champ(
-         nom_du_champ(''chp_comm_fichier_televersement''),
+         nom_du_champ(''che_priorite_tache''),
+         espece_du_champ(INTEGER),
+         longueur_du_champ(2),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che_priorite_tache''),
+            nom_bref_du_champ(''priorité''),
+            libelle_du_champ(''priorité''),
+            suggestion_du_champ(
+               ''00'',
+               ''20'',
+               ''50'',
+               ''80'',
+               ''99''
+            ),
+            typologie(chi),
+            genre(99),
+            longueur_du_champ(2)
+         )
+      ),
+      champ(
+         nom_du_champ(''chd__dtm_tache''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(255),
+         longueur_du_champ(23),
+         non_nulle(1),
          a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chp_comm_fichier_televersement''),
-            nom_bref_du_champ(''commentaire fichier''),
-            libelle_du_champ(''commentaire fichier''),
-            typologie(chp),
-            genre(24),
-            longueur_du_champ(255)
+            nom_du_champ(''chd__dtm_tache''),
+            nom_bref_du_champ('' dtm''),
+            libelle_du_champ('' dtm''),
+            entete_distant_du_champ('' dtm tâche''),
+            typologie(chd),
+            genre(16),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
          )
       ),
       champ(
-         nom_du_champ(''che_ordre_televersement''),
+         nom_du_champ(''chd__dtc_tache''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(23),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chd__dtc_tache''),
+            nom_bref_du_champ('' dtc''),
+            libelle_du_champ('' dtc''),
+            entete_distant_du_champ('' dtc tâche''),
+            typologie(chi),
+            genre(14),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
+         )
+      ),
+      champ(
+         nom_du_champ(''che__nur_tache''),
          espece_du_champ(INTEGER),
          non_nulle(1),
          a_une_valeur_par_defaut(1),
@@ -9903,31 +18803,205 @@ créer_table(
          valeur_par_defaut(0),
          meta(
             genre_meta(champ),
-            nom_du_champ(''che_ordre_televersement''),
-            nom_bref_du_champ(''ordre''),
-            libelle_du_champ(''ordre''),
-            suggestion_du_champ(''''),
-            description_du_champ(''''),
+            nom_du_champ(''che__nur_tache''),
+            nom_bref_du_champ('' nur''),
+            libelle_du_champ('' nur''),
+            entete_distant_du_champ('' nur tâche''),
             typologie(che),
-            genre(9)
+            genre(15),
+            masquer_champ_dans_svg(1)
+         )
+      ),
+      verifier_contrainte(
+         (et(supegal(che_priorite_tache,0),infegal(che_priorite_tache,99)))
+      )
+   )
+),
+créer_table(
+   nom_de_la_table(''tbl_parametres''),
+   meta(
+      nom_de_la_table(''tbl_parametres''),
+      table(''tbl_parametres''),
+      genre_meta(table_de_base),
+      rang_de_la_table(1),
+      permet_la_gestion_de(''paramètre''),
+      distinction_pour_liste(''liste des paramètres''),
+      distinction_pour_isad(''d\''un paramètre''),
+      fonctions_spéciales1(''ne_pas_supprimer_id_un(10000)''),
+      transform_base_sur_svg(translate(53,425))
+   ),
+   champs(
+      champ(
+         nom_du_champ(''chi_id_parametre''),
+         espece_du_champ(INTEGER),
+         primary_key(1),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chi_id_parametre''),
+            nom_bref_du_champ(''id''),
+            libelle_du_champ(''id du parametre''),
+            entete_distant_du_champ(''paramètre''),
+            typologie(chi),
+            genre(2)
          )
       ),
       champ(
-         nom_du_champ(''chp_mime_televersement''),
+         nom_du_champ(''chp_cle_parametre''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(32),
+         longueur_du_champ(64.2),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_cle_parametre''),
+            nom_bref_du_champ(''clé''),
+            libelle_du_champ(''clé''),
+            entete_distant_du_champ(''paramètre''),
+            typologie(chp),
+            genre(3),
+            longueur_du_champ(64.2)
+         )
+      ),
+      champ(
+         nom_du_champ(''chp_nom_parametre''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(64.2),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_nom_parametre''),
+            nom_bref_du_champ(''nom''),
+            libelle_du_champ(''nom''),
+            entete_distant_du_champ(''paramètre''),
+            typologie(chp),
+            genre(3),
+            longueur_du_champ(64.2)
+         )
+      ),
+      champ(
+         nom_du_champ(''cht_commentaire_parametre''),
+         espece_du_champ(TEXT),
+         longueur_du_champ(2.100),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''cht_commentaire_parametre''),
+            nom_bref_du_champ(''commentaire''),
+            libelle_du_champ(''commentaire''),
+            entete_distant_du_champ(''commentaire paramètre''),
+            typologie(cht),
+            genre(11),
+            longueur_du_champ(2.100)
+         )
+      ),
+      champ(
+         nom_du_champ(''cht_rev_parametre''),
+         espece_du_champ(TEXT),
+         longueur_du_champ(2.100),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''#()''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''cht_rev_parametre''),
+            nom_bref_du_champ(''rev''),
+            libelle_du_champ(''rev''),
+            entete_distant_du_champ(''rev paramètre''),
+            typologie(cht),
+            genre(98),
+            longueur_du_champ(2.100)
+         )
+      ),
+      champ(
+         nom_du_champ(''cht_ordre_parametre''),
+         espece_du_champ(TEXT),
+         longueur_du_champ(2.100),
          a_une_valeur_par_defaut(1),
          la_valeur_par_defaut_est_caractere(0),
          valeur_par_defaut(NULL),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chp_mime_televersement''),
-            nom_bref_du_champ(''mime''),
-            libelle_du_champ(''type mime navigateur''),
-            suggestion_du_champ(''''),
-            typologie(chp),
-            genre(12),
-            longueur_du_champ(32)
+            nom_du_champ(''cht_ordre_parametre''),
+            nom_bref_du_champ(''ordre''),
+            libelle_du_champ(''ordre''),
+            entete_distant_du_champ(''ordre paramètre''),
+            typologie(cht),
+            genre(6),
+            longueur_du_champ(2.100)
+         )
+      ),
+      champ(
+         nom_du_champ(''che_pour_admin_parametre''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che_pour_admin_parametre''),
+            nom_bref_du_champ(''pour admin''),
+            libelle_du_champ(''pour admin''),
+            entete_distant_du_champ(''pour admin paramètre''),
+            typologie(che),
+            genre(5)
+         )
+      ),
+      champ(
+         nom_du_champ(''chd__dtc_parametre''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(23),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chd__dtc_parametre''),
+            nom_bref_du_champ(''fld tscrt parnams''),
+            libelle_du_champ(''fld tscrt parnams''),
+            entete_distant_du_champ(''fld tscrt parnams tbl_parametres''),
+            typologie(chd),
+            genre(14),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
+         )
+      ),
+      champ(
+         nom_du_champ(''chd__dtm_parametre''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(23),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chd__dtm_parametre''),
+            nom_bref_du_champ(''fld tsupd parnams''),
+            libelle_du_champ(''fld tsupd parnams''),
+            entete_distant_du_champ(''fld tsupd parnams tbl_parametres''),
+            typologie(chd),
+            genre(16),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
+         )
+      ),
+      champ(
+         nom_du_champ(''che__nur_parametre''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che__nur_parametre''),
+            nom_bref_du_champ(''nur''),
+            libelle_du_champ(''nur''),
+            entete_distant_du_champ(''fld cntupd parnams tbl_parametres''),
+            typologie(che),
+            genre(15),
+            masquer_champ_dans_svg(1)
          )
       )
    )
@@ -9938,7 +19012,7 @@ créer_table(
       nom_de_la_table(''tbl_groupes''),
       table(''tbl_groupes''),
       genre_meta(table_de_base),
-      rang_de_la_table(10),
+      rang_de_la_table(2),
       permet_la_gestion_de(''groupe''),
       distinction_pour_liste(''liste des groupes''),
       distinction_pour_isad(''d\''un groupe''),
@@ -10005,7 +19079,7 @@ créer_table(
       nom_de_la_table(''tbl_metiers''),
       table(''tbl_metiers''),
       genre_meta(table_de_base),
-      rang_de_la_table(20),
+      rang_de_la_table(3),
       permet_la_gestion_de(''metier''),
       distinction_pour_liste(''liste des metiers''),
       distinction_pour_isad(''d\''un metier''),
@@ -10072,7 +19146,7 @@ créer_table(
       nom_de_la_table(''tbl_acces''),
       table(''tbl_acces''),
       genre_meta(table_de_base),
-      rang_de_la_table(30),
+      rang_de_la_table(4),
       permet_la_gestion_de(''accès''),
       distinction_pour_liste(''liste des accès''),
       distinction_pour_isad(''d\''un accès''),
@@ -10180,12 +19254,222 @@ créer_table(
    )
 ),
 créer_table(
+   nom_de_la_table(''tbl_utilisateurs''),
+   meta(
+      nom_de_la_table(''tbl_utilisateurs''),
+      table(''tbl_utilisateurs''),
+      genre_meta(table_de_base),
+      rang_de_la_table(5),
+      permet_la_gestion_de(''utilisateur''),
+      distinction_pour_liste(''liste des utilisateurs''),
+      distinction_pour_isad(''d\''un utilisateur''),
+      fonctions_spéciales1(''ne_pas_supprimer_id_un(1,2)''),
+      transform_base_sur_svg(translate(561,395))
+   ),
+   champs(
+      champ(
+         nom_du_champ(''chi_id_utilisateur''),
+         espece_du_champ(INTEGER),
+         primary_key(1),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chi_id_utilisateur''),
+            nom_bref_du_champ(''id''),
+            libelle_du_champ(''id''),
+            entete_distant_du_champ(''id utilisateur''),
+            typologie(chi),
+            genre(2)
+         )
+      ),
+      champ(
+         nom_du_champ(''chp_nom_de_connexion_utilisateur''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(64),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_nom_de_connexion_utilisateur''),
+            nom_bref_du_champ(''nom de connexion''),
+            libelle_du_champ(''nom de connexion''),
+            entete_distant_du_champ(''nom utilisateur''),
+            typologie(cht),
+            genre(3),
+            est_libelle_lien(1),
+            longueur_du_champ(64)
+         )
+      ),
+      champ(
+         nom_du_champ(''chp_mot_de_passe_utilisateur''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(256),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(NULL),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_mot_de_passe_utilisateur''),
+            nom_bref_du_champ(''mot de passe''),
+            libelle_du_champ(''mot de passe''),
+            entete_distant_du_champ(''mot de passe utilisateur''),
+            fonction_pour_liste1(''
+choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
+      affectop(\''+=\'' , lst , appelf(element(this.__ig1),nomf(fi2),p(appelf(element(tup.T0_chp_mot_de_passe_utilisateur),nomf(substr),p(7),p(3))))))))''),
+            typologie(cht),
+            genre(13),
+            longueur_du_champ(256)
+         )
+      ),
+      champ(
+         nom_du_champ(''chp_parametres_utilisateur''),
+         espece_du_champ(TEXT),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(NULL),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_parametres_utilisateur''),
+            nom_bref_du_champ(''parametres''),
+            libelle_du_champ(''parametres''),
+            entete_distant_du_champ(''parametres utilisateur''),
+            typologie(cht),
+            genre(6),
+            longueur_du_champ(10.200)
+         )
+      ),
+      champ(
+         nom_du_champ(''chi_compteur1_utilisateur''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chi_compteur1_utilisateur''),
+            nom_bref_du_champ(''compteur1''),
+            libelle_du_champ(''compteur1''),
+            entete_distant_du_champ(''compteur1 utilisateur''),
+            typologie(chi),
+            genre(10)
+         )
+      ),
+      champ(
+         nom_du_champ(''chx_acces_utilisateur''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         references(tbl_acces,chi_id_acces),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chx_acces_utilisateur''),
+            nom_bref_du_champ(''accès''),
+            libelle_du_champ(''accès''),
+            entete_distant_du_champ(''acces utilisateur''),
+            typologie(chx),
+            genre(4)
+         )
+      ),
+      champ(
+         nom_du_champ(''che__nur_utilisateur''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che__nur_utilisateur''),
+            nom_bref_du_champ('' nur''),
+            libelle_du_champ('' nur''),
+            entete_distant_du_champ('' nur utilisateur''),
+            typologie(chi),
+            genre(10),
+            masquer_champ_dans_svg(1)
+         )
+      ),
+      champ(
+         nom_du_champ(''che_actif_utilisateur''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(0),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che_actif_utilisateur''),
+            nom_bref_du_champ(''actif''),
+            libelle_du_champ(''actif''),
+            entete_distant_du_champ(''actif utilisateur''),
+            typologie(che),
+            genre(5)
+         )
+      ),
+      champ(
+         nom_du_champ(''cht_commentaire_utilisateur''),
+         espece_du_champ(TEXT),
+         longueur_du_champ(10.200),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(NULL),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''cht_commentaire_utilisateur''),
+            nom_bref_du_champ(''commentaire''),
+            libelle_du_champ(''commentaire''),
+            typologie(cht),
+            genre(6),
+            longueur_du_champ(10.200)
+         )
+      ),
+      champ(
+         nom_du_champ(''chd__dtm_utilisateur''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(23),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chd__dtm_utilisateur''),
+            nom_bref_du_champ('' dtm''),
+            libelle_du_champ('' dtm''),
+            entete_distant_du_champ('' dtm utilisateur''),
+            typologie(chd),
+            genre(16),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
+         )
+      ),
+      champ(
+         nom_du_champ(''chd__dtc_utilisateur''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(23),
+         non_nulle(1),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(1),
+         valeur_par_defaut(''2000-01-01 00:00:00.000''),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chd__dtc_utilisateur''),
+            nom_bref_du_champ('' dtc''),
+            libelle_du_champ('' dtc''),
+            entete_distant_du_champ('' dtc utilisateur''),
+            typologie(chi),
+            genre(14),
+            masquer_champ_dans_svg(1),
+            longueur_du_champ(23)
+         )
+      )
+   )
+),
+créer_table(
    nom_de_la_table(''tbl_sources''),
    meta(
       nom_de_la_table(''tbl_sources''),
       table(''tbl_sources''),
       genre_meta(table_de_base),
-      rang_de_la_table(40),
+      rang_de_la_table(6),
       permet_la_gestion_de(''source''),
       distinction_pour_liste(''liste des sources''),
       distinction_pour_isad(''d\''un source''),
@@ -10476,7 +19760,7 @@ créer_table(
       nom_de_la_table(''tbl_autorisations''),
       table(''tbl_autorisations''),
       genre_meta(table_de_base),
-      rang_de_la_table(50),
+      rang_de_la_table(7),
       permet_la_gestion_de(''autorisation''),
       distinction_pour_liste(''liste des autorisations''),
       distinction_pour_isad(''d\''une autorisation''),
@@ -10522,6 +19806,7 @@ créer_table(
             nom_du_champ(''chx_acces_autorisation''),
             nom_bref_du_champ(''id accès''),
             libelle_du_champ(''id accès''),
+            entete_distant_du_champ(''id accès''),
             typologie(chx),
             genre(4)
          )
@@ -10536,7 +19821,7 @@ créer_table(
          meta(
             genre_meta(champ),
             nom_du_champ(''che_pour_sous_liste_autorisation''),
-            nom_bref_du_champ(''pour sous liste''),
+            nom_bref_du_champ(''pour s/liste''),
             libelle_du_champ(''pour sous liste''),
             typologie(che),
             genre(5)
@@ -10550,7 +19835,7 @@ créer_table(
       nom_de_la_table(''tbl_menus''),
       table(''tbl_menus''),
       genre_meta(table_de_base),
-      rang_de_la_table(60),
+      rang_de_la_table(8),
       permet_la_gestion_de(''menu''),
       distinction_pour_liste(''liste des menus''),
       distinction_pour_isad(''d\''un menu''),
@@ -10697,473 +19982,197 @@ choix(si(condition(diffstricte(tup.T0_cht_libelle_menu,null)),alors(
    )
 ),
 créer_table(
-   nom_de_la_table(''tbl_utilisateurs''),
+   nom_de_la_table(''tbl_televersements''),
    meta(
-      nom_de_la_table(''tbl_utilisateurs''),
-      table(''tbl_utilisateurs''),
+      nom_de_la_table(''tbl_televersements''),
+      table(''tbl_televersements''),
       genre_meta(table_de_base),
-      rang_de_la_table(70),
-      permet_la_gestion_de(''utilisateur''),
-      distinction_pour_liste(''liste des utilisateurs''),
-      distinction_pour_isad(''d\''un utilisateur''),
-      fonctions_spéciales1(''ne_pas_supprimer_id_un(1,2)''),
-      transform_base_sur_svg(translate(561,395))
+      rang_de_la_table(9),
+      permet_la_gestion_de(''televersement''),
+      distinction_pour_liste(''liste des televersements''),
+      distinction_pour_isad(''d\''un televersement''),
+      transform_base_sur_svg(translate(897,553))
    ),
    champs(
       champ(
-         nom_du_champ(''chi_id_utilisateur''),
+         nom_du_champ(''chi_id_televersement''),
          espece_du_champ(INTEGER),
          primary_key(1),
          non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chi_id_utilisateur''),
+            nom_du_champ(''chi_id_televersement''),
             nom_bref_du_champ(''id''),
             libelle_du_champ(''id''),
-            entete_distant_du_champ(''id utilisateur''),
             typologie(chi),
             genre(2)
          )
       ),
       champ(
-         nom_du_champ(''chp_nom_de_connexion_utilisateur''),
+         nom_du_champ(''che_bdd_televersement''),
+         espece_du_champ(INTEGER),
+         non_nulle(1),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''che_bdd_televersement''),
+            nom_bref_du_champ(''ref bdd''),
+            libelle_du_champ(''ref bdd''),
+            typologie(che),
+            genre(9)
+         )
+      ),
+      champ(
+         nom_du_champ(''chp_nom_table_televersement''),
          espece_du_champ(VARCHAR),
          longueur_du_champ(64),
          non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chp_nom_de_connexion_utilisateur''),
-            nom_bref_du_champ(''nom de connexion''),
-            libelle_du_champ(''nom de connexion''),
-            entete_distant_du_champ(''nom utilisateur''),
-            typologie(cht),
+            nom_du_champ(''chp_nom_table_televersement''),
+            nom_bref_du_champ(''nom de la table''),
+            libelle_du_champ(''nom de la table''),
+            typologie(chp),
             genre(3),
-            est_libelle_lien(1),
             longueur_du_champ(64)
          )
       ),
       champ(
-         nom_du_champ(''chp_mot_de_passe_utilisateur''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(256),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_mot_de_passe_utilisateur''),
-            nom_bref_du_champ(''mot de passe''),
-            libelle_du_champ(''mot de passe''),
-            entete_distant_du_champ(''mot de passe utilisateur''),
-            fonction_pour_liste1(''
-choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
-      affectop(\''+=\'' , lst , appelf(element(this.__ig1),nomf(fi2),p(appelf(element(tup.T0_chp_mot_de_passe_utilisateur),nomf(substr),p(7),p(3))))))))''),
-            typologie(cht),
-            genre(13),
-            longueur_du_champ(256)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_parametres_utilisateur''),
-         espece_du_champ(TEXT),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_parametres_utilisateur''),
-            nom_bref_du_champ(''parametres''),
-            libelle_du_champ(''parametres''),
-            entete_distant_du_champ(''parametres utilisateur''),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
-         )
-      ),
-      champ(
-         nom_du_champ(''chi_compteur1_utilisateur''),
+         nom_du_champ(''che_id_element_televersement''),
          espece_du_champ(INTEGER),
          non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chi_compteur1_utilisateur''),
-            nom_bref_du_champ(''compteur1''),
-            libelle_du_champ(''compteur1''),
-            entete_distant_du_champ(''compteur1 utilisateur''),
-            typologie(chi),
-            genre(10)
-         )
-      ),
-      champ(
-         nom_du_champ(''chx_acces_utilisateur''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         references(tbl_acces,chi_id_acces),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chx_acces_utilisateur''),
-            nom_bref_du_champ(''accès''),
-            libelle_du_champ(''accès''),
-            entete_distant_du_champ(''acces utilisateur''),
-            typologie(chx),
-            genre(4)
-         )
-      ),
-      champ(
-         nom_du_champ(''che__nur_utilisateur''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che__nur_utilisateur''),
-            nom_bref_du_champ('' nur''),
-            libelle_du_champ('' nur''),
-            entete_distant_du_champ('' nur utilisateur''),
-            typologie(chi),
-            genre(10),
-            masquer_champ_dans_svg(1)
-         )
-      ),
-      champ(
-         nom_du_champ(''che_actif_utilisateur''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che_actif_utilisateur''),
-            nom_bref_du_champ(''actif''),
-            libelle_du_champ(''actif''),
-            entete_distant_du_champ(''actif utilisateur''),
+            nom_du_champ(''che_id_element_televersement''),
+            nom_bref_du_champ(''id element''),
+            libelle_du_champ(''id element''),
             typologie(che),
-            genre(5)
+            genre(9)
          )
       ),
       champ(
-         nom_du_champ(''cht_commentaire_utilisateur''),
-         espece_du_champ(TEXT),
-         longueur_du_champ(10.200),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''cht_commentaire_utilisateur''),
-            nom_bref_du_champ(''commentaire''),
-            libelle_du_champ(''commentaire''),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
-         )
-      ),
-      champ(
-         nom_du_champ(''chd__dtm_utilisateur''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chd__dtm_utilisateur''),
-            nom_bref_du_champ('' dtm''),
-            libelle_du_champ('' dtm''),
-            entete_distant_du_champ('' dtm utilisateur''),
-            typologie(chd),
-            genre(16),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
-         )
-      ),
-      champ(
-         nom_du_champ(''chd__dtc_utilisateur''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chd__dtc_utilisateur''),
-            nom_bref_du_champ('' dtc''),
-            libelle_du_champ('' dtc''),
-            entete_distant_du_champ('' dtc utilisateur''),
-            typologie(chi),
-            genre(14),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
-         )
-      )
-   )
-),
-créer_table(
-   nom_de_la_table(''tbl_taches''),
-   meta(
-      nom_de_la_table(''tbl_taches''),
-      table(''tbl_taches''),
-      genre_meta(table_de_base),
-      rang_de_la_table(80),
-      permet_la_gestion_de(''tâche''),
-      distinction_pour_liste(''liste des tâches''),
-      distinction_pour_isad(''d\''une tâche''),
-      transform_base_sur_svg(translate(866,414))
-   ),
-   champs(
-      champ(
-         nom_du_champ(''chi_id_tache''),
-         espece_du_champ(INTEGER),
-         primary_key(1),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chi_id_tache''),
-            nom_bref_du_champ(''id''),
-            libelle_du_champ(''id''),
-            entete_distant_du_champ(''id tâche''),
-            typologie(chi),
-            genre(2)
-         )
-      ),
-      champ(
-         nom_du_champ(''chx_utilisateur_tache''),
+         nom_du_champ(''chx_utilisateur_televersement''),
          espece_du_champ(INTEGER),
          non_nulle(1),
          references(tbl_utilisateurs,chi_id_utilisateur),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chx_utilisateur_tache''),
+            nom_du_champ(''chx_utilisateur_televersement''),
             nom_bref_du_champ(''utilisateur''),
             libelle_du_champ(''utilisateur''),
-            entete_distant_du_champ(''utilisateur tâche''),
             typologie(chx),
-            genre(18)
+            genre(4),
+            reference_externe(3,''tbl_utilisateurs'',''chi_id_utilisateur'')
          )
       ),
       champ(
-         nom_du_champ(''chp_texte_tache''),
-         espece_du_champ(TEXT),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_texte_tache''),
-            nom_bref_du_champ(''texte''),
-            libelle_du_champ(''texte''),
-            entete_distant_du_champ(''texte tâche''),
-            typologie(chi),
-            genre(11),
-            est_libelle_lien(1),
-            longueur_du_champ(10.200)
-         )
-      ),
-      champ(
-         nom_du_champ(''che_priorite_tache''),
-         espece_du_champ(INTEGER),
-         longueur_du_champ(2),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''che_priorite_tache''),
-            nom_bref_du_champ(''priorité''),
-            libelle_du_champ(''priorité''),
-            suggestion_du_champ(
-               ''00'',
-               ''20'',
-               ''50'',
-               ''80'',
-               ''99''
-            ),
-            typologie(chi),
-            genre(99),
-            longueur_du_champ(2)
-         )
-      ),
-      champ(
-         nom_du_champ(''chd__dtm_tache''),
+         nom_du_champ(''chp_champ_cle_televersement''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
+         longueur_du_champ(64),
          non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chd__dtm_tache''),
-            nom_bref_du_champ('' dtm''),
-            libelle_du_champ('' dtm''),
-            entete_distant_du_champ('' dtm tâche''),
-            typologie(chd),
-            genre(16),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
+            nom_du_champ(''chp_champ_cle_televersement''),
+            nom_bref_du_champ(''champ cle''),
+            libelle_du_champ(''champ cle''),
+            typologie(chp),
+            genre(3),
+            longueur_du_champ(64)
          )
       ),
       champ(
-         nom_du_champ(''chd__dtc_tache''),
+         nom_du_champ(''chp_nom_original_televersement''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
+         longueur_du_champ(255),
          non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chd__dtc_tache''),
-            nom_bref_du_champ('' dtc''),
-            libelle_du_champ('' dtc''),
-            entete_distant_du_champ('' dtc tâche''),
-            typologie(chi),
-            genre(14),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
+            nom_du_champ(''chp_nom_original_televersement''),
+            nom_bref_du_champ(''nom original''),
+            libelle_du_champ(''nom original''),
+            typologie(chp),
+            genre(17),
+            longueur_du_champ(255)
          )
       ),
       champ(
-         nom_du_champ(''che__nur_tache''),
+         nom_du_champ(''che_poids_televersement''),
          espece_du_champ(INTEGER),
          non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
          meta(
             genre_meta(champ),
-            nom_du_champ(''che__nur_tache''),
-            nom_bref_du_champ('' nur''),
-            libelle_du_champ('' nur''),
-            entete_distant_du_champ('' nur tâche''),
+            nom_du_champ(''che_poids_televersement''),
+            nom_bref_du_champ(''poids''),
+            libelle_du_champ(''poids''),
             typologie(che),
-            genre(15),
-            masquer_champ_dans_svg(1)
-         )
-      )
-   )
-),
-créer_table(
-   nom_de_la_table(''tbl_parametres''),
-   meta(
-      nom_de_la_table(''tbl_parametres''),
-      table(''tbl_parametres''),
-      genre_meta(table_de_base),
-      rang_de_la_table(310),
-      permet_la_gestion_de(''paramètre''),
-      distinction_pour_liste(''liste des paramètres''),
-      distinction_pour_isad(''d\''un paramètre''),
-      fonctions_spéciales1(''ne_pas_supprimer_id_un(10000)''),
-      transform_base_sur_svg(translate(53,425))
-   ),
-   champs(
-      champ(
-         nom_du_champ(''chi_id_parametre''),
-         espece_du_champ(INTEGER),
-         primary_key(1),
-         non_nulle(1),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chi_id_parametre''),
-            nom_bref_du_champ(''id''),
-            libelle_du_champ(''id du parametre''),
-            entete_distant_du_champ(''paramètre''),
-            typologie(chi),
-            genre(2)
+            genre(9)
          )
       ),
       champ(
-         nom_du_champ(''chp_cle_parametre''),
+         nom_du_champ(''chp_nom_fichier_sur_disque_televersement''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(64.2),
+         longueur_du_champ(255),
          non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chp_cle_parametre''),
-            nom_bref_du_champ(''clé''),
-            libelle_du_champ(''clé''),
-            entete_distant_du_champ(''paramètre''),
+            nom_du_champ(''chp_nom_fichier_sur_disque_televersement''),
+            nom_bref_du_champ(''nom fichier sur disque''),
+            libelle_du_champ(''nom fichier sur disque''),
             typologie(chp),
-            genre(3),
-            longueur_du_champ(64.2)
+            genre(17),
+            longueur_du_champ(255)
          )
       ),
       champ(
-         nom_du_champ(''chp_nom_parametre''),
+         nom_du_champ(''chp_nom_du_dossier_televersement''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(64.2),
+         longueur_du_champ(255),
          non_nulle(1),
          meta(
             genre_meta(champ),
-            nom_du_champ(''chp_nom_parametre''),
-            nom_bref_du_champ(''nom''),
-            libelle_du_champ(''nom''),
-            entete_distant_du_champ(''paramètre''),
+            nom_du_champ(''chp_nom_du_dossier_televersement''),
+            nom_bref_du_champ(''nom du dossier''),
+            libelle_du_champ(''nom du dossier''),
             typologie(chp),
-            genre(3),
-            longueur_du_champ(64.2)
+            genre(17),
+            longueur_du_champ(255)
          )
       ),
       champ(
-         nom_du_champ(''cht_commentaire_parametre''),
+         nom_du_champ(''cht_comm_glob_televersement''),
          espece_du_champ(TEXT),
-         longueur_du_champ(2.100),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''cht_commentaire_parametre''),
-            nom_bref_du_champ(''commentaire''),
-            libelle_du_champ(''commentaire''),
-            entete_distant_du_champ(''commentaire paramètre''),
-            typologie(cht),
-            genre(11),
-            longueur_du_champ(2.100)
-         )
-      ),
-      champ(
-         nom_du_champ(''cht_rev_parametre''),
-         espece_du_champ(TEXT),
-         longueur_du_champ(2.100),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''#()''),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''cht_rev_parametre''),
-            nom_bref_du_champ(''rev''),
-            libelle_du_champ(''rev''),
-            entete_distant_du_champ(''rev paramètre''),
-            typologie(cht),
-            genre(98),
-            longueur_du_champ(2.100)
-         )
-      ),
-      champ(
-         nom_du_champ(''cht_ordre_parametre''),
-         espece_du_champ(TEXT),
-         longueur_du_champ(2.100),
+         longueur_du_champ(3.100),
          a_une_valeur_par_defaut(1),
          la_valeur_par_defaut_est_caractere(0),
          valeur_par_defaut(NULL),
          meta(
             genre_meta(champ),
-            nom_du_champ(''cht_ordre_parametre''),
-            nom_bref_du_champ(''ordre''),
-            libelle_du_champ(''ordre''),
-            entete_distant_du_champ(''ordre paramètre''),
+            nom_du_champ(''cht_comm_glob_televersement''),
+            nom_bref_du_champ(''commentaire global''),
+            libelle_du_champ(''commentaire global''),
             typologie(cht),
             genre(6),
-            longueur_du_champ(2.100)
+            longueur_du_champ(3.100)
          )
       ),
       champ(
-         nom_du_champ(''che_pour_admin_parametre''),
+         nom_du_champ(''chp_comm_fichier_televersement''),
+         espece_du_champ(VARCHAR),
+         longueur_du_champ(255),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(NULL),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chp_comm_fichier_televersement''),
+            nom_bref_du_champ(''commentaire fichier''),
+            libelle_du_champ(''commentaire fichier''),
+            typologie(chp),
+            genre(24),
+            longueur_du_champ(255)
+         )
+      ),
+      champ(
+         nom_du_champ(''che_ordre_televersement''),
          espece_du_champ(INTEGER),
          non_nulle(1),
          a_une_valeur_par_defaut(1),
@@ -11171,70 +20180,31 @@ créer_table(
          valeur_par_defaut(0),
          meta(
             genre_meta(champ),
-            nom_du_champ(''che_pour_admin_parametre''),
-            nom_bref_du_champ(''pour admin''),
-            libelle_du_champ(''pour admin''),
-            entete_distant_du_champ(''pour admin paramètre''),
+            nom_du_champ(''che_ordre_televersement''),
+            nom_bref_du_champ(''ordre''),
+            libelle_du_champ(''ordre''),
+            suggestion_du_champ(''''),
+            description_du_champ(''''),
             typologie(che),
-            genre(5)
+            genre(9)
          )
       ),
       champ(
-         nom_du_champ(''chd__dtc_parametre''),
+         nom_du_champ(''chp_mime_televersement''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chd__dtc_parametre''),
-            nom_bref_du_champ(''fld tscrt parnams''),
-            libelle_du_champ(''fld tscrt parnams''),
-            entete_distant_du_champ(''fld tscrt parnams tbl_parametres''),
-            typologie(chd),
-            genre(14),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
-         )
-      ),
-      champ(
-         nom_du_champ(''chd__dtm_parametre''),
-         espece_du_champ(VARCHAR),
-         longueur_du_champ(23),
-         non_nulle(1),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(1),
-         valeur_par_defaut(''2000-01-01 00:00:00.000''),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chd__dtm_parametre''),
-            nom_bref_du_champ(''fld tsupd parnams''),
-            libelle_du_champ(''fld tsupd parnams''),
-            entete_distant_du_champ(''fld tsupd parnams tbl_parametres''),
-            typologie(chd),
-            genre(16),
-            masquer_champ_dans_svg(1),
-            longueur_du_champ(23)
-         )
-      ),
-      champ(
-         nom_du_champ(''che__nur_parametre''),
-         espece_du_champ(INTEGER),
-         non_nulle(1),
+         longueur_du_champ(32),
          a_une_valeur_par_defaut(1),
          la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(0),
+         valeur_par_defaut(NULL),
          meta(
             genre_meta(champ),
-            nom_du_champ(''che__nur_parametre''),
-            nom_bref_du_champ(''nur''),
-            libelle_du_champ(''nur''),
-            entete_distant_du_champ(''fld cntupd parnams tbl_parametres''),
-            typologie(che),
-            genre(15),
-            masquer_champ_dans_svg(1)
+            nom_du_champ(''chp_mime_televersement''),
+            nom_bref_du_champ(''mime''),
+            libelle_du_champ(''type mime navigateur''),
+            suggestion_du_champ(''''),
+            typologie(chp),
+            genre(12),
+            longueur_du_champ(32)
          )
       )
    )
@@ -11245,7 +20215,7 @@ créer_table(
       nom_de_la_table(''tbl_grandeurs''),
       table(''tbl_grandeurs''),
       genre_meta(table_de_base),
-      rang_de_la_table(320),
+      rang_de_la_table(10),
       permet_la_gestion_de(''grandeur''),
       distinction_pour_liste(''liste des grandeurs''),
       distinction_pour_isad(''d\''une grandeur''),
@@ -11286,7 +20256,7 @@ créer_table(
       champ(
          nom_du_champ(''chp_cle_grandeur''),
          espece_du_champ(VARCHAR),
-         longueur_du_champ(64.2),
+         longueur_du_champ(64.1),
          non_nulle(1),
          a_une_valeur_par_defaut(1),
          la_valeur_par_defaut_est_caractere(0),
@@ -11301,7 +20271,7 @@ créer_table(
             typologie(chp),
             genre(3),
             est_libelle_lien(1),
-            longueur_du_champ(64.2)
+            longueur_du_champ(64.1)
          )
       ),
       champ(
@@ -11449,6 +20419,24 @@ créer_table(
 #(=================================================================),
 ajouter_index(
    #(),
+   nom_de_la_table_pour_l_index(''tbl_taches''),
+   nom_de_l_index(''idx_texte_unique_taches''),
+   meta(nom_de_l_index(idx_texte_unique_taches),genre_meta(index_de_table),message(''Cete tache existe déjà'')),
+   champs(''chp_texte_tache''),
+   unique()
+),
+#(=================================================================),
+ajouter_index(
+   #(),
+   nom_de_la_table_pour_l_index(''tbl_parametres''),
+   nom_de_l_index(''idx_parametre''),
+   meta(nom_de_l_index(idx_parametre),genre_meta(index_de_table),message('''')),
+   champs(''chp_cle_parametre''),
+   unique()
+),
+#(=================================================================),
+ajouter_index(
+   #(),
    nom_de_la_table_pour_l_index(''tbl_groupes''),
    nom_de_l_index(''idx_nom_groupe''),
    meta(nom_de_l_index(idx_nom_groupe),genre_meta(index_de_table),message(''ce nom de groupe existe'')),
@@ -11476,6 +20464,15 @@ ajouter_index(
 #(=================================================================),
 ajouter_index(
    #(),
+   nom_de_la_table_pour_l_index(''tbl_utilisateurs''),
+   nom_de_l_index(''idx_nom_unique_utilisateurs''),
+   meta(nom_de_l_index(idx_nom_unique_utilisateurs),genre_meta(index_de_table),message(''Ce nom d\''utilisateur existe déjà'')),
+   champs(''chp_nom_de_connexion_utilisateur''),
+   unique()
+),
+#(=================================================================),
+ajouter_index(
+   #(),
    nom_de_la_table_pour_l_index(''tbl_sources''),
    nom_de_l_index(''idx_source''),
    meta(nom_de_l_index(idx_source),genre_meta(index_de_table),message('''')),
@@ -11489,33 +20486,6 @@ ajouter_index(
    nom_de_l_index(''idx_unique1''),
    meta(nom_de_l_index(idx_unique1),genre_meta(index_de_table),message('''')),
    champs(''chx_acces_autorisation'',''chx_source_autorisation''),
-   unique()
-),
-#(=================================================================),
-ajouter_index(
-   #(),
-   nom_de_la_table_pour_l_index(''tbl_utilisateurs''),
-   nom_de_l_index(''idx_nom_unique_utilisateurs''),
-   meta(nom_de_l_index(idx_nom_unique_utilisateurs),genre_meta(index_de_table),message(''Ce nom d\''utilisateur existe déjà'')),
-   champs(''chp_nom_de_connexion_utilisateur''),
-   unique()
-),
-#(=================================================================),
-ajouter_index(
-   #(),
-   nom_de_la_table_pour_l_index(''tbl_taches''),
-   nom_de_l_index(''idx_texte_unique_taches''),
-   meta(nom_de_l_index(idx_texte_unique_taches),genre_meta(index_de_table),message(''Cete tache existe déjà'')),
-   champs(''chp_texte_tache''),
-   unique()
-),
-#(=================================================================),
-ajouter_index(
-   #(),
-   nom_de_la_table_pour_l_index(''tbl_parametres''),
-   nom_de_l_index(''idx_parametre''),
-   meta(nom_de_l_index(idx_parametre),genre_meta(index_de_table),message('''')),
-   champs(''chp_cle_parametre''),
    unique()
 ),
 #(=================================================================),
@@ -11535,16 +20505,16 @@ ajouter_index(
    transform_base_sur_svg(translate(6.5,12.5))
 ),
 créer_table(
-   nom_de_la_table(''tbl_acteurs''),
+   nom_de_la_table(''tbl_base2_acteurs''),
    meta(
-      nom_de_la_table(''tbl_acteurs''),
-      table(''tbl_acteurs''),
+      nom_de_la_table(''tbl_base2_acteurs''),
+      table(''tbl_base2_acteurs''),
       genre_meta(table_de_base),
       rang_de_la_table(0),
       permet_la_gestion_de(''acteur''),
       distinction_pour_liste(''liste des acteurs''),
       distinction_pour_isad(''d\''un acteur''),
-      transform_base_sur_svg(translate(36,41))
+      transform_base_sur_svg(translate(87,54))
    ),
    champs(
       champ(
@@ -11555,7 +20525,7 @@ créer_table(
          meta(
             genre_meta(champ),
             nom_du_champ(''chx_utilisateur_acteur''),
-            nom_bref_du_champ(''id acteur''),
+            nom_bref_du_champ(''id''),
             libelle_du_champ(''id de l\''acteur''),
             entete_distant_du_champ(''id acteur acteur''),
             typologie(chx),
@@ -11622,7 +20592,7 @@ créer_table(
 #(=================================================================),
 ajouter_index(
    #(),
-   nom_de_la_table_pour_l_index(''tbl_acteurs''),
+   nom_de_la_table_pour_l_index(''tbl_base2_acteurs''),
    nom_de_l_index(''idx_acteur''),
    meta(nom_de_l_index(idx_acteur),genre_meta(index_de_table),message('''')),
    champs(''chp_nom_acteur'',''chp_prenom_acteur''),
@@ -11633,7 +20603,7 @@ ajouter_index(
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_requetes offset 0 (101) */
+/*================================================================================ DEBUT BLOC TABLE tbl_requetes offset 0 (102) */
 INSERT INTO tbl_requetes (  chi_id_requete ,  cht_commentaire_requete ,  chp_type_requete ,  cht_rev_requete ,  cht_sql_requete ,  cht_matrice_requete ,  che__nur_requete ,  chd__dtm_requete ,  chd__dtc_requete ,  che_est_souche_requete ,  chp_table_reference_requete ,  che_base_reference_requete ) VALUES
 ('1101','tbl_utilisateurs','select','sélectionner(
    valeurs(champ(`T0`,`chp_mot_de_passe_utilisateur`),champ(`T0`,`chi_id_utilisateur`),champ(`T0`,`chx_acces_utilisateur`)),
@@ -11846,7 +20816,7 @@ WHERE ( /* */ `chi_id_tache` = :c_chi_id_tache
    )
 )  ','DELETE FROM b1.tbl_taches
 WHERE (`chi_id_tache` = :chi_id_tache
-   AND `chx_utilisateur_tache` = chi_id_utilisateur) ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_taches','1'),
+   AND `chx_utilisateur_tache` = chi_id_utilisateur)',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_taches','1'),
 ('1119',NULL,'liste_ecran','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_utilisateur`),
@@ -11996,9 +20966,19 @@ WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00
    ),
    conditions(egal(champ(`chi_id_utilisateur`),:chi_id_utilisateur))
 )  ','DELETE FROM b1.tbl_utilisateurs
-WHERE `chi_id_utilisateur` = :chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_utilisateurs','1'),
+WHERE `chi_id_utilisateur` = :chi_id_utilisateur',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_utilisateurs','1'),
 ('1124','métier','liste_ecran','sélectionner(
    valeurs(champ(`T0`,`chi_id_metier`),champ(`T0`,`chp_nom_metier`),champ(`T0`,`chx_parent_metier`),champ(`T1`,`chp_nom_metier`)),
+   champs_combinaison_liste(
+      (
+         #(),
+         entete_liste(''parent''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(champ(`T0`,`chx_parent_metier`)),
+         utiliser(champ(`T1`,`chp_nom_metier`))
+      )
+   ),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_metiers,alias(T0),base(b1)))
@@ -12092,9 +21072,19 @@ WHERE `chi_id_metier` = :c_chi_id_metier ;',NULL,'0','2000-01-01 00:00:00.000','
    ),
    conditions(egal(champ(`chi_id_metier`),:chi_id_metier))
 )  ','DELETE FROM b1.tbl_metiers
-WHERE `chi_id_metier` = :chi_id_metier ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_metiers','1'),
+WHERE `chi_id_metier` = :chi_id_metier',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_metiers','1'),
 ('1130','groupes','liste_ecran','sélectionner(
    valeurs(champ(`T0`,`chi_id_groupe`),champ(`T0`,`chp_nom_groupe`),champ(`T0`,`chx_parent_groupe`),champ(`T1`,`chp_nom_groupe`)),
+   champs_combinaison_liste(
+      (
+         #(),
+         entete_liste(''groupe parent''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(champ(`T0`,`chx_parent_groupe`)),
+         utiliser(champ(`T1`,`chp_nom_groupe`))
+      )
+   ),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_groupes,alias(T0),base(b1)))
@@ -12179,7 +21169,7 @@ WHERE `T0`.`chi_id_groupe` = :T0_chi_id_groupe
    `chx_parent_groupe` = :n_chx_parent_groupe
 WHERE `chi_id_groupe` = :c_chi_id_groupe ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_groupes','1'),
 ('1134','groupes','delete','supprimer(
-   base_de_reference(),
+   valeurs(),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_groupes,base(b1)))
@@ -12187,7 +21177,7 @@ WHERE `chi_id_groupe` = :c_chi_id_groupe ;',NULL,'0','2000-01-01 00:00:00.000','
    ),
    conditions(egal(champ(`chi_id_groupe`),:chi_id_groupe))
 )  ','DELETE FROM b1.tbl_groupes
-WHERE `chi_id_groupe` = :chi_id_groupe ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_groupes','1'),
+WHERE `chi_id_groupe` = :chi_id_groupe',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_groupes','1'),
 ('1135','acces','liste_ecran','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_acces`),
@@ -12197,6 +21187,32 @@ WHERE `chi_id_groupe` = :chi_id_groupe ;',NULL,'0','2000-01-01 00:00:00.000','20
       champ(`T0`,`chx_metier_acces`),
       champ(`T1`,`chp_nom_groupe`),
       champ(`T2`,`chp_nom_metier`)
+   ),
+   champs_combinaison_liste(
+      (
+         #(),
+         entete_liste(''actif / nom''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(champ(`T0`,`che_actif_acces`),htm_post('' '')),
+         utiliser(champ(`T0`,`chp_nom_acces`))
+      ),
+      (
+         #(),
+         entete_liste(''groupe''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(htm_pref(''(''),champ(`T0`,`chx_groupe_acces`),htm_post('') '')),
+         utiliser(champ(`T1`,`chp_nom_groupe`))
+      ),
+      (
+         #(),
+         entete_liste(''métier''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(htm_pref(''(''),champ(`T0`,`chx_metier_acces`),htm_post('') '')),
+         utiliser(champ(`T2`,`chp_nom_metier`))
+      )
    ),
    provenance(
       table_reference(
@@ -12313,7 +21329,7 @@ WHERE `T0`.`chi_id_acces` = :T0_chi_id_acces
    `chx_metier_acces` = :n_chx_metier_acces
 WHERE `chi_id_acces` = :c_chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acces','1'),
 ('1139','acces','delete','supprimer(
-   base_de_reference(1),
+   valeurs(),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_acces,base(b1)))
@@ -12321,25 +21337,17 @@ WHERE `chi_id_acces` = :c_chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','20
    ),
    conditions(egal(champ(`chi_id_acces`),:chi_id_acces))
 )  ','DELETE FROM b1.tbl_acces
-WHERE `chi_id_acces` = :chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acces','1'),
+WHERE `chi_id_acces` = :chi_id_acces',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acces','1'),
 ('1140',NULL,'liste_ecran','sélectionner(
    valeurs(
-      champ(`T0`,`chi_id_autorisation`),
+      champ(`T2`,`chp_nom_source`),
       champ(`T0`,`chx_acces_autorisation`),
       champ(`T1`,`chp_nom_acces`),
       champ(`T0`,`chx_source_autorisation`),
-      champ(`T2`,`chp_nom_source`),
-      champ(`T0`,`che_pour_sous_liste_autorisation`)
+      champ(`T0`,`che_pour_sous_liste_autorisation`),
+      champ(`T0`,`chi_id_autorisation`)
    ),
    champs_combinaison_liste(
-      (
-         #(),
-         entete_liste(''accès''),
-         format_colonne(''text-align: center; overflow-wrap: break-word;''),
-         format_entete(''min-width: 12em;''),
-         utiliser(champ(`T0`,`chx_acces_autorisation`),htm_pref(''(''),htm_post('') '')),
-         utiliser(champ(`T1`,`chp_nom_acces`))
-      ),
       (
          #(),
          entete_liste(''source''),
@@ -12347,6 +21355,14 @@ WHERE `chi_id_acces` = :chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','2000
          format_entete(''min-width: 12em;''),
          utiliser(champ(`T0`,`chx_source_autorisation`),htm_pref(''(''),htm_post('') '')),
          utiliser(champ(`T2`,`chp_nom_source`))
+      ),
+      (
+         #(),
+         entete_liste(''accès''),
+         format_colonne(''text-align: center; overflow-wrap: break-word;''),
+         format_entete(''min-width: 12em;''),
+         utiliser(champ(`T0`,`chx_acces_autorisation`),htm_pref(''(''),htm_post('') '')),
+         utiliser(champ(`T1`,`chp_nom_acces`))
       )
    ),
    provenance(
@@ -12364,13 +21380,13 @@ WHERE `chi_id_acces` = :chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','2000
    ),
    conditions(
       et(
+         comme(champ(`T2`,`chp_nom_source`),:T2_chp_nom_source),
          egal(champ(`T0`,`chx_acces_autorisation`),:T0_chx_acces_autorisation),
          comme(champ(`T1`,`chp_nom_acces`),:T1_chp_nom_acces),
          egal(champ(`T0`,`chx_source_autorisation`),:T0_chx_source_autorisation),
-         comme(champ(`T2`,`chp_nom_source`),:T2_chp_nom_source),
          egal(champ(`T0`,`che_pour_sous_liste_autorisation`),:T0_che_pour_sous_liste_autorisation),
-         pas_dans(champ(`T0`,`chx_acces_autorisation`),:acces_pas_dans),
-         egal(champ(`T0`,`chi_id_autorisation`),:T0_chi_id_autorisation)
+         egal(champ(`T0`,`chi_id_autorisation`),:T0_chi_id_autorisation),
+         pas_dans(champ(`T0`,`chx_acces_autorisation`),:acces_pas_dans)
       )
    ),
    complements(
@@ -12378,20 +21394,20 @@ WHERE `chi_id_acces` = :chi_id_acces ;',NULL,'0','2000-01-01 00:00:00.000','2000
       limité_à(quantité(:quantitee),début(:debut))
    )
 )  ','SELECT 
-`T0`.`chi_id_autorisation` , `T0`.`chx_acces_autorisation` , `T1`.`chp_nom_acces` , `T0`.`chx_source_autorisation` , `T2`.`chp_nom_source` , 
-`T0`.`che_pour_sous_liste_autorisation`
+`T2`.`chp_nom_source` , `T0`.`chx_acces_autorisation` , `T1`.`chp_nom_acces` , `T0`.`chx_source_autorisation` , `T0`.`che_pour_sous_liste_autorisation` , 
+`T0`.`chi_id_autorisation`
  FROM b1.tbl_autorisations T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_autorisation
 
  LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T0.chx_source_autorisation
 
-WHERE (`T0`.`chx_acces_autorisation` = :T0_chx_acces_autorisation
+WHERE (`T2`.`chp_nom_source` LIKE :T2_chp_nom_source
+   AND `T0`.`chx_acces_autorisation` = :T0_chx_acces_autorisation
    AND `T1`.`chp_nom_acces` LIKE :T1_chp_nom_acces
    AND `T0`.`chx_source_autorisation` = :T0_chx_source_autorisation
-   AND `T2`.`chp_nom_source` LIKE :T2_chp_nom_source
    AND `T0`.`che_pour_sous_liste_autorisation` = :T0_che_pour_sous_liste_autorisation
-   AND `T0`.`chx_acces_autorisation` NOT IN :acces_pas_dans
-   AND `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation) 
+   AND `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation
+   AND `T0`.`chx_acces_autorisation` NOT IN :acces_pas_dans) 
 ORDER BY `T0`.`chx_acces_autorisation` DESC, `T2`.`chp_nom_source` ASC, `T0`.`chi_id_autorisation` DESC, `T2`.`chp_nom_source` ASC  
 LIMIT :quantitee OFFSET :debut 
 ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_autorisations','1'),
@@ -12468,7 +21484,7 @@ WHERE `chi_id_autorisation` = :c_chi_id_autorisation ;',NULL,'0','2000-01-01 00:
    ),
    conditions(egal(champ(`chi_id_autorisation`),:chi_id_autorisation))
 )  ','DELETE FROM b1.tbl_autorisations
-WHERE `chi_id_autorisation` = :chi_id_autorisation ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_autorisations','1'),
+WHERE `chi_id_autorisation` = :chi_id_autorisation',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_autorisations','1'),
 ('1145','menus','liste_ecran','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_menu`),
@@ -12620,6 +21636,13 @@ WHERE `T0`.`chi_id_menu` = :T0_chi_id_menu
       affecte(champ(`cht_condition_js_menu`),:cht_condition_js_menu),
       affecte(champ(`cht_initialisation_menu`),:cht_initialisation_menu)
    ),
+   specifites_champs_insert(
+      chp_methode_menu(
+         #(specifite insert 1),
+         boutons_avant1(var_boutons_avant1),
+         ajouter_le_div1(''vv_liste_des_methodes'')
+      )
+   ),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_menus,base(b1)))
@@ -12652,6 +21675,14 @@ WHERE `T0`.`chi_id_menu` = :T0_chi_id_menu
       affecte(champ(`cht_condition_js_menu`),:n_cht_condition_js_menu),
       affecte(champ(`cht_initialisation_menu`),:n_cht_initialisation_menu)
    ),
+   specifites_champs_update(
+      chp_methode_menu(
+         #(specifite1),
+         boutons_avant1(var_boutons_avant1),
+         ajouter_le_div1(''vv_liste_des_methodes'')
+      ),
+      cht_condition_js_menu(boutons_avant1(var_boutons_avant2))
+   ),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_menus,alias(T0),base(b1)))
@@ -12668,7 +21699,7 @@ WHERE `T0`.`chi_id_menu` = :T0_chi_id_menu
    `cht_initialisation_menu` = :n_cht_initialisation_menu
 WHERE `chi_id_menu` = :c_chi_id_menu ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_menus','1'),
 ('1149','menus','delete','supprimer(
-   base_de_reference(),
+   valeurs(),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_menus,base(b1)))
@@ -12676,7 +21707,7 @@ WHERE `chi_id_menu` = :c_chi_id_menu ;',NULL,'0','2000-01-01 00:00:00.000','2000
    ),
    conditions(egal(champ(`chi_id_menu`),:chi_id_menu))
 )  ','DELETE FROM b1.tbl_menus
-WHERE `chi_id_menu` = :chi_id_menu ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_menus','1'),
+WHERE `chi_id_menu` = :chi_id_menu',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_menus','1'),
 ('1150','utilisateurs','update','modifier(
    base_de_reference(1),
    valeurs(affecte(champ(`chp_mot_de_passe_utilisateur`),:n_chp_mot_de_passe_utilisateur)),
@@ -13519,7 +22550,7 @@ WHERE `chi_id_grandeur` = :c_chi_id_grandeur ;',NULL,'0','2000-01-01 00:00:00.00
    ),
    conditions(egal(champ(`chi_id_grandeur`),:chi_id_grandeur))
 )  ','DELETE FROM b1.tbl_grandeurs
-WHERE `chi_id_grandeur` = :chi_id_grandeur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_grandeurs','1'),
+WHERE `chi_id_grandeur` = :chi_id_grandeur',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_grandeurs','1'),
 ('1210',NULL,'liste_ecran','sélectionner(
    valeurs(champ(`T0`,`chi_id_grandeur`),champ(`T0`,`chp_cle_grandeur`),champ(`T0`,`cht_rev_grandeur`)),
    provenance(
@@ -13819,26 +22850,28 @@ LIMIT :quantitee OFFSET :debut
 ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acces','1'),
 ('1220','pour sous liste','liste_ecran','sélectionner(
    valeurs(
-      champ(`T0`,`chi_id_autorisation`),
-      champ(`T0`,`chx_source_autorisation`),
       champ(`T2`,`chp_nom_source`),
       champ(`T0`,`chx_acces_autorisation`),
       champ(`T1`,`chp_nom_acces`),
-      champ(`T0`,`che_pour_sous_liste_autorisation`)
+      champ(`T0`,`chx_source_autorisation`),
+      champ(`T0`,`che_pour_sous_liste_autorisation`),
+      champ(`T0`,`chi_id_autorisation`)
    ),
    champs_combinaison_liste(
       (
          #(),
          entete_liste(''source''),
-         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
-         utiliser(htm_pref(''(''),champ(`T0`,`chx_source_autorisation`),htm_post('') '')),
+         format_colonne(''text-align: center; overflow-wrap: break-word;''),
+         format_entete(''min-width: 12em;''),
+         utiliser(champ(`T0`,`chx_source_autorisation`),htm_pref(''(''),htm_post('') '')),
          utiliser(champ(`T2`,`chp_nom_source`))
       ),
       (
          #(),
          entete_liste(''accès''),
-         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
-         utiliser(htm_pref(''(''),champ(`T0`,`chx_acces_autorisation`),htm_post('') '')),
+         format_colonne(''text-align: center; overflow-wrap: break-word;''),
+         format_entete(''min-width: 12em;''),
+         utiliser(champ(`T0`,`chx_acces_autorisation`),htm_pref(''(''),htm_post('') '')),
          utiliser(champ(`T1`,`chp_nom_acces`))
       )
    ),
@@ -13858,12 +22891,13 @@ LIMIT :quantitee OFFSET :debut
    conditions(
       et(
          comme(champ(`T2`,`chp_nom_source`),:T2_chp_nom_source),
+         egal(champ(`T0`,`chx_acces_autorisation`),:T0_chx_acces_autorisation),
          comme(champ(`T1`,`chp_nom_acces`),:T1_chp_nom_acces),
          egal(champ(`T0`,`chx_source_autorisation`),:T0_chx_source_autorisation),
-         egal(champ(`T0`,`chx_acces_autorisation`),:T0_chx_acces_autorisation),
          egal(champ(`T0`,`che_pour_sous_liste_autorisation`),:T0_che_pour_sous_liste_autorisation),
+         egal(champ(`T0`,`chi_id_autorisation`),:T0_chi_id_autorisation),
          pas_dans(champ(`T0`,`chx_acces_autorisation`),:acces_pas_dans),
-         egal(champ(`T0`,`chi_id_autorisation`),:T0_chi_id_autorisation)
+         comme(champ(`T2`,`chp_nom_source`),:source_comme_c_js)
       )
    ),
    complements(
@@ -13871,20 +22905,21 @@ LIMIT :quantitee OFFSET :debut
       limité_à(quantité(:quantitee),début(:debut))
    )
 )  ','SELECT 
-`T0`.`chi_id_autorisation` , `T0`.`chx_source_autorisation` , `T2`.`chp_nom_source` , `T0`.`chx_acces_autorisation` , `T1`.`chp_nom_acces` , 
-`T0`.`che_pour_sous_liste_autorisation`
+`T2`.`chp_nom_source` , `T0`.`chx_acces_autorisation` , `T1`.`chp_nom_acces` , `T0`.`chx_source_autorisation` , `T0`.`che_pour_sous_liste_autorisation` , 
+`T0`.`chi_id_autorisation`
  FROM b1.tbl_autorisations T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_autorisation
 
  LEFT JOIN b1.tbl_sources T2 ON T2.chi_id_source = T0.chx_source_autorisation
 
 WHERE (`T2`.`chp_nom_source` LIKE :T2_chp_nom_source
+   AND `T0`.`chx_acces_autorisation` = :T0_chx_acces_autorisation
    AND `T1`.`chp_nom_acces` LIKE :T1_chp_nom_acces
    AND `T0`.`chx_source_autorisation` = :T0_chx_source_autorisation
-   AND `T0`.`chx_acces_autorisation` = :T0_chx_acces_autorisation
    AND `T0`.`che_pour_sous_liste_autorisation` = :T0_che_pour_sous_liste_autorisation
+   AND `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation
    AND `T0`.`chx_acces_autorisation` NOT IN :acces_pas_dans
-   AND `T0`.`chi_id_autorisation` = :T0_chi_id_autorisation) 
+   AND `T2`.`chp_nom_source` LIKE :source_comme_c_js) 
 ORDER BY `T0`.`chx_acces_autorisation` DESC, `T2`.`chp_nom_source` ASC, `T0`.`chi_id_autorisation` DESC, `T2`.`chp_nom_source` ASC  
 LIMIT :quantitee OFFSET :debut 
 ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_autorisations','1'),
@@ -13929,7 +22964,6 @@ LIMIT :quantitee OFFSET :debut
          infegal(champ(`T0`,`chi_id_source`),:T0_chi_id_source3),
          comme(champ(`T0`,`cht_rev_source`),:T0_cht_rev_source),
          egal(champ(`T0`,`che_autorisation_globale_source`),0),
-         egal(champ(`T0`,`che_pour_util_source`),1),
          egal(champ(`T0`,`che_binaire_source`),0),
          egal(champ(`T0`,`che_est_extrait_source`),0)
       )
@@ -13948,7 +22982,6 @@ WHERE ( /* */ `T0`.`chp_nom_source` LIKE :T0_chp_nom_source
    AND `T0`.`chi_id_source` <= :T0_chi_id_source3
    AND `T0`.`cht_rev_source` LIKE :T0_cht_rev_source
    AND `T0`.`che_autorisation_globale_source` = 0
-   AND `T0`.`che_pour_util_source` = 1
    AND `T0`.`che_binaire_source` = 0
    AND `T0`.`che_est_extrait_source` = 0) 
 ORDER BY `T0`.`chp_nom_source` ASC, `T0`.`chi_id_source` ASC  
@@ -14007,6 +23040,102 @@ WHERE `chi_id_televersement` = :c_chi_id_televersement ;',NULL,'0','2000-01-01 0
  LEFT JOIN b1.tbl_parametres T1 ON T1.chi_id_parametre = T0.chx_parametre_grandeur
  ORDER BY  `T0`.`chx_parametre_grandeur` ASC, `T0`.`chi_id_grandeur` ASC
 ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_grandeurs','1'),
+('1225',NULL,'select','sélectionner(
+   valeurs(
+      champ(`T0`,`chi_id_grandeur`),
+      champ(`T0`,`chp_cle_grandeur`),
+      champ(`T0`,`cht_rev_grandeur`),
+      champ(`T0`,`chc_couleur_texte_grandeur`),
+      champ(`T0`,`chc_couleur_fond_grandeur`)
+   ),
+   provenance(
+      table_reference(
+         source(nom_de_la_table(tbl_grandeurs,alias(T0),base(b1)))
+      )
+   ),
+   conditions(
+      et(
+         #(),
+         dans(champ(`T0`,`che_actif_grandeur`),(:T0_che_actif_grandeur)),
+         egal(champ(`T0`,`chx_parametre_grandeur`),:T0_chx_parametre_grandeur)
+      )
+   ),
+   complements(trier_par(:liste_des_tris))
+)  ','SELECT 
+`T0`.`chi_id_grandeur` , `T0`.`chp_cle_grandeur` , `T0`.`cht_rev_grandeur` , `T0`.`chc_couleur_texte_grandeur` , `T0`.`chc_couleur_fond_grandeur`
+ FROM b1.tbl_grandeurs T0
+WHERE ( /* */ `T0`.`che_actif_grandeur` IN (:T0_che_actif_grandeur)
+   AND `T0`.`chx_parametre_grandeur` = :T0_chx_parametre_grandeur) 
+ORDER BY  :liste_des_tris
+;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_grandeurs','1'),
+('1226',NULL,'liste_ecran','sélectionner(
+   valeurs(
+      champ(`T0`,`chi_id_utilisateur`),
+      champ(`T0`,`che_actif_utilisateur`),
+      champ(`T0`,`chp_nom_de_connexion_utilisateur`),
+      champ(`T0`,`chx_acces_utilisateur`),
+      champ(`T1`,`chp_nom_acces`),
+      champ(`T1`,`che_actif_acces`)
+   ),
+   champs_combinaison_liste(
+      (
+         #(),
+         entete_liste(''actif / nom de connexion''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(champ(`T0`,`che_actif_utilisateur`)),
+         utiliser(htm_pref('' ''),champ(`T0`,`chp_nom_de_connexion_utilisateur`))
+      ),
+      (
+         #(),
+         entete_liste(''accès''),
+         format_colonne(''text-align: center; max-width: 24em;overflow-wrap: break-word;''),
+         format_entete(''''),
+         utiliser(champ(`T1`,`che_actif_acces`)),
+         utiliser(champ(`T0`,`chx_acces_utilisateur`)),
+         utiliser(htm_pref('' ''),champ(`T1`,`chp_nom_acces`))
+      )
+   ),
+   provenance(
+      table_reference(
+         source(nom_de_la_table(tbl_utilisateurs,alias(T0),base(b1)))
+      ),
+      jointure_gauche(
+         source(nom_de_la_table(tbl_acces,alias(T1),base(b1))),
+         contrainte(egal(champ(T1,chi_id_acces),champ(T0,chx_acces_utilisateur)))
+      )
+   ),
+   conditions(
+      et(
+         egal(champ(`T0`,`chi_id_utilisateur`),:T0_chi_id_utilisateur),
+         egal(champ(`T0`,`che_actif_utilisateur`),:T0_che_actif_utilisateur),
+         comme(champ(`T0`,`chp_nom_de_connexion_utilisateur`),:T0_chp_nom_de_connexion_utilisateur),
+         egal(champ(`T0`,`chx_acces_utilisateur`),:T0_chx_acces_utilisateur),
+         comme(champ(`T1`,`chp_nom_acces`),:T1_chp_nom_acces),
+         egal(champ(`T1`,`che_actif_acces`),:T1_che_actif_acces),
+         pas_dans(champ(`T0`,`chx_acces_utilisateur`),:acces_pas_dans)
+      )
+   ),
+   complements(
+      trier_par((champ(`T0`,`che_actif_utilisateur`),décroissant()),(champ(`T0`,`chi_id_utilisateur`),décroissant())),
+      limité_à(quantité(:quantitee),début(:debut))
+   )
+)  ','SELECT 
+`T0`.`chi_id_utilisateur` , `T0`.`che_actif_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces` , 
+`T1`.`che_actif_acces`
+ FROM b1.tbl_utilisateurs T0
+ LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_utilisateur
+
+WHERE (`T0`.`chi_id_utilisateur` = :T0_chi_id_utilisateur
+   AND `T0`.`che_actif_utilisateur` = :T0_che_actif_utilisateur
+   AND `T0`.`chp_nom_de_connexion_utilisateur` LIKE :T0_chp_nom_de_connexion_utilisateur
+   AND `T0`.`chx_acces_utilisateur` = :T0_chx_acces_utilisateur
+   AND `T1`.`chp_nom_acces` LIKE :T1_chp_nom_acces
+   AND `T1`.`che_actif_acces` = :T1_che_actif_acces
+   AND `T0`.`chx_acces_utilisateur` NOT IN :acces_pas_dans) 
+ORDER BY `T0`.`che_actif_utilisateur` DESC, `T0`.`chi_id_utilisateur` DESC  
+LIMIT :quantitee OFFSET :debut 
+;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_utilisateurs','1'),
 ('2001',NULL,'liste_ecran','#(meta(inclure_le_prefixe_de_la_base_devant_la_table(1))),
 sélectionner(
    valeurs(
@@ -14021,12 +23150,11 @@ sélectionner(
       champ(`T2`,`chx_metier_acces`),
       champ(`T3`,`chp_nom_groupe`),
       champ(`T4`,`chp_nom_metier`),
-      champ(`T0`,`chx_utilisateur_acteur`),
-      champ(`T0`,`chx_statut_acteur`)
+      champ(`T0`,`chx_utilisateur_acteur`)
    ),
    provenance(
       table_reference(
-         source(nom_de_la_table(tbl_acteurs,alias(T0),base(b2)))
+         source(nom_de_la_table(tbl_base2_acteurs,alias(T0),base(b2)))
       ),
       jointure_gauche(
          source(nom_de_la_table(tbl_utilisateurs,alias(T1),base(b1))),
@@ -14050,8 +23178,14 @@ sélectionner(
          comme(champ(`T0`,`chp_nom_acteur`),:T0_chp_nom_acteur),
          comme(champ(`T0`,`chp_prenom_acteur`),:T0_chp_prenom_acteur),
          comme(champ(`T1`,`chp_nom_de_connexion_utilisateur`),:T1_chp_nom_de_connexion_utilisateur),
-         egal(champ(`T0`,`chx_utilisateur_acteur`),:T0_chx_utilisateur_acteur),
-         egal(champ(`T0`,`chx_statut_acteur`),:T0_chx_statut_acteur)
+         comme(champ(`T2`,`chp_nom_acces`),:T2_chp_nom_acces),
+         egal(champ(`T2`,`chx_groupe_acces`),:T2_chx_groupe_acces),
+         egal(champ(`T2`,`chx_metier_acces`),:T2_chx_metier_acces),
+         egal(champ(`T2`,`che_actif_acces`),:T2_che_actif_acces),
+         egal(champ(`T3`,`chi_id_groupe`),:T3_chi_id_groupe),
+         comme(champ(`T3`,`chp_nom_groupe`),:T3_chp_nom_groupe),
+         comme(champ(`T4`,`chp_nom_metier`),:T4_chp_nom_metier),
+         egal(champ(`T0`,`chx_utilisateur_acteur`),:T0_chx_utilisateur_acteur)
       )
    ),
    complements(
@@ -14062,8 +23196,8 @@ sélectionner(
 SELECT 
 `T0`.`chp_nom_acteur` , `T0`.`chp_prenom_acteur` , `T0`.`chx_utilisateur_acteur` , `T1`.`chp_nom_de_connexion_utilisateur` , `T2`.`chi_id_acces` , 
 `T1`.`chx_acces_utilisateur` , `T2`.`chp_nom_acces` , `T2`.`chx_groupe_acces` , `T2`.`chx_metier_acces` , `T3`.`chp_nom_groupe` , 
-`T4`.`chp_nom_metier` , `T0`.`chx_utilisateur_acteur` , `T0`.`chx_statut_acteur`
- FROM b2.tbl_acteurs T0
+`T4`.`chp_nom_metier` , `T0`.`chx_utilisateur_acteur`
+ FROM b2.tbl_base2_acteurs T0
  LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_acteur
 
  LEFT JOIN b1.tbl_acces T2 ON T2.chi_id_acces = T1.chx_acces_utilisateur
@@ -14075,11 +23209,17 @@ SELECT
 WHERE (`T0`.`chp_nom_acteur` LIKE :T0_chp_nom_acteur
    AND `T0`.`chp_prenom_acteur` LIKE :T0_chp_prenom_acteur
    AND `T1`.`chp_nom_de_connexion_utilisateur` LIKE :T1_chp_nom_de_connexion_utilisateur
-   AND `T0`.`chx_utilisateur_acteur` = :T0_chx_utilisateur_acteur
-   AND `T0`.`chx_statut_acteur` = :T0_chx_statut_acteur) 
+   AND `T2`.`chp_nom_acces` LIKE :T2_chp_nom_acces
+   AND `T2`.`chx_groupe_acces` = :T2_chx_groupe_acces
+   AND `T2`.`chx_metier_acces` = :T2_chx_metier_acces
+   AND `T2`.`che_actif_acces` = :T2_che_actif_acces
+   AND `T3`.`chi_id_groupe` = :T3_chi_id_groupe
+   AND `T3`.`chp_nom_groupe` LIKE :T3_chp_nom_groupe
+   AND `T4`.`chp_nom_metier` LIKE :T4_chp_nom_metier
+   AND `T0`.`chx_utilisateur_acteur` = :T0_chx_utilisateur_acteur) 
 ORDER BY `T0`.`chx_utilisateur_acteur` DESC  
 LIMIT :quantitee OFFSET :debut 
-;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acteurs','2'),
+;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_base2_acteurs','2'),
 ('2002',NULL,'select','#(meta(inclure_le_prefixe_de_la_base_devant_la_table(1))),
 sélectionner(
    valeurs(
@@ -14094,13 +23234,11 @@ sélectionner(
       champ(`T2`,`chx_groupe_acces`),
       champ(`T2`,`chx_metier_acces`),
       champ(`T3`,`chp_nom_groupe`),
-      champ(`T4`,`chp_nom_metier`),
-      champ(`T0`,`chx_statut_acteur`),
-      champ(`T5`,`chp_cle_grandeur`)
+      champ(`T4`,`chp_nom_metier`)
    ),
    provenance(
       table_reference(
-         source(nom_de_la_table(tbl_acteurs,alias(T0),base(b2)))
+         source(nom_de_la_table(tbl_base2_acteurs,alias(T0),base(b2)))
       ),
       jointure_gauche(
          source(nom_de_la_table(tbl_utilisateurs,alias(T1),base(b1))),
@@ -14117,10 +23255,6 @@ sélectionner(
       jointure_gauche(
          source(nom_de_la_table(tbl_metiers,alias(T4),base(b1))),
          contrainte(egal(champ(T4,chi_id_metier),champ(T2,chx_metier_acces)))
-      ),
-      jointure_gauche(
-         source(nom_de_la_table(tbl_grandeurs,alias(T5),base(b1))),
-         contrainte(egal(champ(T5,chi_id_grandeur),champ(T0,chx_statut_acteur)))
       )
    ),
    conditions(egal(champ(`T0`,`chx_utilisateur_acteur`),:T0_chx_utilisateur_acteur))
@@ -14128,8 +23262,8 @@ sélectionner(
 SELECT 
 `T0`.`chx_utilisateur_acteur` , `T0`.`chp_nom_acteur` , `T0`.`chp_prenom_acteur` , `T1`.`chi_id_utilisateur` , `T1`.`chp_nom_de_connexion_utilisateur` , 
 `T1`.`chx_acces_utilisateur` , `T1`.`che_actif_utilisateur` , `T2`.`chp_nom_acces` , `T2`.`chx_groupe_acces` , `T2`.`chx_metier_acces` , 
-`T3`.`chp_nom_groupe` , `T4`.`chp_nom_metier` , `T0`.`chx_statut_acteur` , `T5`.`chp_cle_grandeur`
- FROM b2.tbl_acteurs T0
+`T3`.`chp_nom_groupe` , `T4`.`chp_nom_metier`
+ FROM b2.tbl_base2_acteurs T0
  LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_acteur
 
  LEFT JOIN b1.tbl_acces T2 ON T2.chi_id_acces = T1.chx_acces_utilisateur
@@ -14138,53 +23272,48 @@ SELECT
 
  LEFT JOIN b1.tbl_metiers T4 ON T4.chi_id_metier = T2.chx_metier_acces
 
- LEFT JOIN b1.tbl_grandeurs T5 ON T5.chi_id_grandeur = T0.chx_statut_acteur
-
 WHERE `T0`.`chx_utilisateur_acteur` = :T0_chx_utilisateur_acteur
-;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acteurs','2'),
+;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_base2_acteurs','2'),
 ('2003',NULL,'insert','#(meta(inclure_le_prefixe_de_la_base_devant_la_table(1))),
 insérer(
-   valeurs(affecte(champ(`chx_utilisateur_acteur`),:chx_utilisateur_acteur),affecte(champ(`chp_nom_acteur`),:chp_nom_acteur),affecte(champ(`chp_prenom_acteur`),:chp_prenom_acteur),affecte(champ(`chx_statut_acteur`),:chx_statut_acteur)),
+   valeurs(affecte(champ(`chx_utilisateur_acteur`),:chx_utilisateur_acteur),affecte(champ(`chp_nom_acteur`),:chp_nom_acteur),affecte(champ(`chp_prenom_acteur`),:chp_prenom_acteur)),
    provenance(
       table_reference(
-         source(nom_de_la_table(tbl_acteurs,base(b2)))
+         source(nom_de_la_table(tbl_base2_acteurs,base(b2)))
       )
    )
 )  ','/*meta(inclure_le_prefixe_de_la_base_devant_la_table(1))*/
 
-INSERT INTO b2.`tbl_acteurs`(
+INSERT INTO b2.`tbl_base2_acteurs`(
     `chx_utilisateur_acteur` , 
     `chp_nom_acteur` , 
-    `chp_prenom_acteur` , 
-    `chx_statut_acteur`
+    `chp_prenom_acteur`
 ) VALUES (
     :chx_utilisateur_acteur , 
     :chp_nom_acteur , 
-    :chp_prenom_acteur , 
-    :chx_statut_acteur
-);',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acteurs','2'),
+    :chp_prenom_acteur
+);',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_base2_acteurs','2'),
 ('2004',NULL,'update','modifier(
-   valeurs(affecte(champ(`chp_nom_acteur`),:n_chp_nom_acteur),affecte(champ(`chp_prenom_acteur`),:n_chp_prenom_acteur),affecte(champ(`chx_statut_acteur`),:n_chx_statut_acteur)),
+   valeurs(affecte(champ(`chp_nom_acteur`),:n_chp_nom_acteur),affecte(champ(`chp_prenom_acteur`),:n_chp_prenom_acteur)),
    provenance(
       table_reference(
-         source(nom_de_la_table(tbl_acteurs,alias(T0),base(b2)))
+         source(nom_de_la_table(tbl_base2_acteurs,alias(T0),base(b2)))
       )
    ),
    conditions(egal(champ(`chx_utilisateur_acteur`),:c_chx_utilisateur_acteur))
-)  ','UPDATE b2.tbl_acteurs SET 
+)  ','UPDATE b2.tbl_base2_acteurs SET 
    `chp_nom_acteur` = :n_chp_nom_acteur , 
-   `chp_prenom_acteur` = :n_chp_prenom_acteur , 
-   `chx_statut_acteur` = :n_chx_statut_acteur
-WHERE `chx_utilisateur_acteur` = :c_chx_utilisateur_acteur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acteurs','2'),
+   `chp_prenom_acteur` = :n_chp_prenom_acteur
+WHERE `chx_utilisateur_acteur` = :c_chx_utilisateur_acteur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_base2_acteurs','2'),
 ('2005',NULL,'delete','supprimer(
    provenance(
       table_reference(
-         source(nom_de_la_table(tbl_acteurs,base(b2)))
+         source(nom_de_la_table(tbl_base2_acteurs,base(b2)))
       )
    ),
    conditions(egal(champ(`chx_utilisateur_acteur`),:chx_utilisateur_acteur))
-)  ','DELETE FROM b2.tbl_acteurs
-WHERE `chx_utilisateur_acteur` = :chx_utilisateur_acteur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_acteurs','2'),
+)  ','DELETE FROM b2.tbl_base2_acteurs
+WHERE `chx_utilisateur_acteur` = :chx_utilisateur_acteur',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_base2_acteurs','2'),
 ('2011','sources','liste_ecran','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_source`),
@@ -14253,7 +23382,7 @@ WHERE `T0`.`chi_id_source` = :T0_chi_id_source
    ),
    conditions(egal(champ(`chi_id_source`),:chi_id_source))
 )  ','DELETE FROM b1.tbl_sources
-WHERE `chi_id_source` = :chi_id_source ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_sources','1'),
+WHERE `chi_id_source` = :chi_id_source',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_sources','1'),
 ('2021',NULL,'liste_ecran','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_tache`),
@@ -14354,20 +23483,6 @@ WHERE `T0`.`chi_id_tache` = :T0_chi_id_tache
     :chd__dtm_tache , 
     :chd__dtc_tache
 );',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_taches','1'),
-('2024','taches','update','modifier(
-   valeurs(affecte(champ(`chp_texte_tache`),:n_chp_texte_tache),affecte(champ(`che_priorite_tache`),:n_che_priorite_tache),affecte(champ(`chd__dtm_tache`),:n_chd__dtm_tache),affecte(champ(`chx_utilisateur_tache`),:n_chx_utilisateur_tache)),
-   provenance(
-      table_reference(
-         source(nom_de_la_table(tbl_taches,alias(T0),base(b1)))
-      )
-   ),
-   conditions(egal(champ(`chi_id_tache`),:c_chi_id_tache))
-)  ','UPDATE b1.tbl_taches SET 
-   `chp_texte_tache` = :n_chp_texte_tache , 
-   `che_priorite_tache` = :n_che_priorite_tache , 
-   `chd__dtm_tache` = :n_chd__dtm_tache , 
-   `chx_utilisateur_tache` = :n_chx_utilisateur_tache
-WHERE `chi_id_tache` = :c_chi_id_tache ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_taches','1'),
 ('2025','tâches','delete','supprimer(
    provenance(
       table_reference(
@@ -14382,7 +23497,124 @@ WHERE `chi_id_tache` = :chi_id_tache ;',NULL,'0','2000-01-01 00:00:00.000','2000
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_taches offset 0 (1) */
-INSERT INTO tbl_taches (  chi_id_tache ,  chx_utilisateur_tache ,  chp_texte_tache ,  che_priorite_tache ,  chd__dtm_tache ,  chd__dtc_tache ,  che__nur_tache ) VALUES
-('1','1','les tâches des utilisateurs','5','2026-06-06 11:39:42.307','2026-02-09 07:38:23.887','0');
-/*================================================================================ FIN BLOC TABLE tbl_taches offset 0 */
+/*================================================================================ DEBUT BLOC TABLE tbl_groupes offset 0 (2) */
+INSERT INTO tbl_groupes (  chi_id_groupe ,  chp_nom_groupe ,  chx_parent_groupe ) VALUES
+('1',' dev','1'),
+('2','admin','2');
+/*================================================================================ FIN BLOC TABLE tbl_groupes offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_metiers offset 0 (2) */
+INSERT INTO tbl_metiers (  chi_id_metier ,  chp_nom_metier ,  chx_parent_metier ) VALUES
+('1','dev','1'),
+('2','admin','2');
+/*================================================================================ FIN BLOC TABLE tbl_metiers offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_acces offset 0 (3) */
+INSERT INTO tbl_acces (  chi_id_acces ,  chp_nom_acces ,  chx_groupe_acces ,  chx_metier_acces ,  cht_parametres_acces ,  che_actif_acces ) VALUES
+('0','anonymes','1','2','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"à propos\",\"attributs\":{\"data-chi_id_source\":\"1000\",\"data-chp_nom_source\":\"x_ecran_a_propos1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"17\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"à propos\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"38\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"1000\" data-chp_nom_source=\"x_ecran_a_propos1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"17\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"à propos\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"38\" data-separateur=\"0\">à propos</li>    "}','1'),
+('1','dev_dev','1','1','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"<svg class=\\\"rev_svg_dans_menu1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"-50 -50  100 100\\\"><g style=\\\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\\\" transform=\\\"   \\\"><circle cx=\\\"0\\\" cy=\\\"-10\\\" r=\\\"34\\\"></circle><path d=\\\" M -43 46 C -30 20 30 20 43 46 \\\"></path><circle cx=\\\"-10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><circle cx=\\\"10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><path d=\\\" M -10 0 C -15 10 15 10 10 0\\\"></path><path d=\\\" M 0 -10 V 0\\\"></path><path d=\\\" M -15 -15 H -30\\\"></path><path d=\\\" M 15 -15 H 30\\\"></path><path d=\\\" M -5 -15 c 0 -5 10 -5 10 0\\\"></path></g><path d=\\\" M -50 -50 h 100 v 100 h -100 v -100 \\\" stroke=\\\"rgb(0, 0, 0)\\\" stroke-width=\\\"0\\\" fill=\\\"transparent\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\" transform=\\\"\\\" style=\\\"stroke:black;fill:transparent;stroke-width:0.1;\\\"></path></svg>\",\"attributs\":{\"data-chi_id_source\":\"88\",\"data-chp_nom_source\":\"x_ecran_coordonnees1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"8\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"mes coordonnées\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"10\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":2,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"mes tâches\",\"attributs\":{\"data-chi_id_source\":\"1011\",\"data-chp_nom_source\":\"taches1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"1\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"1\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":3,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"les tâches\",\"attributs\":{\"data-chi_id_source\":\"991\",\"data-chp_nom_source\":\"taches2_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"10\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"les tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"11\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":4,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":8,\"contenu\":\"organisation\",\"attributs\":{\"data-liste_des_menus\":\"1\"},\"separateur\":0},{\"id_interne\":5,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"paramètres\",\"attributs\":{\"data-chi_id_source\":\"1019\",\"data-chp_nom_source\":\"parametres1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"21\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"paramètres\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"49\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":6,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"groupes\",\"attributs\":{\"data-chi_id_source\":\"94\",\"data-chp_nom_source\":\"groupes1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"9\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"groupes\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"9\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":7,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"métier\",\"attributs\":{\"data-chi_id_source\":\"96\",\"data-chp_nom_source\":\"metiers1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"5\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"métier\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"5\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":8,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"accès\",\"attributs\":{\"data-chi_id_source\":\"99\",\"data-chp_nom_source\":\"acces1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"7\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"accès\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"7\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":9,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"utilisateurs\",\"attributs\":{\"data-chi_id_source\":\"101\",\"data-chp_nom_source\":\"utilisateurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"3\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"3\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":10,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"sources\",\"attributs\":{\"data-chi_id_source\":\"1031\",\"data-chp_nom_source\":\"sources3_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"2\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"sources\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"43\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":11,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"autorisations\",\"attributs\":{\"data-chi_id_source\":\"105\",\"data-chp_nom_source\":\"autorisations1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"4\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"autorisations\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"4\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":12,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"menus\",\"attributs\":{\"data-chi_id_source\":\"107\",\"data-chp_nom_source\":\"menus1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"6\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"menus\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"6\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"88\" data-chp_nom_source=\"x_ecran_coordonnees1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"8\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"mes coordonnées\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"10\" data-separateur=\"0\"><svg class=\"rev_svg_dans_menu1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-50 -50  100 100\"><g style=\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\" transform=\"   \"><circle cx=\"0\" cy=\"-10\" r=\"34\"></circle><path d=\" M -43 46 C -30 20 30 20 43 46 \"></path><circle cx=\"-10\" cy=\"-15\" r=\"5\"></circle><circle cx=\"10\" cy=\"-15\" r=\"5\"></circle><path d=\" M -10 0 C -15 10 15 10 10 0\"></path><path d=\" M 0 -10 V 0\"></path><path d=\" M -15 -15 H -30\"></path><path d=\" M 15 -15 H 30\"></path><path d=\" M -5 -15 c 0 -5 10 -5 10 0\"></path></g><path d=\" M -50 -50 h 100 v 100 h -100 v -100 \" stroke=\"rgb(0, 0, 0)\" stroke-width=\"0\" fill=\"transparent\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"\" style=\"stroke:black;fill:transparent;stroke-width:0.1;\"></path></svg></li><li data-chi_id_source=\"1011\" data-chp_nom_source=\"taches1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"1\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"1\" data-separateur=\"0\">mes tâches</li><li data-chi_id_source=\"991\" data-chp_nom_source=\"taches2_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"10\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"les tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"11\" data-separateur=\"0\">les tâches</li><li data-liste_des_menus=\"1\">organisation<ul><li data-chi_id_source=\"1019\" data-chp_nom_source=\"parametres1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"21\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"paramètres\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"49\" data-separateur=\"0\">paramètres</li><li data-chi_id_source=\"94\" data-chp_nom_source=\"groupes1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"9\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"groupes\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"9\" data-separateur=\"0\">groupes</li><li data-chi_id_source=\"96\" data-chp_nom_source=\"metiers1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"5\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"métier\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"5\" data-separateur=\"0\">métier</li><li data-chi_id_source=\"99\" data-chp_nom_source=\"acces1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"7\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"accès\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"7\" data-separateur=\"0\">accès</li><li data-chi_id_source=\"101\" data-chp_nom_source=\"utilisateurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"3\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"3\" data-separateur=\"0\">utilisateurs</li><li data-chi_id_source=\"1031\" data-chp_nom_source=\"sources3_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"2\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"sources\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"43\" data-separateur=\"0\">sources</li><li data-chi_id_source=\"105\" data-chp_nom_source=\"autorisations1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"4\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"autorisations\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"4\" data-separateur=\"0\">autorisations</li><li data-chi_id_source=\"107\" data-chp_nom_source=\"menus1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"6\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"menus\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"6\" data-separateur=\"0\">menus</li></ul></li>    "}','1'),
+('2','admin_admin','2','2','{"le_json_du_menu":"[{\"id_interne\":1,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"<svg class=\\\"rev_svg_dans_menu1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"-50 -50  100 100\\\"><g style=\\\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\\\" transform=\\\"   \\\"><circle cx=\\\"0\\\" cy=\\\"-10\\\" r=\\\"34\\\"></circle><path d=\\\" M -43 46 C -30 20 30 20 43 46 \\\"></path><circle cx=\\\"-10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><circle cx=\\\"10\\\" cy=\\\"-15\\\" r=\\\"5\\\"></circle><path d=\\\" M -10 0 C -15 10 15 10 10 0\\\"></path><path d=\\\" M 0 -10 V 0\\\"></path><path d=\\\" M -15 -15 H -30\\\"></path><path d=\\\" M 15 -15 H 30\\\"></path><path d=\\\" M -5 -15 c 0 -5 10 -5 10 0\\\"></path></g><path d=\\\" M -50 -50 h 100 v 100 h -100 v -100 \\\" stroke=\\\"rgb(0, 0, 0)\\\" stroke-width=\\\"0\\\" fill=\\\"transparent\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\" transform=\\\"\\\" style=\\\"stroke:black;fill:transparent;stroke-width:0.1;\\\"></path></svg>\",\"attributs\":{\"data-chi_id_source\":\"88\",\"data-chp_nom_source\":\"x_ecran_coordonnees1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"11\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"mes coordonnées\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"12\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":2,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"mes tâches\",\"attributs\":{\"data-chi_id_source\":\"1011\",\"data-chp_nom_source\":\"taches1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"12\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"tâches\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"13\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":3,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"acteurs\",\"attributs\":{\"data-chi_id_source\":\"1016\",\"data-chp_nom_source\":\"acteurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"20\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"47\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":4,\"id_interne_parent\":0,\"replie\":0,\"contient_des_enfants\":7,\"contenu\":\"admin\",\"attributs\":{\"data-liste_des_menus\":\"1\"},\"separateur\":0},{\"id_interne\":11,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"param1\",\"attributs\":{\"data-chi_id_source\":\"1019\",\"data-chp_nom_source\":\"parametres1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"22\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"param1\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"59\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":5,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"groupes\",\"attributs\":{\"data-chi_id_source\":\"94\",\"data-chp_nom_source\":\"groupes1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"13\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"groupes\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"25\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":6,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"métier\",\"attributs\":{\"data-chi_id_source\":\"96\",\"data-chp_nom_source\":\"metiers1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"14\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"métier\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"27\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":7,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"accès\",\"attributs\":{\"data-chi_id_source\":\"99\",\"data-chp_nom_source\":\"acces1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"15\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"accès\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"29\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":8,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"autorisations\",\"attributs\":{\"data-chi_id_source\":\"105\",\"data-chp_nom_source\":\"autorisations1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"16\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"autorisations\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"31\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":9,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"menus\",\"attributs\":{\"data-chi_id_source\":\"107\",\"data-chp_nom_source\":\"menus1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"18\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"menus\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"33\",\"data-separateur\":\"0\"},\"separateur\":0},{\"id_interne\":10,\"id_interne_parent\":4,\"replie\":0,\"contient_des_enfants\":0,\"contenu\":\"utilisateurs\",\"attributs\":{\"data-chi_id_source\":\"101\",\"data-chp_nom_source\":\"utilisateurs1_c.js\",\"data-chp_methode_menu\":\"entree_module\",\"data-chi_id_menu\":\"19\",\"data-cht_initialisation_menu\":\"null\",\"data-chp_titre_menu\":\"utilisateurs\",\"data-cht_condition_js_menu\":\"null\",\"data-cht_condition_menu\":\"null\",\"data-chx_autorisation_menu\":\"36\",\"data-separateur\":\"0\"},\"separateur\":0}]","le_html_ul_li_du_menu":"<li data-chi_id_source=\"88\" data-chp_nom_source=\"x_ecran_coordonnees1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"11\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"mes coordonnées\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"12\" data-separateur=\"0\"><svg class=\"rev_svg_dans_menu1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-50 -50  100 100\"><g style=\"stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;\" transform=\"   \"><circle cx=\"0\" cy=\"-10\" r=\"34\"></circle><path d=\" M -43 46 C -30 20 30 20 43 46 \"></path><circle cx=\"-10\" cy=\"-15\" r=\"5\"></circle><circle cx=\"10\" cy=\"-15\" r=\"5\"></circle><path d=\" M -10 0 C -15 10 15 10 10 0\"></path><path d=\" M 0 -10 V 0\"></path><path d=\" M -15 -15 H -30\"></path><path d=\" M 15 -15 H 30\"></path><path d=\" M -5 -15 c 0 -5 10 -5 10 0\"></path></g><path d=\" M -50 -50 h 100 v 100 h -100 v -100 \" stroke=\"rgb(0, 0, 0)\" stroke-width=\"0\" fill=\"transparent\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"\" style=\"stroke:black;fill:transparent;stroke-width:0.1;\"></path></svg></li><li data-chi_id_source=\"1011\" data-chp_nom_source=\"taches1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"12\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"tâches\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"13\" data-separateur=\"0\">mes tâches</li><li data-chi_id_source=\"1016\" data-chp_nom_source=\"acteurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"20\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"47\" data-separateur=\"0\">acteurs</li><li data-liste_des_menus=\"1\">admin<ul><li data-chi_id_source=\"1019\" data-chp_nom_source=\"parametres1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"22\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"param1\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"59\" data-separateur=\"0\">param1</li><li data-chi_id_source=\"94\" data-chp_nom_source=\"groupes1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"13\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"groupes\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"25\" data-separateur=\"0\">groupes</li><li data-chi_id_source=\"96\" data-chp_nom_source=\"metiers1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"14\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"métier\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"27\" data-separateur=\"0\">métier</li><li data-chi_id_source=\"99\" data-chp_nom_source=\"acces1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"15\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"accès\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"29\" data-separateur=\"0\">accès</li><li data-chi_id_source=\"105\" data-chp_nom_source=\"autorisations1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"16\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"autorisations\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"31\" data-separateur=\"0\">autorisations</li><li data-chi_id_source=\"107\" data-chp_nom_source=\"menus1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"18\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"menus\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"33\" data-separateur=\"0\">menus</li><li data-chi_id_source=\"101\" data-chp_nom_source=\"utilisateurs1_c.js\" data-chp_methode_menu=\"entree_module\" data-chi_id_menu=\"19\" data-cht_initialisation_menu=\"null\" data-chp_titre_menu=\"utilisateurs\" data-cht_condition_js_menu=\"null\" data-cht_condition_menu=\"null\" data-chx_autorisation_menu=\"36\" data-separateur=\"0\">utilisateurs</li></ul></li>"}','1');
+/*================================================================================ FIN BLOC TABLE tbl_acces offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_autorisations offset 0 (53) */
+INSERT INTO tbl_autorisations (  chi_id_autorisation ,  chx_source_autorisation ,  chx_acces_autorisation ,  che_pour_sous_liste_autorisation ) VALUES
+('1','1011','1','0'),
+('3','101','1','0'),
+('4','105','1','0'),
+('5','96','1','0'),
+('6','107','1','0'),
+('7','99','1','0'),
+('9','94','1','0'),
+('10','88','1','0'),
+('11','991','1','0'),
+('12','88','2','0'),
+('13','1011','2','0'),
+('14','89','2','0'),
+('15','1012','2','0'),
+('16','98','1','0'),
+('17','106','1','0'),
+('18','95','1','0'),
+('19','108','1','0'),
+('20','97','1','0'),
+('21','1012','1','0'),
+('22','992','1','0'),
+('23','102','1','0'),
+('24','89','1','0'),
+('25','94','2','0'),
+('27','96','2','0'),
+('28','97','2','0'),
+('29','99','2','0'),
+('30','98','2','0'),
+('31','105','2','0'),
+('32','106','2','0'),
+('33','107','2','0'),
+('34','108','2','0'),
+('35','102','2','0'),
+('36','101','2','0'),
+('38','1000','0','0'),
+('41','95','2','0'),
+('43','1031','1','0'),
+('44','1032','1','0'),
+('45','1033','2','1'),
+('46','1034','2','1'),
+('47','1016','2','0'),
+('48','1017','2','0'),
+('49','1019','1','0'),
+('50','1020','1','0'),
+('51','1021','1','0'),
+('52','1022','1','0'),
+('53','1023','1','0'),
+('54','1024','1','0'),
+('55','1023','2','0'),
+('56','1024','2','0'),
+('57','1033','1','1'),
+('58','1034','1','1'),
+('59','1019','2','0'),
+('60','1020','2','0');
+/*================================================================================ FIN BLOC TABLE tbl_autorisations offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_menus offset 0 (22) */
+INSERT INTO tbl_menus (  chi_id_menu ,  cht_libelle_menu ,  chp_titre_menu ,  chx_autorisation_menu ,  chp_methode_menu ,  cht_initialisation_menu ,  cht_condition_menu ,  cht_condition_js_menu ) VALUES
+('1','mes tâches','tâches','1','entree_module',NULL,NULL,NULL),
+('2','sources','sources','43','entree_module',NULL,NULL,NULL),
+('3','utilisateurs','utilisateurs','3','entree_module',NULL,NULL,NULL),
+('4','autorisations','autorisations','4','entree_module',NULL,NULL,NULL),
+('5','métier','métier','5','entree_module',NULL,NULL,NULL),
+('6','menus','menus','6','entree_module',NULL,NULL,NULL),
+('7','accès','accès','7','entree_module',NULL,NULL,NULL),
+('8','<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><g style="stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;" transform="   "><circle cx="0" cy="-10" r="34"></circle><path d=" M -43 46 C -30 20 30 20 43 46 "></path><circle cx="-10" cy="-15" r="5"></circle><circle cx="10" cy="-15" r="5"></circle><path d=" M -10 0 C -15 10 15 10 10 0"></path><path d=" M 0 -10 V 0"></path><path d=" M -15 -15 H -30"></path><path d=" M 15 -15 H 30"></path><path d=" M -5 -15 c 0 -5 10 -5 10 0"></path></g><path d=" M -50 -50 h 100 v 100 h -100 v -100 " stroke="rgb(0, 0, 0)" stroke-width="0" fill="transparent" stroke-linejoin="round" stroke-linecap="round" transform="" style="stroke:black;fill:transparent;stroke-width:0.1;"></path></svg>','mes coordonnées','10','entree_module',NULL,NULL,NULL),
+('9','groupes','groupes','9','entree_module',NULL,NULL,NULL),
+('10','les tâches','les tâches','11','entree_module',NULL,NULL,NULL),
+('11','<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><g style="stroke:rgb(255, 255, 255);fill:transparent;stroke-width:8;" transform="   "><circle cx="0" cy="-10" r="34"></circle><path d=" M -43 46 C -30 20 30 20 43 46 "></path><circle cx="-10" cy="-15" r="5"></circle><circle cx="10" cy="-15" r="5"></circle><path d=" M -10 0 C -15 10 15 10 10 0"></path><path d=" M 0 -10 V 0"></path><path d=" M -15 -15 H -30"></path><path d=" M 15 -15 H 30"></path><path d=" M -5 -15 c 0 -5 10 -5 10 0"></path></g><path d=" M -50 -50 h 100 v 100 h -100 v -100 " stroke="rgb(0, 0, 0)" stroke-width="0" fill="transparent" stroke-linejoin="round" stroke-linecap="round" transform="" style="stroke:black;fill:transparent;stroke-width:0.1;"></path></svg>','mes coordonnées','12','entree_module',NULL,NULL,NULL),
+('12','mes tâches','tâches','13','entree_module',NULL,NULL,NULL),
+('13','groupes','groupes','25','entree_module',NULL,NULL,NULL),
+('14','métier','métier','27','entree_module',NULL,NULL,NULL),
+('15','accès','accès','29','entree_module',NULL,NULL,NULL),
+('16','autorisations','autorisations','31','entree_module',NULL,NULL,NULL),
+('17','à propos','à propos','38','entree_module',NULL,NULL,NULL),
+('18','menus','menus','33','entree_module',NULL,NULL,NULL),
+('19','utilisateurs','utilisateurs','36','entree_module',NULL,NULL,NULL),
+('20','acteurs','utilisateurs','47','entree_module',NULL,NULL,NULL),
+('21','paramètres','paramètres','49','entree_module',NULL,NULL,NULL),
+('22','param1','param1','59','entree_module',NULL,NULL,NULL);
+/*================================================================================ FIN BLOC TABLE tbl_menus offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (1) */
+INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
+('1','',NULL,NULL,'0','1','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','0');
+/*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */
