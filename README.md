@@ -250,6 +250,15 @@ et on obtiendra le tableau suivant
 ```
 
 
+Une fonction particulière : "appelf" permet d'appeler une fonction.
+
+Les paramètres de cette fonction sont, entre autres, 
+- le nom de la fonctions, 
+- les arguments, 
+- son mode d'appel ( async ), 
+- le fait qu'elle soit auto appelée ( conversion de javascript ), 
+- ...
+
 **3°) les commentaires:**
 
 La fonction # est une fonction spéciale dont le contenu est un commentaire

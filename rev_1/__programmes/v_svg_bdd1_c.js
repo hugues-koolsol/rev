@@ -164,6 +164,31 @@ class v_svg_bdd1{
     __liste_des_projets=[];
     #parseur_mysql=null;
     #objet_conversion_rev_vers_sql=null;
+    couleur_des_liens_grandeur='#d7b80c';
+    /*
+      =============================================================================================================
+    */
+    vv_bouton_masquer_liens_grandeur( mat , d ){
+        let masquer=false;
+        if(document.getElementById('vv_bouton_masquer_liens_grandeur').value==='1'){
+           document.getElementById('vv_bouton_masquer_liens_grandeur').value='0';
+           masquer=false;
+        }else{
+           document.getElementById('vv_bouton_masquer_liens_grandeur').value='1';
+           masquer=true;
+        }
+        let lst1=document.getElementById( 'refZnDessin' ).querySelectorAll( '[type_element="reference_croisée"]' );
+        for(let i=0;i<lst1.length;i++){
+            if( lst1[i].getAttribute('nom_parent_table') && lst1[i].getAttribute('nom_parent_table') === "tbl_grandeurs"){
+                if(masquer === false){
+                    lst1[i].style.stroke = this.couleur_des_liens_grandeur
+                }else{
+                    lst1[i].style.stroke = 'transparent'
+                }
+            }
+        }
+        return({"__xst" : __xsu});
+    }
     /*
       =============================================================================================================
     */
@@ -1683,9 +1708,9 @@ class v_svg_bdd1{
                         var d='M 0 0 C 10 0 10 20 20 20';
                         max_id_svg++;
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:#d7b80c;stroke-opacity:0.4';
+                            couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.4';
                             if(nn !== '1'){
-                                couleur='stroke:#d7b80c;stroke-opacity:0.2';
+                                couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.2';
                             }
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[max_id_svg]={
@@ -1730,7 +1755,7 @@ class v_svg_bdd1{
                     }else{
                         /* si le champ était déjà lié, il faut modifier le lien existant */
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:#d7b80c;stroke-opacity:0.4';
+                            couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.4';
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_champ']=id_svg_parent_champ;
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_table']=id_svg_parent_table;
@@ -7082,6 +7107,8 @@ class v_svg_bdd1{
                         document.getElementById( 'vv_bouton_sauver_general' ).innerHTML='sauver ' + this.#id_bdd_de_la_base_en_cours;
                         document.getElementById( 'vv_bouton_editer_general' ).style.visibility='visible';
                         document.getElementById( 'vv_bouton_editer_general' ).innerHTML='editer ' + this.#id_bdd_de_la_base_en_cours;
+                        document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).style.visibility='visible';
+                        document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).innerHTML='masquer grandeur ' + this.#id_bdd_de_la_base_en_cours;
                         let aa=element.querySelectorAll( '[type_element="rectangle_de_base"]' );
                         if(aa.length === 1){
                             this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[aa[0].id].proprietes.donnees_rev_meta_de_la_base=aa[0].getAttribute( 'donnees_rev_meta_de_la_base' );
@@ -9617,9 +9644,9 @@ class v_svg_bdd1{
                                     var couleur_du_lien='stroke:brown;stroke-opacity:0.6;';
                                     if(nom_parent_table === 'tbl_grandeurs'){
                                         if(non_nulle === 0){
-                                            couleur_du_lien='stroke:#d7b80c;stroke-opacity:0.3;';
+                                            couleur_du_lien='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.3;';
                                         }else{
-                                            couleur_du_lien='stroke:orange;stroke-opacity:0.6;';
+                                            couleur_du_lien='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.6;';
                                         }
                                     }else{
                                         if(non_nulle === 0){
@@ -9738,6 +9765,11 @@ class v_svg_bdd1{
         document.getElementById( 'vv_bouton_sauver_general' ).innerHTML='sauver ' + this.#id_bdd_de_la_base_en_cours;
         document.getElementById( 'vv_bouton_editer_general' ).style.visibility='visible';
         document.getElementById( 'vv_bouton_editer_general' ).innerHTML='editer ' + this.#id_bdd_de_la_base_en_cours;
+        document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).style.visibility='visible';
+        document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).innerHTML='masquer grandeur ' + this.#id_bdd_de_la_base_en_cours;
+        
+        
+        
         this.#svg_tableaux_des_references_amont_aval[id_bdd_de_la_base]=[];
         this.#id_svg_de_la_base_en_cours=indice_svg_courant;
         this.#arbre[id_bdd_de_la_base].arbre_svg[indice_svg_courant]={
@@ -9907,6 +9939,8 @@ class v_svg_bdd1{
                 document.getElementById( 'vv_bouton_reecrire_general' ).style.visibility='hidden';
                 document.getElementById( 'vv_bouton_sauver_general' ).style.visibility='hidden';
                 document.getElementById( 'vv_bouton_editer_general' ).style.visibility='hidden';
+                document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).style.visibility='hidden';
+                
             }
         }else{
             document.getElementById( 'message_dans_le_svg' ).innerHTML='Veuillez sélectionner une base';
@@ -9975,6 +10009,7 @@ class v_svg_bdd1{
             cmds+='<button class="yy_b1 yy__1" id="vv_bouton_editer_general" style="visibility:hidden;" rev_clic1="m1(n1(' + this.moi + '),f1(editer_la_base_en_cours()))">éditer</button>';
             cmds+='<button class="yy_b1 yy__1" id="vv_bouton_sauver_general" style="visibility:hidden;" rev_clic1="m1(n1(' + this.moi + '),f1(sauvegarder_la_base_en_cours()))">sauver</button>';
             cmds+='<button class="yy_b1 yy__3" id="vv_bouton_reecrire_general" style="visibility:hidden;" rev_clic1="m1(n1(' + this.moi + '),f1(reecrire_la_base_a_partir_du_shema()))' + '">réécrire</button>';
+            cmds+='<button class="yy_b1 yy__1" id="vv_bouton_masquer_liens_grandeur" style="visibility:hidden;" rev_clic1="m1(n1(' + this.moi + '),f1(vv_bouton_masquer_liens_grandeur()))" value="0" title="masquer les liens grandeur">masquer grandeur</button>';
             document.getElementById( 'vv_liste_des_bases' ).innerHTML=cmds;
             var rev='';
             this.init001( 'refZnDessin' , 'div_svg1' );
