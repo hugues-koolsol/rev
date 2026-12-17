@@ -165,22 +165,23 @@ class v_svg_bdd1{
     #parseur_mysql=null;
     #objet_conversion_rev_vers_sql=null;
     couleur_des_liens_grandeur='#d7b80c';
+    option_bouton_masquer_liens_grandeur=false;
+    
     /*
       =============================================================================================================
     */
     vv_bouton_masquer_liens_grandeur( mat , d ){
-        let masquer=false;
         if(document.getElementById('vv_bouton_masquer_liens_grandeur').value==='1'){
            document.getElementById('vv_bouton_masquer_liens_grandeur').value='0';
-           masquer=false;
+           this.option_bouton_masquer_liens_grandeur=false;
         }else{
            document.getElementById('vv_bouton_masquer_liens_grandeur').value='1';
-           masquer=true;
+           this.option_bouton_masquer_liens_grandeur=true;
         }
         let lst1=document.getElementById( 'refZnDessin' ).querySelectorAll( '[type_element="reference_croisée"]' );
         for(let i=0;i<lst1.length;i++){
             if( lst1[i].getAttribute('nom_parent_table') && lst1[i].getAttribute('nom_parent_table') === "tbl_grandeurs"){
-                if(masquer === false){
+                if(this.option_bouton_masquer_liens_grandeur === false){
                     lst1[i].style.stroke = this.couleur_des_liens_grandeur
                 }else{
                     lst1[i].style.stroke = 'transparent'
@@ -1707,10 +1708,14 @@ class v_svg_bdd1{
                         };
                         var d='M 0 0 C 10 0 10 20 20 20';
                         max_id_svg++;
+                        let couleur_lien=this.couleur_des_liens_grandeur;
+                        if(this.option_bouton_masquer_liens_grandeur === true){
+                            couleur_lien='transparent';
+                        }
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.4';
+                            couleur='stroke:' + couleur_lien + ';stroke-opacity:0.4';
                             if(nn !== '1'){
-                                couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.2';
+                                couleur='stroke:' + couleur_lien + ';stroke-opacity:0.2';
                             }
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[max_id_svg]={
@@ -1755,7 +1760,11 @@ class v_svg_bdd1{
                     }else{
                         /* si le champ était déjà lié, il faut modifier le lien existant */
                         if(table_mere === 'tbl_grandeurs'){
-                            couleur='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.4';
+                            let couleur_lien=this.couleur_des_liens_grandeur;
+                            if(this.option_bouton_masquer_liens_grandeur === true){
+                                couleur_lien='transparent';
+                            }
+                            couleur='stroke:' + couleur_lien + ';stroke-opacity:0.4';
                         }
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_champ']=id_svg_parent_champ;
                         this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_du_path].proprietes['id_svg_parent_table']=id_svg_parent_table;
@@ -9643,10 +9652,14 @@ class v_svg_bdd1{
                                     var d='M 50 50 C 20 50 30 0 0 0';
                                     var couleur_du_lien='stroke:brown;stroke-opacity:0.6;';
                                     if(nom_parent_table === 'tbl_grandeurs'){
+                                        let couleur_lien=this.couleur_des_liens_grandeur;
+                                        if(this.option_bouton_masquer_liens_grandeur === true){
+                                            couleur_lien='transparent';
+                                        }
                                         if(non_nulle === 0){
-                                            couleur_du_lien='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.3;';
+                                            couleur_du_lien='stroke:' + couleur_lien + ';stroke-opacity:0.3;';
                                         }else{
-                                            couleur_du_lien='stroke:' + this.couleur_des_liens_grandeur + ';stroke-opacity:0.6;';
+                                            couleur_du_lien='stroke:' + couleur_lien + ';stroke-opacity:0.6;';
                                         }
                                     }else{
                                         if(non_nulle === 0){

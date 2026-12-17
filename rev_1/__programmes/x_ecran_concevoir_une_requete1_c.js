@@ -1188,95 +1188,39 @@ class x_ecran_concevoir_une_requete1{
                 }
             }else if(this.#obj_webs.type_de_requete === 'update'){
                 if(destination === 'conditions'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        zone_formule.value=avant + 'egal(champ(`' + nom_du_champ + '`) , :c_' + nom_du_champ + ')' + apres;
-                    }else{
-                        zone_formule.value=zone_formule.value + 'egal(champ(`' + nom_du_champ + '`) , :c_' + nom_du_champ + ')';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'egal(champ(`' + nom_du_champ + '`) , :c_' + nom_du_champ + ')' );
                 }else if(destination === 'champs_visualisation_update'){
-                    zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                }else if(destination === 'champs_combinaison_liste'){
-                    zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                }else if(destination === 'champs_combinaison_insert'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        let a_inserer='utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))';
-                        zone_formule.value=avant + a_inserer + apres;
-                        this.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
-                        
-                    }else{
-                        zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)' );
                 }else if(destination === 'champs_combinaison_update'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        let a_inserer='utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))';
-                        zone_formule.value=avant + a_inserer + apres;
-                        this.__ig1.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
-                        this.__ig1.derniere_zone_editee.selectionEnd=this.__ig1.derniere_zone_editee.selectionStart;
-                        this.__ig1.position_dans_la_derniere_zone_editee=this.__ig1.derniere_zone_editee.selectionStart;
-                    }else{
-                        zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' );
                 }else if(destination === 'specifites_champs_update'){
-                    debugger;
-                    /*
-                      if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                      let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                      let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                      zone_formule.value=avant + 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' + apres;
-                      }else{
-                      zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                      }
-                    */
-                }else if(destination === 'specifites_champs_insert'){
-                    debugger;
+                    this.inserer_dans_formule( zone_formule , '' + nom_du_champ + '(\n       #(specifite update 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n');
                 }else{
-                    zone_formule.value=zone_formule.value + 'affecte(champ(`' + nom_du_champ + '`) , :n_' + nom_du_champ + ')';
+                    this.inserer_dans_formule( zone_formule , 'affecte(champ(`' + nom_du_champ + '`) , :n_' + nom_du_champ + ')' );
                 }
             }else if(this.#obj_webs.type_de_requete === 'insert'){
-                zone_formule.value=zone_formule.value + 'affecte(champ(`' + nom_du_champ + '`) , :' + nom_du_champ + '),';
+                if(destination === 'champs_sortie'){
+                    this.inserer_dans_formule( zone_formule , 'affecte(champ(`' + nom_du_champ + '`) , :' + nom_du_champ + ')'  );
+                }else if(destination === 'champs_combinaison_insert'){
+                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`' + nom_du_champ + '`))'  );
+                }else if(destination === 'specifites_champs_insert'){
+                    this.inserer_dans_formule( zone_formule , '   ' + nom_du_champ + '(\n       #(specifite insert 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n'  );
+                }else{
+                    this.inserer_dans_formule( zone_formule , 'champ(`' + nom_du_champ + '`)'  );
+                }
             }else if(this.#obj_webs.type_de_requete === 'liste_ecran'){
                 if(destination === 'conditions'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        zone_formule.value=avant + 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')' + apres;
-                    }else{
-                        zone_formule.value=zone_formule.value + 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')'  );
                 }else if(destination === 'champs_combinaison_liste'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        let a_inserer='champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                        zone_formule.value=avant + a_inserer + apres;
-                        zone_formule.selectionStart=avant.length + a_inserer.length;
-                        zone_formule.selectionEnd=avant.length + a_inserer.length;
-                    }else{
-                        zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))'  );
                 }else{
-                    zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`),';
+                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)'  );
                 }
             }else if(this.#obj_webs.type_de_requete === 'select'){
                 if(destination === 'conditions'){
-                    if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
-                        let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
-                        let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
-                        let a_inserer='egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')';
-                        zone_formule.value=avant + a_inserer + apres;
-                        zone_formule.selectionStart=avant.length + a_inserer.length;
-                        zone_formule.selectionEnd=avant.length + a_inserer.length;
-                    }else{
-                        zone_formule.value=zone_formule.value + 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')';
-                    }
+                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')'  );
                 }else{
-                    zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`),';
+                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)'  );
                 }
             }else{
                 zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`),';
@@ -1294,6 +1238,20 @@ class x_ecran_concevoir_une_requete1{
         }
         zone_formule.focus();
         return({"__xst" : __xsu});
+    }
+    /*
+      =============================================================================================================
+    */
+    inserer_dans_formule( zone_formule , a_inserer ){
+        if(this.__ig1.derniere_zone_editee && this.__ig1.derniere_zone_editee.id === 'zone_formule'){
+            let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
+            let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
+            zone_formule.value=avant + a_inserer + apres;
+            this.__ig1.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
+            this.__ig1.derniere_zone_editee.selectionEnd=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
+        }else{
+            zone_formule.value=zone_formule.value + a_inserer;
+        }
     }
     /*
       =============================================================================================================
