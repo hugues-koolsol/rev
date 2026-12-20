@@ -50,7 +50,7 @@ class grandeurs1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chx_parametre_grandeur" ,"lib" : 'id du paramètre'},
-            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.2'},
+            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.1'},
             {"nt" : 'non_vide1' ,"nz" : "cht_rev_grandeur" ,"lib" : 'rev de la grandeur'},
             {"nt" : 'zero_un1' ,"nz" : "che_actif_grandeur" ,"lib" : 'la grandeur est active'}
         ];
@@ -254,7 +254,7 @@ class grandeurs1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chx_parametre_grandeur" ,"lib" : 'id du paramètre'},
-            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.2'},
+            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.1'},
             {"nt" : 'non_vide1' ,"nz" : "cht_rev_grandeur" ,"lib" : 'rev de la grandeur'},
             {"nt" : 'parmis1' ,"nz" : "che_actif_grandeur" ,"lib" : 'la grandeur est active' ,"p" : [0,1]}
         ];

@@ -632,6 +632,9 @@ class utilisateurs1{
                 o1+=this.__ig1.la_liste_est_vide();
             }
         }
+        if(this.__ig1.__deverminage === 2){
+            o1='<div class="yy__4">1119</div>' + o1;
+        }
         return o1;
     }
     /*

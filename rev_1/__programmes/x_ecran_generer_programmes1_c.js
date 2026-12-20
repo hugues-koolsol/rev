@@ -447,11 +447,11 @@ class x_ecran_generer_programmes1{
         if(liste_des_champs_libelles.length === 0){
             if(obj_champ.hasOwnProperty( 'champ_pere' ) && obj_champ.champ_pere !== ''){
                 /* il faut aller chercher les libelles parents */
-                if( this.#obj_bdd[obj_champ.table_mere] === undefined ){
+                if(this.#obj_bdd[obj_champ.table_mere] === undefined){
                     if(obj_champ.table_mere === 'tbl_utilisateurs'){
-                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini, utilisez le mot clé session(chi_id_utilisateur) dans les requêtes' )
+                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini, utilisez le mot clé session(chi_id_utilisateur) dans les requêtes' );
                     }else{
-                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini' )
+                        throw new Error( 'le lien du champ ' + obj_champ.nom_du_champ + ' vers la table ' + obj_champ.table_mere + ' est indéfini' );
                     }
                 }
                 let les_champs_de_la_table_mere=this.#obj_bdd[obj_champ.table_mere].champs;
@@ -3617,8 +3617,6 @@ class x_ecran_generer_programmes1{
                                         "lng_maxlength" : lng_maxlength
                                     };
                                     src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_varchar1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
-
-                                    
                                 }else{
                                     debugger;
                                     return({
@@ -7548,8 +7546,8 @@ class x_ecran_generer_programmes1{
                         src_client2+='            /* cas 1 */\r\n';
                         if(c_est_un_premier_champ_de_combinaison !== null){
                             const pref1=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[0];
-                            if(pref1 && pref1.htm_pref!==''){
-                                src_client2+='            lst+=\'' + pref1.htm_pref.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\';\r\n';
+                            if(pref1 && pref1.htm_pref !== ''){
+                                src_client2+='            lst+=\'' + pref1.htm_pref.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\';\r\n';
                             }
                         }
                         if(fonction_pour_liste1 !== ''){
@@ -7559,8 +7557,8 @@ class x_ecran_generer_programmes1{
                         }
                         if(c_est_un_premier_champ_de_combinaison !== null){
                             const post1=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[0];
-                            if(post1 && post1.htm_post!==''){
-                                src_client2+='            lst+=\'' + post1.htm_post.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\';\r\n';
+                            if(post1 && post1.htm_post !== ''){
+                                src_client2+='            lst+=\'' + post1.htm_post.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\';\r\n';
                             }
                             for( let j=1 ; j < champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison.length ; j++ ){
                                 let combi=champs_combinaison_liste[c_est_un_premier_champ_de_combinaison].combinaison[j];
@@ -7868,7 +7866,7 @@ class x_ecran_generer_programmes1{
                                             }else{
                                                 if(combi.le_champ_dans_la_base.genre_numerique_du_champ === 5){
                                                     if(combi.nom_complet_du_champ === 'T0_fld_phare_echa'){
-                                                        debugger
+                                                        debugger;
                                                     }
                                                     src_client2+='                /* cas 10.2.1 */\r\n';
                                                     src_client2+='                if(tup.' + combi.nom_complet_du_champ + ' === 1){\r\n';

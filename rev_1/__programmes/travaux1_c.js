@@ -22,7 +22,14 @@ class travaux1{
             "T0_chx_utilisateur_travail" : {"nom" : 'id utilisateur' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
             "T0_chd_dtc_travail" : {"nom" : 'dt création' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
             "T1_chp_nom_de_connexion_utilisateur" : {"nom" : 'nom utilisateur' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
-            "T0_chp_etat_travail" : {"nom" : 'état' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false} ,
+            "T0_chx_etat_travail" : {
+                 /*  */
+                "nom" : 'état' ,
+                "taille" : 9 ,
+                "défaut" : '' ,
+                "masqué" : false ,
+                "rerefence_a_une_grandeur" : {"chi_id_parametre" : 10001 ,"table_mere" : "tbl_grandeurs" ,"puiser_avec" : "grandeurs2"}
+            } ,
             "T0_chn_duree_travail" : {"nom" : 'durée >=' ,"taille" : 9 ,"défaut" : '' ,"masqué" : false}
         }
     };
@@ -38,7 +45,7 @@ class travaux1{
         "`T0`.`chx_utilisateur_travail`" : 'id utilisateur' ,
         "`T0`.`chd_dtc_travail`" : 'dt création' ,
         "`T1`.`chp_nom_de_connexion_utilisateur`" : 'nom de connexion' ,
-        "`T0`.`chp_etat_travail`" : 'état' ,
+        "`T0`.`chx_etat_travail`" : 'état' ,
         "`T0`.`chn_duree_travail`" : 'durée'
     };
     /*
@@ -113,7 +120,8 @@ class travaux1{
             /*  */
             {"nc" : "id1" ,"nz" : 'chi_id_travail' ,"m" : 'une erreur système est survenue sur le champ "identifiant"'},
             {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'},
-            {"nc" : "float1" ,"nz" : 'chn_duree_travail' ,"vpd" : 0 ,"lib" : 'durée'}
+            {"nc" : "float1" ,"nz" : 'chn_duree_travail' ,"vpd" : 0 ,"lib" : 'durée'},
+            {"nc" : "entier1" ,"nz" : 'chx_etat_travail' ,"vpd" : null ,"lib" : 'état'}
         ];
         let __obj_convertions=this.__ig1.__fnt1.convertir_les_zonnes_saisies( __les_convertions , fo1 );
         if(__obj_convertions.__xst !== __xsu){
@@ -123,15 +131,7 @@ class travaux1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chp_resume_travail" ,"lib" : 'résumé du travail' ,"ldc" : '64'},
-            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'},
-            {
-                    "nt" : 'parmis1' ,
-                    "nz" : "chp_etat_travail" ,
-                    "lib" : 'état du travail' ,
-                    "p" : [
-                        /* tbel */
-                        'en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement']
-                }
+            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'}
         ];
         let __obj_tests=this.__ig1.__fnt1.tester_les_zonnes_saisies( __les_tests , fo1 );
         if(__obj_tests.__xst !== __xsu){
@@ -193,28 +193,23 @@ class travaux1{
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {
-            "nom_du_champ" : "chp_etat_travail" ,
-            "__contexte" : "modification1" ,
-            "longueur_du_champ" : '32' ,
-            "liens_parmis_du_genre1" : [
-                "en_file_d_attente",
-                "en_pause",
-                "en_cours",
-                "ok_termine",
-                "ko_termine",
-                "ok_mais_avertissement"
-            ] ,
-            "libelle_du_champ" : "état du travail"
-        } );
-        /*
-          =====================================================================================================
-        */
         o1+=this.__ig1.__fnt1.html_edition_de_zones_textarea2( tup , {"nom_du_champ" : "cht_log_travail" ,"__contexte" : "modification1" ,"libelle_du_champ" : "contenu du log" ,"rows" : 10 ,"cols" : 50} );
         /*
           =====================================================================================================
         */
         o1+=this.__ig1.__fnt1.html_de_zones_entier2( tup , {"nom_du_champ" : "chn_duree_travail" ,"__contexte" : "modification1" ,"libelle_du_champ" : "durée" ,"lng_size" : 21 ,"lng_maxlength" : null} );
+        /*
+          =====================================================================================================
+        */
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_grandeurx2( tup , {
+            "nom_du_champ" : "chx_etat_travail" ,
+            "__contexte" : "modification1" ,
+            "libelle_du_champ" : "état" ,
+            "chi_id_basedd" : 1 ,
+            "chi_id_parametre" : 10001 ,
+            "bouton_vider" : true ,
+            "nom_du_lien" : "grandeurs2"
+        } , this );
         /*
           =====================================================================================================
         */
@@ -278,19 +273,22 @@ class travaux1{
         /*
           =====================================================================================================
         */
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_grandeurx2( tup , {
+            "nom_du_champ" : "chx_etat_travail" ,
+            "__contexte" : "supprimer1" ,
+            "libelle_du_champ" : "état" ,
+            "chi_id_basedd" : 1 ,
+            "chi_id_parametre" : 10001 ,
+            "nom_du_lien" : "grandeurs2"
+        } , this );
+        /*
+          =====================================================================================================
+        */
         o1+=this.__ig1.__fnt1.html_edition_de_zones_textarea2( tup , {"nom_du_champ" : "cht_rev_travail" ,"__contexte" : "supprimer1" ,"libelle_du_champ" : "description rev du travail" ,"rows" : 10 ,"cols" : 50} );
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_etat_travail" ,"__contexte" : "supprimer1" ,"longueur_du_champ" : 32 ,"libelle_du_champ" : "état du travail"} );
-        /*
-          =====================================================================================================
-        */
         o1+=this.__ig1.__fnt1.html_de_zones_entier2( tup , {"nom_du_champ" : "chx_projet_travail" ,"__contexte" : "supprimer1" ,"libelle_du_champ" : "référence du projet" ,"lng_size" : 21 ,"lng_maxlength" : null} );
-        /*
-          =====================================================================================================
-        */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_textarea2( tup , {"nom_du_champ" : "cht_utilisateur_travail" ,"__contexte" : "supprimer1" ,"libelle_du_champ" : "nom utilisateur" ,"rows" : 10 ,"cols" : 50} );
         /*
           =====================================================================================================
         */
@@ -348,7 +346,8 @@ class travaux1{
         /* conversion des données numériques verifier_creer début */
         let __les_convertions=[
             /*  */
-            {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'}
+            {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'},
+            {"nc" : "entier1" ,"nz" : 'chx_etat_travail' ,"vpd" : null ,"lib" : 'état'}
         ];
         let __obj_convertions=this.__ig1.__fnt1.convertir_les_zonnes_saisies( __les_convertions , fo1 );
         if(__obj_convertions.__xst !== __xsu){
@@ -358,15 +357,7 @@ class travaux1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chp_resume_travail" ,"lib" : 'résumé du travail' ,"ldc" : '64'},
-            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'},
-            {
-                    "nt" : 'parmis1' ,
-                    "nz" : "chp_etat_travail" ,
-                    "lib" : 'état du travail' ,
-                    "p" : [
-                        /* tbel */
-                        'en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement']
-                }
+            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'}
         ];
         let __obj_tests=this.__ig1.__fnt1.tester_les_zonnes_saisies( __les_tests , fo1 );
         if(__obj_tests.__xst !== __xsu){
@@ -422,26 +413,19 @@ class travaux1{
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {
-            "nom_du_champ" : "chp_etat_travail" ,
-            "__contexte" : "creer1" ,
-            "libelle_du_champ" : "état du travail" ,
-            "valeur_par_defaut" : 'en_file_d_attente' ,
-            "liens_parmis_du_genre1" : [
-                "en_file_d_attente",
-                "en_pause",
-                "en_cours",
-                "ok_termine",
-                "ko_termine",
-                "ok_mais_avertissement"
-            ] ,
-            "non_nulle" : true ,
-            "longueur_du_champ" : '32'
-        } );
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_textarea2( tup , {"nom_du_champ" : "cht_utilisateur_travail" ,"__contexte" : "creer1" ,"libelle_du_champ" : "nom utilisateur" ,"rows" : 10 ,"cols" : 50} );
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_textarea2( tup , {"nom_du_champ" : "cht_utilisateur_travail" ,"__contexte" : "creer1" ,"libelle_du_champ" : "nom utilisateur" ,"rows" : 10 ,"cols" : 50} );
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_grandeurx2( tup , {
+            "nom_du_champ" : "chx_etat_travail" ,
+            "__contexte" : "creer1" ,
+            "libelle_du_champ" : "état" ,
+            "chi_id_basedd" : 1 ,
+            "chi_id_parametre" : 10001 ,
+            "bouton_vider" : true ,
+            "nom_du_lien" : "grandeurs2"
+        } , this );
         /*
           =====================================================================================================
         */
@@ -564,67 +548,83 @@ class travaux1{
         return lst;
     }
     /*
-      =========================== extrait =========================================================================
+      =============================================================================================================
     */
     zones_liste1( le_colis1 ){
         let o1='';
         if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( 'liste1' )){
             let lst='';
-            for(let i in le_colis1.__xva['liste1'].__xva){
-                let tup=le_colis1.__xva['liste1'].__xva[i];
+            for(let i in le_colis1.__xva.liste1.__xva){
+                let tup=le_colis1.__xva.liste1.__xva[i];
                 lst+='<tr>';
+                /*
+                  =====================================================================================
+                */
                 lst+='<td>';
                 lst+=this.liste_des_boutons_action1( tup , le_colis1 );
                 lst+='</td>';
                 /*
+                  =====================================================================================
                 */
                 lst+='<td style="text-align:center;">';
-                lst+=this.__ig1.fi2( tup.T0_chi_id_travail );
+                /* cas 9.1.0 */
+                lst+='<span data-chi_id_travail="' + this.__ig1.fi2( tup.T0_chi_id_travail ) + '">' + this.__ig1.fi2( tup.T0_chi_id_travail ) + '</span>';
                 lst+='</td>';
                 /*
+                  =====================================================================================
                 */
-                lst+='<td style="text-align:center;">';
-                lst+=this.__ig1.fi2( tup.T0_chp_resume_travail );
-                if(tup.T0_chp_etat_travail !== null){
+                /*
+                  =====================================================================================
+                  combinaison résumé / état / utilisateur
+                */
+                lst+='<td style="text-align: center; overflow-wrap: break-word;">';
+                /* cas 3.2 */
+                lst+='<span class="" style="">' + this.__ig1.fi2( tup.T0_chp_resume_travail ) + '</span>';
+                /* cas 4.2 */
+                if(tup.T0_chx_etat_travail !== null){
                     lst+='<br />';
-                    if('en_file_d_attente' === tup.T0_chp_etat_travail){
-                        lst+='<span class="yy__xif">';
-                    }else if('ok_termine' === tup.T0_chp_etat_travail){
-                        lst+='<span class="yy__xsu">';
-                    }else if('ko_termine' === tup.T0_chp_etat_travail){
-                        lst+='<span class="yy__xer">';
-                    }else{
-                        lst+='<span class="yy__xdv">';
-                    }
-                    lst+=this.__ig1.fi2( tup.T0_chp_etat_travail ) + '</span>';
+                    lst+=this.__ig1.rendu_lst_grandeur1( 1 , tup.T0_chx_etat_travail );
+                    lst+='';
                 }
-                lst+='<br />';
-                lst+='(' + tup.T0_chx_utilisateur_travail + ')';
-                lst+=this.__ig1.fi2( tup.T1_chp_nom_de_connexion_utilisateur );
+                /* cas 4.3 */
+                lst+='<br />(<span class="" style="">(' + this.__ig1.fi2( tup.T0_chx_utilisateur_travail ) + ') </span>';
+                /* cas 4.4 */
+                lst+='<span class="" style="">' + this.__ig1.fi2( tup.T1_chp_nom_de_connexion_utilisateur ) + '</span>';
                 lst+='</td>';
                 /*
+                  =====================================================================================
                 */
-                lst+='<td style="max-width:360px;overflow:hidden;">';
-                lst+=this.__ig1.fi2( tup.T0_cht_rev_travail ).replace( /f1\(/ , 'f1(<br />' );
-                lst+='</td>';
-                lst+='<td style="text-align:center;">';
-                lst+=this.__ig1.fi2( tup.T0_chx_projet_travail );
+                lst+='<td style="max-width:24em;overflow:hidden;">';
+                /* cas 1 */
+                lst+=this.__ig1.fi2( tup.T0_cht_rev_travail ).substr( 0 , 200 );
                 lst+='</td>';
                 /*
+                  =====================================================================================
                 */
                 lst+='<td style="text-align:center;">';
-                lst+=this.__ig1.fi2( tup.T0_chn_duree_travail );
+                /* cas 9.1.3 */
+                lst+=tup.T0_chx_projet_travail;
                 lst+='</td>';
+                /*
+                  =====================================================================================
+                */
+                lst+='<td style="text-align:center;">';
+                /* cas 9.1.3 */
+                lst+=tup.T0_chn_duree_travail;
+                lst+='</td>';
+                /*
+                  =====================================================================================
+                */
                 lst+='</tr>';
             }
             if(lst !== ''){
                 o1+='<div class="yy_conteneur_table">';
-                o1+='<table border="1">';
+                o1+='<table>';
                 o1+='<tr>';
                 o1+='<th>action</th>';
                 o1+=/* chi_id_travail */'<th>id</th>';
-                o1+=/* chp_resume_travail */'<th>resumé/état/utilisateur</th>';
-                o1+=/* cht_rev_travail */'<th style="max-width:360px;">rev</th>';
+                o1+=/* combinaison */'<th style="min-width: 24em;">résumé / état / utilisateur</th>';
+                o1+=/* cht_rev_travail */'<th>rev</th>';
                 o1+=/* chx_projet_travail */'<th>projet</th>';
                 o1+=/* chn_duree_travail */'<th>durée</th>';
                 o1+='</tr>';
@@ -634,6 +634,9 @@ class travaux1{
             }else{
                 o1+=this.__ig1.la_liste_est_vide();
             }
+        }
+        if(this.__ig1.__deverminage === 2){
+            o1='<div class="yy__4">1395</div>' + o1;
         }
         return o1;
     }

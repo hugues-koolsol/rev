@@ -9,42 +9,10 @@ class sql_1401{
     /*
       ================================update=============================================================================
     */
-    verifier_parmis( tup ){
-        let tete=this.moi + ' : valeur incorrecte : ';
-        this.__ig1.options_generales.erreur_controlee=true;
-        if(!['en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement'].includes(tup.n_chp_etat_travail)){
-            throw new Error( tete + '"' + tup.n_chp_etat_travail + '" pour "état du travail" '  + this.__ig1.nl2() );
-        }
-        this.__ig1.options_generales.erreur_controlee=false;
-        return({"__xst" : __xsu});
-    }
-    /*
-      ================================update=============================================================================
-    */
     async sql( tup ){
-        /* test "non nul" sur le champ "chp_etat_travail" */
-        if(tup.n_chp_etat_travail === null || tup.n_chp_etat_travail === ''){
-            return({"__xst" : __xer ,"__xme" : this.moi + ' : la valeur pour "état du travail" doit être renseignée [' + this.__ig1.nl2() + ']'});
-        }
-        /*
-          =====================================================================================================
-          ================== appel de la fonction parmis qui fait un throw ====================================
-          =====================================================================================================
-        */
-        this.verifier_parmis( tup );
-        /*
-          =====================================================================================================
-          ================== appel de la fonction parmis qui fait un throw ====================================
-          =====================================================================================================
-        */
         let sql0='UPDATE `tbl_travaux` SET \r\n';
         let tableau_champs=[];
         try{
-            if(tup.n_chp_etat_travail === undefined || tup.n_chp_etat_travail === '' || tup.n_chp_etat_travail === null){
-                tableau_champs.push( '`chp_etat_travail` = NULL' );
-            }else{
-                tableau_champs.push( '`chp_etat_travail` = \'' + this.__ig1.__fnt1.sq0( tup.n_chp_etat_travail , 'n_chp_etat_travail' ) + '\'' );
-            }
             if(tup.n_cht_log_travail === undefined || tup.n_cht_log_travail === '' || tup.n_cht_log_travail === null){
                 tableau_champs.push( '`cht_log_travail` = NULL' );
             }else{
@@ -57,6 +25,14 @@ class sql_1401{
                     return({"__xst" : __xer ,"__xme" : 'le champ "durée" doit être numérique'});
                 }
                 tableau_champs.push( '`chn_duree_travail` = ' + this.__ig1.__fnt1.sq0( tup.n_chn_duree_travail , 'n_chn_duree_travail' ) + '' );
+            }
+            if(tup.n_chx_etat_travail === undefined || tup.n_chx_etat_travail === '' || tup.n_chx_etat_travail === null){
+                tableau_champs.push( '`chx_etat_travail` = NULL' );
+            }else{
+                if(isNaN(parseInt( tup.n_chx_etat_travail , 10 ))){
+                    return({"__xst" : __xer ,"__xme" : 'le champ "état" doit être numérique'});
+                }
+                tableau_champs.push( '`chx_etat_travail` = ' + this.__ig1.__fnt1.sq0( tup.n_chx_etat_travail , 'n_chx_etat_travail' ) + '' );
             }
             if(tableau_champs.length === 0){
                 return({

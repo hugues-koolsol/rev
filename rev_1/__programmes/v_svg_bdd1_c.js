@@ -166,25 +166,24 @@ class v_svg_bdd1{
     #objet_conversion_rev_vers_sql=null;
     couleur_des_liens_grandeur='#d7b80c';
     option_bouton_masquer_liens_grandeur=false;
-    
     /*
       =============================================================================================================
     */
     vv_bouton_masquer_liens_grandeur( mat , d ){
-        if(document.getElementById('vv_bouton_masquer_liens_grandeur').value==='1'){
-           document.getElementById('vv_bouton_masquer_liens_grandeur').value='0';
-           this.option_bouton_masquer_liens_grandeur=false;
+        if(document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).value === '1'){
+            document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).value='0';
+            this.option_bouton_masquer_liens_grandeur=false;
         }else{
-           document.getElementById('vv_bouton_masquer_liens_grandeur').value='1';
-           this.option_bouton_masquer_liens_grandeur=true;
+            document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).value='1';
+            this.option_bouton_masquer_liens_grandeur=true;
         }
         let lst1=document.getElementById( 'refZnDessin' ).querySelectorAll( '[type_element="reference_croisée"]' );
-        for(let i=0;i<lst1.length;i++){
-            if( lst1[i].getAttribute('nom_parent_table') && lst1[i].getAttribute('nom_parent_table') === "tbl_grandeurs"){
+        for( let i=0 ; i < lst1.length ; i++ ){
+            if(lst1[i].getAttribute( 'nom_parent_table' ) && lst1[i].getAttribute( 'nom_parent_table' ) === "tbl_grandeurs"){
                 if(this.option_bouton_masquer_liens_grandeur === false){
-                    lst1[i].style.stroke = this.couleur_des_liens_grandeur
+                    lst1[i].style.stroke=this.couleur_des_liens_grandeur;
                 }else{
-                    lst1[i].style.stroke = 'transparent'
+                    lst1[i].style.stroke='transparent';
                 }
             }
         }
@@ -2434,12 +2433,12 @@ class v_svg_bdd1{
                 }
                 if(meta_champ === 'bref'){
                     let nom_a_renseigner='';
-                    for(let i=0;i<nom_bref_du_champ.length;i++){
-                       if(nom_bref_du_champ[i] >= 'A' && nom_bref_du_champ[i] <= 'Z' ){
-                           nom_a_renseigner+=' '+nom_bref_du_champ[i].toLowerCase();
-                       }else{
-                           nom_a_renseigner+=nom_bref_du_champ[i]
-                       }
+                    for( let i=0 ; i < nom_bref_du_champ.length ; i++ ){
+                        if(nom_bref_du_champ[i] >= 'A' && nom_bref_du_champ[i] <= 'Z'){
+                            nom_a_renseigner+=' ' + nom_bref_du_champ[i].toLowerCase();
+                        }else{
+                            nom_a_renseigner+=nom_bref_du_champ[i];
+                        }
                     }
                     try{
                         document.getElementById( nom_de_la_zone ).value=nom_a_renseigner;
@@ -2744,7 +2743,7 @@ class v_svg_bdd1{
             t+='</label>';
         }
         t+='</label>';
-        /* */
+        /*  */
         t+='<label class="yy_lib1">';
         t+='chp père : <input id="champ_père" type="text" maxlength="64" size="10" value="' + champ_pere + '" autocapitalize="off" class="yy_input1" style="width:11em;" />';
         t+='<span id="vv_liste_des_champs_pere"></span>';
@@ -3998,7 +3997,7 @@ class v_svg_bdd1{
       =============================================================================================================
     */
     exécution_d_une_requete_sql_directement_sur_la_base( mat , d ){
-        document.getElementById('vv_resultat_sql_direct1').innerHTML='';
+        document.getElementById( 'vv_resultat_sql_direct1' ).innerHTML='';
         let id_bdd_de_la_base_en_cours=0;
         let nom_de_zone='';
         let vv_chi_id_projet=1;
@@ -5312,7 +5311,7 @@ class v_svg_bdd1{
         */
         t+='<hr />';
         if(deployer !== ''){
-            if( deployer === 'changer_le_nom_de_la_table1'){
+            if(deployer === 'changer_le_nom_de_la_table1'){
                 t+='<details open  name="modifier_une_table1">';
             }else{
                 t+='<details name="modifier_une_table1">';
@@ -5838,7 +5837,6 @@ class v_svg_bdd1{
         }else{
             t+='<details name="modifier_une_table1">';
         }
-        
         t+='<summary><h3>opérations sur les champs </h3></summary>';
         t+='<table id="vv_operations_sur_champ1"><tr>';
         t+='<th>champs</th>';
@@ -5850,31 +5848,51 @@ class v_svg_bdd1{
         for( i=0 ; i < liste_des_champs.length ; i++ ){
             let le_champ=liste_des_champs[i];
             let attr=document.getElementById( le_champ.id_rectangle_de_champ ).getAttribute( 'donnees_rev_du_champ' );
-            let obj1=this.__ig1.__rev1.t2m(attr)
+            let obj1=this.__ig1.__rev1.t2m( attr );
             if(obj1.__xst !== __xsu){
-                return({__xst:__xer , __xme:'impossible de décoder le meta du champ ' + le_champ.nom_du_champ + ' "' + attr + '"' + this.__ig1.nl2() })
+                return({"__xst" : __xer ,"__xme" : 'impossible de décoder le meta du champ ' + le_champ.nom_du_champ + ' "' + attr + '"' + this.__ig1.nl2()});
             }
             let masquer_champ_dans_svg=0;
             let est_libelle_lien=0;
             let nom_bref_du_champ='';
             let libelle_du_champ='';
             let longueur_du_champ='';
-            for(let i=0 ; i < obj1.__xva.length ; i++){
-                if(obj1.__xva[i][1] === 'masquer_champ_dans_svg' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    masquer_champ_dans_svg=parseInt( obj1.__xva[i+1][1] , 10 );
-                }else if(obj1.__xva[i][1] === 'est_libelle_lien' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    est_libelle_lien=parseInt( obj1.__xva[i+1][1] , 10 );
-                }else if(obj1.__xva[i][1] === 'nom_bref_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    nom_bref_du_champ=obj1.__xva[i+1][1];
-                }else if(obj1.__xva[i][1] === 'libelle_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    libelle_du_champ=obj1.__xva[i+1][1];
-                }else if(obj1.__xva[i][1] === 'longueur_du_champ' && obj1.__xva[i][2] === 'f' && obj1.__xva[i][8] === 1 && obj1.__xva[i+1][2] === 'c'){
-                    longueur_du_champ=obj1.__xva[i+1][1];
+            for( let i=0 ; i < obj1.__xva.length ; i++ ){
+                if(obj1.__xva[i][1] === 'masquer_champ_dans_svg'
+                       && obj1.__xva[i][2] === 'f'
+                       && obj1.__xva[i][8] === 1
+                       && obj1.__xva[i + 1][2] === 'c'
+                ){
+                    masquer_champ_dans_svg=parseInt( obj1.__xva[i + 1][1] , 10 );
+                }else if(obj1.__xva[i][1] === 'est_libelle_lien'
+                       && obj1.__xva[i][2] === 'f'
+                       && obj1.__xva[i][8] === 1
+                       && obj1.__xva[i + 1][2] === 'c'
+                ){
+                    est_libelle_lien=parseInt( obj1.__xva[i + 1][1] , 10 );
+                }else if(obj1.__xva[i][1] === 'nom_bref_du_champ'
+                       && obj1.__xva[i][2] === 'f'
+                       && obj1.__xva[i][8] === 1
+                       && obj1.__xva[i + 1][2] === 'c'
+                ){
+                    nom_bref_du_champ=obj1.__xva[i + 1][1];
+                }else if(obj1.__xva[i][1] === 'libelle_du_champ'
+                       && obj1.__xva[i][2] === 'f'
+                       && obj1.__xva[i][8] === 1
+                       && obj1.__xva[i + 1][2] === 'c'
+                ){
+                    libelle_du_champ=obj1.__xva[i + 1][1];
+                }else if(obj1.__xva[i][1] === 'longueur_du_champ'
+                       && obj1.__xva[i][2] === 'f'
+                       && obj1.__xva[i][8] === 1
+                       && obj1.__xva[i + 1][2] === 'c'
+                ){
+                    longueur_du_champ=obj1.__xva[i + 1][1];
                 }
             }
             t+='<tr>';
             t+='<td>';
-            t+=le_champ.nom_du_champ + '(' + longueur_du_champ +')';
+            t+=le_champ.nom_du_champ + '(' + longueur_du_champ + ')';
             t+='</td>';
             /*
             */
@@ -5898,40 +5916,40 @@ class v_svg_bdd1{
             */
             var txtl1='masquer';
             var clsl1='yy__3';
-            if(masquer_champ_dans_svg === 1 ){
+            if(masquer_champ_dans_svg === 1){
                 txtl1='afficher';
                 clsl1='yy__1';
             }
-            t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(masquer_ou_afficher_le_champ('+par1+')))" >' + txtl1 + '</button>';
+            t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(masquer_ou_afficher_le_champ(' + par1 + ')))" >' + txtl1 + '</button>';
             /*
               est_libelle_lien
             */
             var txtl1='non';
             var clsl1='yy__3';
-            if( est_libelle_lien === 1){
+            if(est_libelle_lien === 1){
                 txtl1='oui';
                 clsl1='yy__1';
             }
-            t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(basculer_est_libelle_lien('+par1+')))" >' + txtl1 + '</button>';
-            t+='</td>';
-            /*  */
-            t+='<td style="text-align:center;">';
-            /* */
-            t+='<button class="yy_b1 yy__3" rev_clic1="m1(n1(v_svg_bdd1),f1(modifier_nom_xxx_du_champ(';
-            t+='nom_de_la_zone(valeur_avant_bref_'+i+')';
-            t+=',nom_du_champ(\'' + le_champ.nom_du_champ.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\')';
-            t+=',meta_champ(bref) nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'))))" title="construire le bref à partir du nom du champ">C</button>';
-            t+='<input id="valeur_avant_bref_'+i+'" type="text" data-opsc_nom_bref_avant="' + nom_bref_du_champ.replace(/"/g,'&quot;') + '" data-par1="' + par1 +'" value="' + nom_bref_du_champ.replace(/"/g,'&quot;') + '" class="yy_input1" autocapitalize="off" style="max-width:11em;" />';
-            /*  */
+            t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(basculer_est_libelle_lien(' + par1 + ')))" >' + txtl1 + '</button>';
             t+='</td>';
             /*  */
             t+='<td style="text-align:center;">';
             /*  */
             t+='<button class="yy_b1 yy__3" rev_clic1="m1(n1(v_svg_bdd1),f1(modifier_nom_xxx_du_champ(';
-            t+='nom_de_la_zone(valeur_avant_libelle_'+i+')';
-            t+=',nom_du_champ(\'' + le_champ.nom_du_champ.replace(/\\/g,'\\\\').replace(/\'/g,'\\\'') + '\')';
+            t+='nom_de_la_zone(valeur_avant_bref_' + i + ')';
+            t+=',nom_du_champ(\'' + le_champ.nom_du_champ.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
             t+=',meta_champ(bref) nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'))))" title="construire le bref à partir du nom du champ">C</button>';
-            t+='<input id="valeur_avant_libelle_'+i+'" type="text" data-opsc_nom_libelle_avant="' + libelle_du_champ.replace(/"/g,'&quot;') + '" data-par1="' + par1 +'"  value="' + libelle_du_champ.replace(/"/g,'&quot;') + '" class="yy_input1" autocapitalize="off" style="max-width:11em;" />';
+            t+='<input id="valeur_avant_bref_' + i + '" type="text" data-opsc_nom_bref_avant="' + nom_bref_du_champ.replace( /"/g , '&quot;' ) + '" data-par1="' + par1 + '" value="' + nom_bref_du_champ.replace( /"/g , '&quot;' ) + '" class="yy_input1" autocapitalize="off" style="max-width:11em;" />';
+            /*  */
+            t+='</td>';
+            /*  */
+            t+='<td style="text-align:center;">';
+            /*  */
+            t+='<button class="yy_b1 yy__3" rev_clic1="m1(n1(v_svg_bdd1),f1(modifier_nom_xxx_du_champ(';
+            t+='nom_de_la_zone(valeur_avant_libelle_' + i + ')';
+            t+=',nom_du_champ(\'' + le_champ.nom_du_champ.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
+            t+=',meta_champ(bref) nom_de_la_table(\'' + nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'))))" title="construire le bref à partir du nom du champ">C</button>';
+            t+='<input id="valeur_avant_libelle_' + i + '" type="text" data-opsc_nom_libelle_avant="' + libelle_du_champ.replace( /"/g , '&quot;' ) + '" data-par1="' + par1 + '"  value="' + libelle_du_champ.replace( /"/g , '&quot;' ) + '" class="yy_input1" autocapitalize="off" style="max-width:11em;" />';
             /*  */
             t+='</td>';
             /*  */
@@ -5942,7 +5960,6 @@ class v_svg_bdd1{
         t+='<td></td>';
         t+='<td colspan="2">';
         t+='<button class="yy_b1 ' + clsl1 + '" rev_clic1="m1(n1(' + this.moi + '),f1(operations_sur_champs1(nom_zone(vv_operations_sur_champ1))))" >modifier les libellés</button>';
-        
         t+='</td>';
         t+='</tr>';
         t+='</table>';
@@ -5986,35 +6003,43 @@ class v_svg_bdd1{
     /*
       =============================================================================================================
     */
-    operations_sur_champs1(mat , d){
+    operations_sur_champs1( mat , d ){
         let nom_zone='';
         let l01=mat.length;
-        for(let i=d+1 ; i < l01 ; i=mat[i][12]){
-            if(mat[i][1]==='nom_zone' && mat[i][2]==='f' && mat[i][8]===1 && mat[i+1][2]==='c'){
-                nom_zone=mat[i+1][1];
+        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
+            if(mat[i][1] === 'nom_zone' && mat[i][2] === 'f' && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                nom_zone=mat[i + 1][1];
             }
         }
         if(nom_zone === ''){
-            return({__xst : __xer , __xme : this.__ig1.__nl2() } );
+            return({"__xst" : __xer ,"__xme" : this.__ig1.__nl2()});
         }
         let id_svg_conteneur_table='';
-        let lst1=document.getElementById(nom_zone).querySelectorAll( '[data-opsc_nom_bref_avant]' );
-        for(let i = 0;i<lst1.length;i++){
-            if(lst1[i].getAttribute('data-opsc_nom_bref_avant') !== lst1[i].value){
-                let par1=lst1[i].getAttribute('data-par1');
-                let obj1=this.__ig1.__rev1.t2m(par1);
-                if( obj1.__xst!== __xsu){
-                     return obj1;
+        let lst1=document.getElementById( nom_zone ).querySelectorAll( '[data-opsc_nom_bref_avant]' );
+        for( let i=0 ; i < lst1.length ; i++ ){
+            if(lst1[i].getAttribute( 'data-opsc_nom_bref_avant' ) !== lst1[i].value){
+                let par1=lst1[i].getAttribute( 'data-par1' );
+                let obj1=this.__ig1.__rev1.t2m( par1 );
+                if(obj1.__xst !== __xsu){
+                    return obj1;
                 }
                 let id_rectangle_de_champ='';
                 let l01=obj1.__xva.length;
-                for(let i=1 ; i < l01 ; i=obj1.__xva[i][12]){
-                    if(obj1.__xva[i][1]==='id_rectangle_de_champ' && obj1.__xva[i][2]==='f' && obj1.__xva[i][8]===1 && obj1.__xva[i+1][2]==='c'){
-                        id_rectangle_de_champ=obj1.__xva[i+1][1];
-                    }else if(obj1.__xva[i][1]==='id_svg_conteneur_table' && obj1.__xva[i][2]==='f' && obj1.__xva[i][8]===1 && obj1.__xva[i+1][2]==='c'){
-                        id_svg_conteneur_table=obj1.__xva[i+1][1];
+                for( let i=1 ; i < l01 ; i=obj1.__xva[i][12] ){
+                    if(obj1.__xva[i][1] === 'id_rectangle_de_champ'
+                           && obj1.__xva[i][2] === 'f'
+                           && obj1.__xva[i][8] === 1
+                           && obj1.__xva[i + 1][2] === 'c'
+                    ){
+                        id_rectangle_de_champ=obj1.__xva[i + 1][1];
+                    }else if(obj1.__xva[i][1] === 'id_svg_conteneur_table'
+                           && obj1.__xva[i][2] === 'f'
+                           && obj1.__xva[i][8] === 1
+                           && obj1.__xva[i + 1][2] === 'c'
+                    ){
+                        id_svg_conteneur_table=obj1.__xva[i + 1][1];
                     }
-                }                
+                }
                 let obj=this.#corrige_meta_champ( /*  */ document.getElementById( id_rectangle_de_champ ).getAttribute( 'donnees_rev_du_champ' ) , {"nom_bref_du_champ" : lst1[i].value} , null );
                 if(obj.__xst !== __xsu){
                     return({"__xst" : __xer ,"__xme" : '#corrige_meta_champ ' + this.__ig1.nl2()});
@@ -6022,23 +6047,31 @@ class v_svg_bdd1{
                 this.#arbre[this.#id_bdd_de_la_base_en_cours].arbre_svg[id_rectangle_de_champ].proprietes.donnees_rev_du_champ=obj.texte;
             }
         }
-        let lst2=document.getElementById(nom_zone).querySelectorAll( '[data-opsc_nom_libelle_avant]' );
-        for(let i = 0;i<lst2.length;i++){
-            if(lst2[i].getAttribute('data-opsc_nom_libelle_avant') !== lst2[i].value){
-                let par1=lst2[i].getAttribute('data-par1');
-                let obj1=this.__ig1.__rev1.t2m(par1);
-                if( obj1.__xst!== __xsu){
-                     return obj1;
+        let lst2=document.getElementById( nom_zone ).querySelectorAll( '[data-opsc_nom_libelle_avant]' );
+        for( let i=0 ; i < lst2.length ; i++ ){
+            if(lst2[i].getAttribute( 'data-opsc_nom_libelle_avant' ) !== lst2[i].value){
+                let par1=lst2[i].getAttribute( 'data-par1' );
+                let obj1=this.__ig1.__rev1.t2m( par1 );
+                if(obj1.__xst !== __xsu){
+                    return obj1;
                 }
                 let id_rectangle_de_champ='';
                 let l01=obj1.__xva.length;
-                for(let i=1 ; i < l01 ; i=obj1.__xva[i][12]){
-                    if(obj1.__xva[i][1]==='id_rectangle_de_champ' && obj1.__xva[i][2]==='f' && obj1.__xva[i][8]===1 && obj1.__xva[i+1][2]==='c'){
-                        id_rectangle_de_champ=obj1.__xva[i+1][1];
-                    }else if(obj1.__xva[i][1]==='id_svg_conteneur_table' && obj1.__xva[i][2]==='f' && obj1.__xva[i][8]===1 && obj1.__xva[i+1][2]==='c'){
-                        id_svg_conteneur_table=obj1.__xva[i+1][1];
+                for( let i=1 ; i < l01 ; i=obj1.__xva[i][12] ){
+                    if(obj1.__xva[i][1] === 'id_rectangle_de_champ'
+                           && obj1.__xva[i][2] === 'f'
+                           && obj1.__xva[i][8] === 1
+                           && obj1.__xva[i + 1][2] === 'c'
+                    ){
+                        id_rectangle_de_champ=obj1.__xva[i + 1][1];
+                    }else if(obj1.__xva[i][1] === 'id_svg_conteneur_table'
+                           && obj1.__xva[i][2] === 'f'
+                           && obj1.__xva[i][8] === 1
+                           && obj1.__xva[i + 1][2] === 'c'
+                    ){
+                        id_svg_conteneur_table=obj1.__xva[i + 1][1];
                     }
-                }                
+                }
                 let obj=this.#corrige_meta_champ( /*  */ document.getElementById( id_rectangle_de_champ ).getAttribute( 'donnees_rev_du_champ' ) , {"libelle_du_champ" : lst2[i].value} , null );
                 if(obj.__xst !== __xsu){
                     return({"__xst" : __xer ,"__xme" : '#corrige_meta_champ ' + this.__ig1.nl2()});
@@ -6054,9 +6087,8 @@ class v_svg_bdd1{
         if(obj1.__xst === __xsu){
             this.modale_gerer_la_table( obj1.__xva , 0 );
         }
-        return({__xst : __xsu} );
+        return({"__xst" : __xsu});
     }
-    
     /*
       =============================================================================================================
     */
@@ -6093,7 +6125,6 @@ class v_svg_bdd1{
         }
         return({"__xst" : __xsu});
     }
-    
     /*
       =============================================================================================================
     */
@@ -7140,7 +7171,7 @@ class v_svg_bdd1{
             /* cmd+=']]]'; */
             let obj1=this.__ig1.__rev1.rev_tm( cmd );
             let ret=this.modale_gerer_la_table( obj1.__xva , 0 );
-            if( ret.__xst !== __xsu){
+            if(ret.__xst !== __xsu){
                 this.__ig1.affiche_les_messages( ret );
             }
         }else if('selection_du_champ' === e.target.getAttribute( 'type_element' )){
@@ -9780,9 +9811,6 @@ class v_svg_bdd1{
         document.getElementById( 'vv_bouton_editer_general' ).innerHTML='editer ' + this.#id_bdd_de_la_base_en_cours;
         document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).style.visibility='visible';
         document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).innerHTML='masquer grandeur ' + this.#id_bdd_de_la_base_en_cours;
-        
-        
-        
         this.#svg_tableaux_des_references_amont_aval[id_bdd_de_la_base]=[];
         this.#id_svg_de_la_base_en_cours=indice_svg_courant;
         this.#arbre[id_bdd_de_la_base].arbre_svg[indice_svg_courant]={
@@ -9953,7 +9981,6 @@ class v_svg_bdd1{
                 document.getElementById( 'vv_bouton_sauver_general' ).style.visibility='hidden';
                 document.getElementById( 'vv_bouton_editer_general' ).style.visibility='hidden';
                 document.getElementById( 'vv_bouton_masquer_liens_grandeur' ).style.visibility='hidden';
-                
             }
         }else{
             document.getElementById( 'message_dans_le_svg' ).innerHTML='Veuillez sélectionner une base';

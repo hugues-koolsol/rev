@@ -18,8 +18,8 @@ class sql_1395{
         let from0='';
         /*  */
         champs0=`
-          \`T0\`.\`chi_id_travail\` , \`T0\`.\`chp_resume_travail\` , \`T0\`.\`cht_rev_travail\` , \`T0\`.\`chx_utilisateur_travail\` , \`T0\`.\`chd_dtc_travail\` , 
-          \`T1\`.\`chp_nom_de_connexion_utilisateur\` , \`T0\`.\`chp_etat_travail\` , \`T0\`.\`chx_projet_travail\` , \`T0\`.\`cht_utilisateur_travail\` , \`T0\`.\`chn_duree_travail\`
+          \`T0\`.\`chi_id_travail\` , \`T0\`.\`chp_resume_travail\` , \`T0\`.\`chx_etat_travail\` , \`T1\`.\`chp_nom_de_connexion_utilisateur\` , \`T0\`.\`chx_utilisateur_travail\` , 
+          \`T0\`.\`cht_rev_travail\` , \`T0\`.\`chx_projet_travail\` , \`T0\`.\`chn_duree_travail\`
         `;
         sql0='SELECT ' + champs0;
         from0=`
@@ -56,8 +56,12 @@ class sql_1395{
             if(tup.hasOwnProperty( 'T1_chp_nom_de_connexion_utilisateur' ) && tup.T1_chp_nom_de_connexion_utilisateur !== ''){
                 where0+=` AND \`T1\`.\`chp_nom_de_connexion_utilisateur\` LIKE ` + this.__ig1.__fnt1.sq2( tup.T1_chp_nom_de_connexion_utilisateur , 'T1_chp_nom_de_connexion_utilisateur' ) + '\r\n';
             }
-            if(tup.hasOwnProperty( 'T0_chp_etat_travail' ) && tup.T0_chp_etat_travail !== ''){
-                where0+=` AND \`T0\`.\`chp_etat_travail\` LIKE ` + this.__ig1.__fnt1.sq2( tup.T0_chp_etat_travail , 'T0_chp_etat_travail' ) + '\r\n';
+            if(tup.hasOwnProperty( 'T0_chx_etat_travail' ) && tup.T0_chx_etat_travail !== ''){
+                if(tup.T0_chx_etat_travail === 0){
+                    where0+=' AND `T0`.`chx_etat_travail` IS NULL \r\n';
+                }else{
+                    where0+='\r\n' + this.__ig1.__fnt1.construction_where_sql_sur_id1( '`T0`.`chx_etat_travail`' , tup.T0_chx_etat_travail );
+                }
             }
             if(tup.hasOwnProperty( 'T0_chn_duree_travail' ) && tup.T0_chn_duree_travail !== ''){
                 where0+=` AND \`T0\`.\`chn_duree_travail\` >= ` + this.__ig1.__fnt1.sq1( tup.T0_chn_duree_travail , 'T0_chn_duree_travail' ) + '\r\n';
@@ -99,14 +103,12 @@ class sql_1395{
             donnees0.push( {
                     "T0_chi_id_travail" : lignes[numero_de_ligne][0] ,
                     "T0_chp_resume_travail" : lignes[numero_de_ligne][1] ,
-                    "T0_cht_rev_travail" : (lignes[numero_de_ligne][2]===null?null:lignes[numero_de_ligne][2].substr(0,200)) ,
-                    "T0_chx_utilisateur_travail" : lignes[numero_de_ligne][3] ,
-                    "T0_chd_dtc_travail" : lignes[numero_de_ligne][4] ,
-                    "T1_chp_nom_de_connexion_utilisateur" : lignes[numero_de_ligne][5] ,
-                    "T0_chp_etat_travail" : lignes[numero_de_ligne][6] ,
-                    "T0_chx_projet_travail" : lignes[numero_de_ligne][7] ,
-                    "T0_cht_utilisateur_travail" : (lignes[numero_de_ligne][8]===null?null:lignes[numero_de_ligne][8].substr(0,200)) ,
-                    "T0_chn_duree_travail" : lignes[numero_de_ligne][9]
+                    "T0_chx_etat_travail" : lignes[numero_de_ligne][2] ,
+                    "T1_chp_nom_de_connexion_utilisateur" : lignes[numero_de_ligne][3] ,
+                    "T0_chx_utilisateur_travail" : lignes[numero_de_ligne][4] ,
+                    "T0_cht_rev_travail" : (lignes[numero_de_ligne][5]===null?null:lignes[numero_de_ligne][5].substr(0,200)) ,
+                    "T0_chx_projet_travail" : lignes[numero_de_ligne][6] ,
+                    "T0_chn_duree_travail" : lignes[numero_de_ligne][7]
                 } );
         }
         /* comptage */

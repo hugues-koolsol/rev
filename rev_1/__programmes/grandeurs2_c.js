@@ -88,5 +88,11 @@ class grandeurs2{
     /*
       =============================================================================================================
     */
+    zones_sous_liste2( mat , d , le_colis1 ){
+        return(this.__ig1.__fnt1.generique_liste_des_grandeurs_pour_selection_unique( mat , d , le_colis1 , this ));
+    }
+    /*
+      =============================================================================================================
+    */
 }
 export{grandeurs2 as grandeurs2};

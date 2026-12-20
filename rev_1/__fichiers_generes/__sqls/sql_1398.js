@@ -9,18 +9,6 @@ class sql_1398{
     /*
       ================================insert=============================================================================
     */
-    verifier_parmis( tup ){
-        let tete=this.moi + ' : valeur incorrecte : ';
-        this.__ig1.options_generales.erreur_controlee=true;
-        if(!['en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement'].includes(tup.chp_etat_travail)){
-            throw new Error( tete + '"' + tup.chp_etat_travail + '" pour "état du travail" '  + this.__ig1.nl2() );
-        }
-        this.__ig1.options_generales.erreur_controlee=false;
-        return({"__xst" : __xsu});
-    }
-    /*
-      ================================insert=============================================================================
-    */
     async sql( les_tups ){
         let sql0=`
       INSERT  INTO \`tbl_travaux\`(
@@ -28,9 +16,9 @@ class sql_1398{
          \`cht_rev_travail\` , 
          \`chx_utilisateur_travail\` , 
          \`chd_dtc_travail\` , 
-         \`chp_etat_travail\` , 
          \`cht_utilisateur_travail\` , 
-         \`chx_projet_travail\`
+         \`chx_projet_travail\` , 
+         \`chx_etat_travail\`
       ) VALUES 
         `;
         let liste_des_valeurs='';
@@ -56,26 +44,14 @@ class sql_1398{
                 /*
                   === pas === de test sur le champ "chd_dtc_travail"
                 */
-                /* test "non nul" sur le champ "chp_etat_travail" */
-                if(tup.chp_etat_travail === null || tup.chp_etat_travail === ''){
-                    return({"__xst" : __xer ,"__xme" : this.moi + ' : le champ "état du travail" doit être renseignée [' + this.__ig1.nl2() + ']'});
-                }
                 /*
                   === pas === de test sur le champ session "chx_projet_travail"
                 */
-                /*
-                  =====================================================================================================
-                  ================== appel de la fonction parmis qui fait un throw ====================================
-                  =====================================================================================================
-                */
-                this.verifier_parmis( tup );
-                /*
-                  =====================================================================================================
-                  ================== appel de la fonction parmis qui fait un throw ====================================
-                  =====================================================================================================
-                */
                 if(tup.chx_utilisateur_travail !== null && isNaN( parseInt( tup.chx_utilisateur_travail , 10 ) ) ){
                     return({"__xst" : __xer ,"__xme" : this.moi + ' : la valeur pour "id utilisateur" doit être numérique '+(i === 0 ? '' : ' pour i="'+i+'"')});
+                }
+                if(tup.chx_etat_travail !== null && isNaN( parseInt( tup.chx_etat_travail , 10 ) ) ){
+                    return({"__xst" : __xer ,"__xme" : this.moi + ' : la valeur pour "état" doit être numérique '+(i === 0 ? '' : ' pour i="'+i+'"')});
                 }
                 if(liste_des_valeurs != ''){
                     liste_des_valeurs+=',';
@@ -85,9 +61,9 @@ class sql_1398{
                 liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq4( tup.cht_rev_travail , 'cht_rev_travail' ) + '' + ',';
                 liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq1( tup.chx_utilisateur_travail , 'chx_utilisateur_travail' ) + '' + ',';
                 liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq1( this.__ig1.donnees_retournees.date_heure_serveur ) + '' + ',';
-                liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq4( tup.chp_etat_travail , 'chp_etat_travail' ) + '' + ',';
                 liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq4( tup.cht_utilisateur_travail , 'cht_utilisateur_travail' ) + '' + ',';
-                liste_des_valeurs+='\r\n      ' + this.__ig1.donnees_retournees.chi_id_projet + '';
+                liste_des_valeurs+='\r\n      ' + this.__ig1.donnees_retournees.chi_id_projet + '' + ',';
+                liste_des_valeurs+='\r\n      ' + this.__ig1.__fnt1.sq1( tup.chx_etat_travail , 'chx_etat_travail' ) + '';
                 liste_des_valeurs+=')';
             }
             let res=0;

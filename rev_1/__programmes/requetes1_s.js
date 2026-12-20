@@ -473,18 +473,18 @@ class requetes1{
         }
         /* this.__ig1.ma_trace1( 'tt1405.__xva=' , tt1405.__xva ); */
         for(let i in tt1405.__xva){
-            let donnees_sql={
+            let donnees_sql_1398={
                 "donnees" : [{
                             "chp_resume_travail" : 'compilation  ' + tt1405.__xva[i]['T0_chp_type_requete'] + ' sql_' + tt1405.__xva[i]['T0_chi_id_requete'] + ' ' + tt1405.__xva[i]['T0_chp_table_reference_requete'] + '' ,
                             "cht_rev_travail" : 'pm1(m1(n1(requetes1),f1(compiler_requete_par_id(chi_id_requete(' + tt1405.__xva[i]['T0_chi_id_requete'] + ')))))' ,
                             "chx_utilisateur_travail" : this.__ig1.donnees_retournees.chi_id_utilisateur ,
                             "cht_utilisateur_travail" : this.__ig1.donnees_retournees.chp_nom_de_connexion_utilisateur ,
-                            "chp_etat_travail" : 'en_file_d_attente' ,
+                            "chx_etat_travail" : /* 'en_file_d_attente' */20001 ,
                             "chx_projet_travail" : this.__ig1.donnees_retournees.chi_id_projet ,
                             "chd_dtc_travail" : this.__ig1.donnees_retournees.date_heure_serveur
                         }]
             };
-            /* this.__ig1.ma_trace1('ici donnees_sql=',donnees_sql); */
+            /* this.__ig1.ma_trace1('ici donnees_sql_1398=',donnees_sql_1398); */
             /*  */
             let tt1398=await this.__ig1.sql_iij(
             /*sql_inclure_deb*/ /*#
@@ -493,20 +493,20 @@ class requetes1{
                 `cht_rev_travail` , 
                 `chx_utilisateur_travail` , 
                 `chd_dtc_travail` , 
-                `chp_etat_travail` , 
                 `cht_utilisateur_travail` , 
-                `chx_projet_travail`
+                `chx_projet_travail` , 
+                `chx_etat_travail`
             ) VALUES (
                 :chp_resume_travail , 
                 :cht_rev_travail , 
                 :chx_utilisateur_travail , 
                 :chd_dtc_travail , 
-                :chp_etat_travail , 
                 :cht_utilisateur_travail , 
-                chi_id_projet
+                chi_id_projet , 
+                :chx_etat_travail
             );
             */
-            /*sql_inclure_fin*/ 1398 , donnees_sql , __db1 );
+            /*sql_inclure_fin*/ 1398 , donnees_sql_1398 , __db1 );
             if(tt1398.__xst !== __xsu){
                 return({"__xst" : __xer ,"__xme" : tt1398.__xme});
             }

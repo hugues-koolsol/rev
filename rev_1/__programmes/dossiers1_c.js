@@ -142,7 +142,6 @@ class dossiers1{
                 chi_id_source=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === 'avec_ignorer' && mat[i][8] == 1 && mat[i][2] == 'f' && mat[i + 1][2] == 'c'){
                 avec_ignorer=parseInt( mat[i + 1][1] , 10 );
-                
             }
         }
         if(chi_id_dossier > 0 && chi_id_source > 0){

@@ -960,8 +960,8 @@ class __ig1{
                 chi_id_parametre=mat[i + 1][1];
             }else if(mat[i][1] === '__sous_titre_a_afficher' && mat[i][2] === 'f' && mat[i][8] === 1){
                 __sous_titre_a_afficher=mat[i + 1][1];
-            }else if(mat[i][1] === 'methode_sur_click2' && mat[i][2] === 'f' ){
-                let obj1=this.__rev1.m2t(mat,i);
+            }else if(mat[i][1] === 'methode_sur_click2' && mat[i][2] === 'f'){
+                let obj1=this.__rev1.m2t( mat , i );
                 methode_sur_click2=obj1.__xva;
             }
         }
@@ -986,7 +986,7 @@ class __ig1{
             xac+='nom_libelle_dans_parent2(\'' + nom_libelle_dans_parent2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
         }
         if(methode_sur_click2 !== ''){
-            //xac+='methode_sur_click2(\'' + methode_sur_click2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),';
+            /* xac+='methode_sur_click2(\'' + methode_sur_click2.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\'),'; */
             xac+='methode_sur_click2(' + methode_sur_click2 + '),';
         }
         xac+='))))';
@@ -1642,9 +1642,9 @@ class __ig1{
     */
     traite_touche_haut( e ){
         this.derniere_zone_editee=null;
-        if(e.target.tagName.toLowerCase() === 'textarea' ){
-             this.derniere_zone_editee=e.target;
-             this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart;
+        if(e.target.tagName.toLowerCase() === 'textarea'){
+            this.derniere_zone_editee=e.target;
+            this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart;
         }
     }
     /*
@@ -1744,7 +1744,7 @@ class __ig1{
             this.derniere_zone_editee=null;
             if(e.target.tagName.toLowerCase() === 'textarea'){
                 this.derniere_zone_editee=e.target;
-                this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart
+                this.position_dans_la_derniere_zone_editee=this.derniere_zone_editee.selectionStart;
             }
             return;
         }

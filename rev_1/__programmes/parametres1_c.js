@@ -237,7 +237,9 @@ class parametres1{
                     this.__ig1.executer1( cmd , null , null );
                 }
                 if(mat[d][1] === 'enregister_nouveau_parametre3'){
-                    setTimeout(function(){document.getElementById('chp_cle_grandeur').focus();},50);
+                    setTimeout( function(){
+                            (document.getElementById( 'chp_cle_grandeur' )).focus();
+                    } , 50 );
                 }
                 break;
                 
@@ -620,10 +622,10 @@ class parametres1{
                     o2+='<div id="vv_modifier_actif_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '">';
                     o2+='<input type="range" id="che_actif_grandeur_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '" class="yy_ouinon" min="0" max="1" step="1" value="' + les_grandeurs_du_parametre[i].che_actif_grandeur + '">';
                     /*  */
-                    o2+='<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_actif_de1(';
+                    o2+='<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_actif_de1(';
                     o2+='chi_id_grandeur(' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),';
                     o2+='chi_id_parametre(' + tup.T0_chi_id_parametre + ')';
-                    o2+='))))" title="modifier">💾</button>';
+                    o2+='))))" title="modifier">' + this.__ig1.les_svg.editer + '</button>';
                     o2+='</div>';
                     o2+='</td>';
                     /*
@@ -634,10 +636,10 @@ class parametres1{
                         o2+='<div id="vv_modifier_verouillee_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '">';
                         o2+='<input type="range" id="che_verouillee_grandeur_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '" class="yy_ouinon" min="0" max="1" step="1" value="' + les_grandeurs_du_parametre[i].che_verouillee_grandeur + '">';
                         /*  */
-                        o2+='<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_verouillee_de1(';
+                        o2+='<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_verouillee_de1(';
                         o2+='chi_id_grandeur(' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),';
                         o2+='chi_id_parametre(' + tup.T0_chi_id_parametre + ')';
-                        o2+='))))" title="modifier">💾</button>';
+                        o2+='))))" title="modifier">' + this.__ig1.les_svg.editer + '</button>';
                         o2+='</div>';
                         o2+='</td>';
                     }
@@ -648,10 +650,10 @@ class parametres1{
                     /* clé */
                     o2+='<div id="vv_modifier_la_cle_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '">';
                     /*  */
-                    o2+='  <button style="" class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_la_cle_de1(';
+                    o2+='  <button style="" class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),m1(n1(' + this.moi + '),f1(modifier_la_cle_de1(';
                     o2+='chi_id_grandeur(' + les_grandeurs_du_parametre[i].chi_id_grandeur + '),';
                     o2+='chi_id_parametre(' + tup.T0_chi_id_parametre + ')';
-                    o2+='))))" title="modifier">💾</button>';
+                    o2+='))))" title="modifier">' + this.__ig1.les_svg.editer + '</button>';
                     /*  */
                     o2+='<input type="text" class="yy_input1" size="15" maxlength="64" id="chp_cle_grandeur_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '" class="" value="' + les_grandeurs_du_parametre[i].chp_cle_grandeur + '"';
                     if(les_grandeurs_du_parametre[i].chc_couleur_texte_grandeur !== null
@@ -760,7 +762,7 @@ class parametres1{
                                     /* debugger */
                                     o2+='<div id="vv_modifier_la_valeur_de_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '_' + k + '">';
                                     /*  */
-                                    o2+='<input type="hidden" id="__le_nom_de_la_valeur_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '_' + k + '" class="" value="' + le_tableau_parametre[k].nom_du_parametre + '" />';
+                                    o2+='<input type="hidden" id="__le_nom_de_la_valeur_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '_' + k + '" class="yy_input1" value="' + le_tableau_parametre[k].nom_du_parametre + '" />';
                                     let genre_de_la_grandeur=le_tableau_parametre[k].genre_du_parametre;
                                     if(genre_de_la_grandeur === 5){
                                         o2+='<input type="range" id="' + le_tableau_parametre[k].nom_du_parametre + '_' + les_grandeurs_du_parametre[i].chi_id_grandeur + '" class="yy_ouinon" min="0" max="1" step="1" value="0" />';
@@ -1232,6 +1234,9 @@ class parametres1{
             }else{
                 o1+=this.__ig1.la_liste_est_vide();
             }
+        }
+        if(this.__ig1.__deverminage === 2){
+            o1='<div class="yy__4">1181</div>' + o1;
         }
         return o1;
     }

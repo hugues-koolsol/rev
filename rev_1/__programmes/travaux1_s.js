@@ -95,19 +95,20 @@ class travaux1{
                         let criteres_1400={
                              /*
                               on ne prend que 50 travaux par projet pour ne pas bloquer les autres
+                              en file d'attente : 20001
                              */
-                            "T0_chp_etat_travail" : 'en_file_d_attente' ,
+                            "T0_chx_etat_travail" : 20001 ,
                             "quantitee" : /* 5 */50
                         };
                         let tt1400=await this.__ig1.sql_iij(
                         /*sql_inclure_deb*/ /*#
                         SELECT 
                         `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-                        `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur`
+                        `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`chx_etat_travail`
                          FROM b1.tbl_travaux T0
                          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
                         
-                        WHERE (`T0`.`chp_etat_travail` = :T0_chp_etat_travail) 
+                        WHERE (   `T0`.`chx_etat_travail` = :T0_chx_etat_travail) 
                         ORDER BY `T0`.`chi_id_travail` ASC  
                         LIMIT :quantitee OFFSET 0 
                         ;
@@ -117,21 +118,21 @@ class travaux1{
                         if(tt1400.__xst !== __xsu){
                             return({"__xst" : __xer ,"__xme" : tt1400.__xme});
                         }
-                        /* this.__ig1.ma_trace1( 'tt1400.__xva.length=' + tt1400.__xva.length ); */
+                        /* en cours : 20004 */
                         for( let i=0 ; i < tt1400.__xva.length ; i++ ){
                             __dbn=new Database( chemin_bdd_1 , {"create" : false} );
                             let criteres_1401_0={
                                 "c_chi_id_travail" : tt1400.__xva[i]['T0_chi_id_travail'] ,
-                                "n_chp_etat_travail" : 'en_cours' ,
+                                "n_chx_etat_travail" : 20004 ,
                                 "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                                 "n_chn_duree_travail" : 0
                             };
                             let tt1401_0=await this.__ig1.sql_iij(
                             /*sql_inclure_deb*/ /*#
                             UPDATE b1.tbl_travaux SET 
-                               `chp_etat_travail` = :n_chp_etat_travail , 
                                `cht_log_travail` = :n_cht_log_travail , 
-                               `chn_duree_travail` = :n_chn_duree_travail
+                               `chn_duree_travail` = :n_chn_duree_travail , 
+                               `chx_etat_travail` = :n_chx_etat_travail
                             WHERE `chi_id_travail` = :c_chi_id_travail ;
                             */
                             /*sql_inclure_fin*/ 1401 , criteres_1401_0 , __dbn );
@@ -181,18 +182,21 @@ class travaux1{
                             }
                             if(ret.__xst !== __xsu){
                                 __dbn=new Database( chemin_bdd_1 , {"create" : false} );
+                                /*
+                                  ko_termine : 20003
+                                */
                                 let criteres_1401={
                                     "c_chi_id_travail" : tt1400.__xva[i]['T0_chi_id_travail'] ,
-                                    "n_chp_etat_travail" : 'ko_termine' ,
+                                    "n_chx_etat_travail" : 20003 ,
                                     "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                                     "n_chn_duree_travail" : 0
                                 };
                                 let tt1401=await this.__ig1.sql_iij(
                                 /*sql_inclure_deb*/ /*#
                                 UPDATE b1.tbl_travaux SET 
-                                   `chp_etat_travail` = :n_chp_etat_travail , 
                                    `cht_log_travail` = :n_cht_log_travail , 
-                                   `chn_duree_travail` = :n_chn_duree_travail
+                                   `chn_duree_travail` = :n_chn_duree_travail , 
+                                   `chx_etat_travail` = :n_chx_etat_travail
                                 WHERE `chi_id_travail` = :c_chi_id_travail ;
                                 */
                                 /*sql_inclure_fin*/ 1401 , criteres_1401 , __dbn );
@@ -204,28 +208,29 @@ class travaux1{
                                 return({"__xst" : __xer ,"__xme" : ' erreur de appel_fonction [' + this.__ig1.nl2() + ']'});
                             }
                             let heure_fin_travail=performance.now();
-                            let etat_travail='ok_termine';
+                            /* ok_termine */
+                            let etat_travail=20002;
                             let duree=parseInt( (heure_fin_travail - heure_debut_travail) * 1000 , 10 ) / 1000;
                             let cht_log_travail='statut(OK),executer_job_cron(' + duree + ')';
                             if(duree >= 3000){
                                 /* un travail qui dure 3 secondes doit être signalé */
-                                etat_travail='ok_mais_avertissement';
+                                etat_travail=/* ok_mais_avertissement */20005;
                                 cht_log_travail+='duree_superieure_a_3000_ms()';
                             }
                             __dbn=new Database( chemin_bdd_1 , {"create" : false} );
                             let criteres_1401={
                                  /*  */
                                 "c_chi_id_travail" : tt1400.__xva[i]['T0_chi_id_travail'] ,
-                                "n_chp_etat_travail" : etat_travail ,
+                                "n_chx_etat_travail" : etat_travail ,
                                 "n_cht_log_travail" : cht_log_travail ,
                                 "n_chn_duree_travail" : duree
                             };
                             let tt1401=await this.__ig1.sql_iij(
                             /*sql_inclure_deb*/ /*#
                             UPDATE b1.tbl_travaux SET 
-                               `chp_etat_travail` = :n_chp_etat_travail , 
                                `cht_log_travail` = :n_cht_log_travail , 
-                               `chn_duree_travail` = :n_chn_duree_travail
+                               `chn_duree_travail` = :n_chn_duree_travail , 
+                               `chx_etat_travail` = :n_chx_etat_travail
                             WHERE `chi_id_travail` = :c_chi_id_travail ;
                             */
                             /*sql_inclure_fin*/ 1401 , criteres_1401 , __dbn );
@@ -292,14 +297,14 @@ class travaux1{
         let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
         let criteres_1404={
              /*  */
-            "chp_etat_travail" : 'ok_termine'
+            "chx_etat_travail" : /* 'ok_termine' */20002
         };
         let tt1404=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         meta(ne_pas_tester_les_dependances_de_suppression(1))
         
         DELETE FROM b1.tbl_travaux
-        WHERE `chp_etat_travail` = :chp_etat_travail
+        WHERE `chx_etat_travail` = :chx_etat_travail
         */
         /*sql_inclure_fin*/ 1404 , criteres_1404 , __db1 );
         if(tt1404.__xst !== __xsu){
@@ -350,8 +355,8 @@ class travaux1{
         /*sql_inclure_deb*/ /*#
         SELECT 
         `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , 
-        `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , `T0`.`cht_utilisateur_travail` , 
+        `T0`.`chn_duree_travail` , `T0`.`chx_etat_travail`
          FROM b1.tbl_travaux T0
          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chx_acces_utilisateur = T0.chx_utilisateur_travail
         
@@ -385,43 +390,44 @@ class travaux1{
         if(ret.__xst !== __xsu){
             let criteres_1401={
                 "c_chi_id_travail" : chi_id_travail ,
-                "n_chp_etat_travail" : 'ko_termine' ,
+                "n_chx_etat_travail" : /* ko_termine */20003 ,
                 "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                 "n_chn_duree_travail" : 0
             };
             let tt1401=await this.__ig1.sql_iij(
             /*sql_inclure_deb*/ /*#
             UPDATE b1.tbl_travaux SET 
-               `chp_etat_travail` = :n_chp_etat_travail , 
                `cht_log_travail` = :n_cht_log_travail , 
-               `chn_duree_travail` = :n_chn_duree_travail
+               `chn_duree_travail` = :n_chn_duree_travail , 
+               `chx_etat_travail` = :n_chx_etat_travail
             WHERE `chi_id_travail` = :c_chi_id_travail ;
             */
             /*sql_inclure_fin*/ 1401 , criteres_1401 , __db1 );
             return({"__xst" : __xer ,"__xme" : ' erreur de appel_fonction [' + this.__ig1.nl2() + ']'});
         }
         let heure_fin_travail=performance.now();
-        let etat_travail='ok_termine';
+        /* 'ok_termine' */
+        let etat_travail=20002;
         let duree=parseInt( (heure_fin_travail - heure_debut_travail) * 1000 , 10 ) / 1000;
         let cht_log_travail='statut(OK),executer_job_cron(' + duree + ')';
         if(duree >= 3000){
             /* un travail qui dure 3 secondes doit être signalé */
-            etat_travail='ok_mais_avertissement';
+            etat_travail=/* 'ok_mais_avertissement' */20005;
             cht_log_travail+='duree_superieure_a_3000_ms()';
         }
         let criteres_1401={
              /*  */
             "c_chi_id_travail" : chi_id_travail ,
-            "n_chp_etat_travail" : etat_travail ,
+            "n_chx_etat_travail" : etat_travail ,
             "n_cht_log_travail" : cht_log_travail ,
             "n_chn_duree_travail" : duree
         };
         let tt1401=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         UPDATE b1.tbl_travaux SET 
-           `chp_etat_travail` = :n_chp_etat_travail , 
            `cht_log_travail` = :n_cht_log_travail , 
-           `chn_duree_travail` = :n_chn_duree_travail
+           `chn_duree_travail` = :n_chn_duree_travail , 
+           `chx_etat_travail` = :n_chx_etat_travail
         WHERE `chi_id_travail` = :c_chi_id_travail ;
         */
         /*sql_inclure_fin*/ 1401 , criteres_1401 , __db1 );
@@ -435,8 +441,8 @@ class travaux1{
         /*sql_inclure_deb*/ /*#
         SELECT 
         `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , 
-        `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , `T0`.`cht_utilisateur_travail` , 
+        `T0`.`chn_duree_travail` , `T0`.`chx_etat_travail`
          FROM b1.tbl_travaux T0
          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chx_acces_utilisateur = T0.chx_utilisateur_travail
         
@@ -457,7 +463,8 @@ class travaux1{
             /*  */
             {"nc" : "id1" ,"nz" : 'chi_id_travail' ,"m" : 'une erreur système est survenue sur le champ "identifiant"'},
             {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'},
-            {"nc" : "float1" ,"nz" : 'chn_duree_travail' ,"vpd" : 0 ,"lib" : 'durée'}
+            {"nc" : "float1" ,"nz" : 'chn_duree_travail' ,"vpd" : 0 ,"lib" : 'durée'},
+            {"nc" : "entier1" ,"nz" : 'chx_etat_travail' ,"vpd" : null ,"lib" : 'état'}
         ];
         let __obj_convertions=this.__ig1.__fnt1.convertir_les_zonnes_saisies( __les_convertions , fo1 );
         if(__obj_convertions.__xst !== __xsu){
@@ -467,15 +474,7 @@ class travaux1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chp_resume_travail" ,"lib" : 'résumé du travail' ,"ldc" : '64'},
-            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'},
-            {
-                    "nt" : 'parmis1' ,
-                    "nz" : "chp_etat_travail" ,
-                    "lib" : 'état du travail' ,
-                    "p" : [
-                        /* tbel */
-                        'en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement']
-                }
+            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'}
         ];
         let __obj_tests=this.__ig1.__fnt1.tester_les_zonnes_saisies( __les_tests , fo1 );
         if(__obj_tests.__xst !== __xsu){
@@ -507,9 +506,9 @@ class travaux1{
             "n_cht_rev_travail" : fo1.cht_rev_travail === '' ? ( null ) : ( fo1.cht_rev_travail ) ,
             "n_chx_utilisateur_travail" : fo1.chx_utilisateur_travail ,
             "n_cht_utilisateur_travail" : fo1.cht_utilisateur_travail === '' ? ( null ) : ( fo1.cht_utilisateur_travail ) ,
-            "n_chp_etat_travail" : fo1.chp_etat_travail ,
             "n_cht_log_travail" : fo1.cht_log_travail === '' ? ( null ) : ( fo1.cht_log_travail ) ,
-            "n_chn_duree_travail" : fo1.chn_duree_travail === '' ? ( null ) : ( fo1.chn_duree_travail )
+            "n_chn_duree_travail" : fo1.chn_duree_travail === '' ? ( null ) : ( fo1.chn_duree_travail ) ,
+            "n_chx_etat_travail" : fo1.chx_etat_travail === '' ? ( null ) : ( fo1.chx_etat_travail )
         };
         /* =========================== mise à jour effective ======================== */
         let tt1397=await this.__ig1.sql_iij(
@@ -519,10 +518,10 @@ class travaux1{
            `cht_rev_travail` = :n_cht_rev_travail , 
            `chx_utilisateur_travail` = :n_chx_utilisateur_travail , 
            `cht_utilisateur_travail` = :n_cht_utilisateur_travail , 
-           `chp_etat_travail` = :n_chp_etat_travail , 
            `cht_log_travail` = :n_cht_log_travail , 
            `chn_duree_travail` = :n_chn_duree_travail , 
-           `chx_projet_travail` = chi_id_projet
+           `chx_projet_travail` = chi_id_projet , 
+           `chx_etat_travail` = :n_chx_etat_travail
         WHERE `chi_id_travail` = :c_chi_id_travail ;
         */
         /*sql_inclure_fin*/ 1397 , criteres_1397 , __db1 );
@@ -670,7 +669,8 @@ class travaux1{
         /* convertion des données verifier_creer début */
         let __les_convertions=[
             /*  */
-            {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'}
+            {"nc" : "entier1" ,"nz" : 'chx_utilisateur_travail' ,"vpd" : undefined ,"lib" : 'id utilisateur du travail'},
+            {"nc" : "entier1" ,"nz" : 'chx_etat_travail' ,"vpd" : null ,"lib" : 'état'}
         ];
         let __obj_convertions=this.__ig1.__fnt1.convertir_les_zonnes_saisies( __les_convertions , fo1 );
         if(__obj_convertions.__xst !== __xsu){
@@ -680,15 +680,7 @@ class travaux1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chp_resume_travail" ,"lib" : 'résumé du travail' ,"ldc" : '64'},
-            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'},
-            {
-                    "nt" : 'parmis1' ,
-                    "nz" : "chp_etat_travail" ,
-                    "lib" : 'état du travail' ,
-                    "p" : [
-                        /* tbel */
-                        'en_file_d_attente',"en_pause",`en_cours`,'ok_termine','ko_termine','ok_mais_avertissement']
-                }
+            {"nt" : 'non_vide1' ,"nz" : "chx_utilisateur_travail" ,"lib" : 'id utilisateur du travail'}
         ];
         let __obj_tests=this.__ig1.__fnt1.tester_les_zonnes_saisies( __les_tests , fo1 );
         if(__obj_tests.__xst !== __xsu){
@@ -705,8 +697,8 @@ class travaux1{
                         "chp_resume_travail" : fo1.chp_resume_travail ,
                         "cht_rev_travail" : fo1.cht_rev_travail === '' ? ( null ) : ( fo1.cht_rev_travail ) ,
                         "chx_utilisateur_travail" : fo1.chx_utilisateur_travail ,
-                        "chp_etat_travail" : fo1.chp_etat_travail ,
-                        "cht_utilisateur_travail" : fo1.cht_utilisateur_travail === '' ? ( null ) : ( fo1.cht_utilisateur_travail )
+                        "cht_utilisateur_travail" : fo1.cht_utilisateur_travail === '' ? ( null ) : ( fo1.cht_utilisateur_travail ) ,
+                        "chx_etat_travail" : fo1.chx_etat_travail === '' ? ( null ) : ( fo1.chx_etat_travail )
                     }]
         };
         /*  */
@@ -718,17 +710,17 @@ class travaux1{
             `cht_rev_travail` , 
             `chx_utilisateur_travail` , 
             `chd_dtc_travail` , 
-            `chp_etat_travail` , 
             `cht_utilisateur_travail` , 
-            `chx_projet_travail`
+            `chx_projet_travail` , 
+            `chx_etat_travail`
         ) VALUES (
             :chp_resume_travail , 
             :cht_rev_travail , 
             :chx_utilisateur_travail , 
             :chd_dtc_travail , 
-            :chp_etat_travail , 
             :cht_utilisateur_travail , 
-            chi_id_projet
+            chi_id_projet , 
+            :chx_etat_travail
         );
         */
         /*sql_inclure_fin*/ 1398 , criteres_1398 , __db1 );
@@ -808,8 +800,8 @@ class travaux1{
         let tt1395=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         SELECT 
-        `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+        `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`chx_etat_travail` , `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_utilisateur_travail` , 
+        `T0`.`cht_rev_travail` , `T0`.`chx_projet_travail` , `T0`.`chn_duree_travail`
          FROM b1.tbl_travaux T0
          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
         
@@ -819,7 +811,7 @@ class travaux1{
            AND `T0`.`chx_utilisateur_travail` = :T0_chx_utilisateur_travail
            AND `T0`.`chd_dtc_travail` LIKE :T0_chd_dtc_travail
            AND `T1`.`chp_nom_de_connexion_utilisateur` LIKE :T1_chp_nom_de_connexion_utilisateur
-           AND `T0`.`chp_etat_travail` LIKE :T0_chp_etat_travail
+           AND `T0`.`chx_etat_travail` = :T0_chx_etat_travail
            AND `T0`.`chn_duree_travail` >= :T0_chn_duree_travail) 
         ORDER BY `T0`.`chi_id_travail` DESC  
         LIMIT :quantitee OFFSET :debut 
@@ -839,8 +831,8 @@ class travaux1{
             tt1395=await this.__ig1.sql_iij(
             /*sql_inclure_deb*/ /*#
             SELECT 
-            `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-            `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+            `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`chx_etat_travail` , `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_utilisateur_travail` , 
+            `T0`.`cht_rev_travail` , `T0`.`chx_projet_travail` , `T0`.`chn_duree_travail`
              FROM b1.tbl_travaux T0
              LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
             
@@ -850,7 +842,7 @@ class travaux1{
                AND `T0`.`chx_utilisateur_travail` = :T0_chx_utilisateur_travail
                AND `T0`.`chd_dtc_travail` LIKE :T0_chd_dtc_travail
                AND `T1`.`chp_nom_de_connexion_utilisateur` LIKE :T1_chp_nom_de_connexion_utilisateur
-               AND `T0`.`chp_etat_travail` LIKE :T0_chp_etat_travail
+               AND `T0`.`chx_etat_travail` = :T0_chx_etat_travail
                AND `T0`.`chn_duree_travail` >= :T0_chn_duree_travail) 
             ORDER BY `T0`.`chi_id_travail` DESC  
             LIMIT :quantitee OFFSET :debut 

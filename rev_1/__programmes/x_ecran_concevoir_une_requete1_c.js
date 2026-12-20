@@ -693,16 +693,16 @@ class x_ecran_concevoir_une_requete1{
                 const les_champs=this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs'];
                 let postfix_du_champ='';
                 if(elem.indice_table !== indice_table_precedent){
-                    /* */
+                    /*  */
                     t+='T' + elem.indice_table + ' : ' + elem.nom_de_la_table;
-                    /* */
+                    /*  */
                     postfix_du_champ='';
-                    let pos1=les_champs[0].nom_du_champ.lastIndexOf('_');
-                    if(pos1>0){
-                        postfix_du_champ=les_champs[0].nom_du_champ.substr(pos1);
+                    let pos1=les_champs[0].nom_du_champ.lastIndexOf( '_' );
+                    if(pos1 > 0){
+                        postfix_du_champ=les_champs[0].nom_du_champ.substr( pos1 );
                         for( let j=0 ; j < les_champs.length ; j++ ){
-                            pos1=les_champs[i].nom_du_champ.lastIndexOf('_');
-                            if(les_champs[0].nom_du_champ.substr(pos1) !== postfix_du_champ){
+                            pos1=les_champs[i].nom_du_champ.lastIndexOf( '_' );
+                            if(les_champs[0].nom_du_champ.substr( pos1 ) !== postfix_du_champ){
                                 postfix_du_champ='';
                                 break;
                             }
@@ -724,9 +724,9 @@ class x_ecran_concevoir_une_requete1{
                     if(nom_du_champ === 'chp_cle_grandeur'){
                         plus_cla=' yy__3';
                     }
-                    let nom_du_champ_affiche=nom_du_champ.replace(/fld_/g,'').replace(/chi_/g,'')
+                    let nom_du_champ_affiche=nom_du_champ.replace( /fld_/g , '' ).replace( /chi_/g , '' );
                     if(postfix_du_champ !== ''){
-                        nom_du_champ_affiche=nom_du_champ_affiche.substr(0,nom_du_champ_affiche.length-postfix_du_champ.length);
+                        nom_du_champ_affiche=nom_du_champ_affiche.substr( 0 , nom_du_champ_affiche.length - postfix_du_champ.length );
                     }
                     /* t+='<button class="yy_b1' + plus_cla + '" rev_clic1="' + cmd + '" style="margin-right:3px;">T' + this.#obj_webs['ordre_des_tables'][i].indice_table + '.' + nom_du_champ + '</button>'; */
                     t+='<button class="yy_b1' + plus_cla + '" rev_clic1="' + cmd + '" style="margin-right:3px;">' + nom_du_champ_affiche + '</button>';
@@ -1194,33 +1194,33 @@ class x_ecran_concevoir_une_requete1{
                 }else if(destination === 'champs_combinaison_update'){
                     this.inserer_dans_formule( zone_formule , 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' );
                 }else if(destination === 'specifites_champs_update'){
-                    this.inserer_dans_formule( zone_formule , '' + nom_du_champ + '(\n       #(specifite update 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n');
+                    this.inserer_dans_formule( zone_formule , '' + nom_du_champ + '(\n       #(specifite update 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n' );
                 }else{
                     this.inserer_dans_formule( zone_formule , 'affecte(champ(`' + nom_du_champ + '`) , :n_' + nom_du_champ + ')' );
                 }
             }else if(this.#obj_webs.type_de_requete === 'insert'){
                 if(destination === 'champs_sortie'){
-                    this.inserer_dans_formule( zone_formule , 'affecte(champ(`' + nom_du_champ + '`) , :' + nom_du_champ + ')'  );
+                    this.inserer_dans_formule( zone_formule , 'affecte(champ(`' + nom_du_champ + '`) , :' + nom_du_champ + ')' );
                 }else if(destination === 'champs_combinaison_insert'){
-                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`' + nom_du_champ + '`))'  );
+                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`' + nom_du_champ + '`))' );
                 }else if(destination === 'specifites_champs_insert'){
-                    this.inserer_dans_formule( zone_formule , '   ' + nom_du_champ + '(\n       #(specifite insert 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n'  );
+                    this.inserer_dans_formule( zone_formule , '   ' + nom_du_champ + '(\n       #(specifite insert 1),\n       boutons_avant1(var_boutons_avant1),\n       ajouter_le_div1(\'vv_liste_des_methodes\'),\n   ),\n' );
                 }else{
-                    this.inserer_dans_formule( zone_formule , 'champ(`' + nom_du_champ + '`)'  );
+                    this.inserer_dans_formule( zone_formule , 'champ(`' + nom_du_champ + '`)' );
                 }
             }else if(this.#obj_webs.type_de_requete === 'liste_ecran'){
                 if(destination === 'conditions'){
-                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')'  );
+                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')' );
                 }else if(destination === 'champs_combinaison_liste'){
-                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))'  );
+                    this.inserer_dans_formule( zone_formule , 'utiliser(champ(`T' + indice_table + '` , `' + nom_du_champ + '`))' );
                 }else{
-                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)'  );
+                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)' );
                 }
             }else if(this.#obj_webs.type_de_requete === 'select'){
                 if(destination === 'conditions'){
-                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')'  );
+                    this.inserer_dans_formule( zone_formule , 'egal(champ(`T' + indice_table + '` , `' + nom_du_champ + '`) , :T' + indice_table + '_' + nom_du_champ + ')' );
                 }else{
-                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)'  );
+                    this.inserer_dans_formule( zone_formule , 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`)' );
                 }
             }else{
                 zone_formule.value=zone_formule.value + 'champ(`T' + indice_table + '` , `' + nom_du_champ + '`),';
@@ -1247,8 +1247,8 @@ class x_ecran_concevoir_une_requete1{
             let avant=zone_formule.value.substr( 0 , this.__ig1.position_dans_la_derniere_zone_editee );
             let apres=zone_formule.value.substr( this.__ig1.position_dans_la_derniere_zone_editee );
             zone_formule.value=avant + a_inserer + apres;
-            this.__ig1.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
-            this.__ig1.derniere_zone_editee.selectionEnd=this.__ig1.position_dans_la_derniere_zone_editee+a_inserer.length;
+            this.__ig1.derniere_zone_editee.selectionStart=this.__ig1.position_dans_la_derniere_zone_editee + a_inserer.length;
+            this.__ig1.derniere_zone_editee.selectionEnd=this.__ig1.position_dans_la_derniere_zone_editee + a_inserer.length;
         }else{
             zone_formule.value=zone_formule.value + a_inserer;
         }
@@ -1317,7 +1317,7 @@ class x_ecran_concevoir_une_requete1{
         t+=this.__ig1.__fnt1.boutons_rev3( 'zone_formule' );
         t+='</div>\r\n';
         t+='<div class="yy_conteneur_txtara">';
-        t+='<textarea id="zone_formule" data-editeur1="rev" rows="20" autocorrect="off" autocapitalize="off" spellcheck="false">';
+        t+='<textarea id="zone_formule" data-editeur1="rev" rows="20" autocorrect="off" autocapitalize="off" spellcheck="false" style="margin-left:1em;">';
         let t2='';
         if(destination === 'champs_visualisation_update'){
             contenu=document.getElementById( 'vv_les_champs_visualisation_update' ).innerHTML;
@@ -1717,7 +1717,7 @@ class x_ecran_concevoir_une_requete1{
                     cmd+='  selectionner(1),';
                     cmd+='  indice_table(' + ind + '),';
                     cmd+=')))';
-                    t+='<button class="yy_b1 ' + la_classe_de_la_table + '" rev_clic1="' + cmd + '" style="margin-right:3px;">' + nom_de_la_table.replace(/tbl_/g,'')  + '</button>';
+                    t+='<button class="yy_b1 ' + la_classe_de_la_table + '" rev_clic1="' + cmd + '" style="margin-right:3px;">' + nom_de_la_table.replace( /tbl_/g , '' ) + '</button>';
                 }
                 t+='</td>';
             }

@@ -972,13 +972,13 @@ class genres1{
                 lst+='<td style="max-width:30em;overflow:hidden;">';
                 /* cas 9.0.1 */
                 lst+='<span class="" style="">' + this.__ig1.fi2( tup.T0_che_ordre_genre ) + '</span>';
-                /* cas 10.2.1 */
+                /* cas 10.2.2 */
                 lst+=' - <span class="" style="">' + this.__ig1.fi2( tup.T0_chp_nom_genre ) + '</span>';
-                /* cas 10.2.1 */
+                /* cas 10.2.2 */
                 lst+='<br /><span class="" style="">' + this.__ig1.fi2( tup.T0_chp_prefixe_genre ) + '</span>';
-                /* cas 10.2.1 */
+                /* cas 10.2.2 */
                 lst+=' - <span class="" style="">' + this.__ig1.fi2( tup.T0_chp_espece_genre ) + '</span>';
-                /* cas 10.2.1 */
+                /* cas 10.2.2 */
                 lst+='(<span class="" style="">' + this.__ig1.fi2( tup.T0_che_longueur_genre ) + '</span>)';
                 lst+='</td>';
                 /*
@@ -1086,6 +1086,9 @@ class genres1{
             }else{
                 o1+=this.__ig1.la_liste_est_vide();
             }
+        }
+        if(this.__ig1.__deverminage === 2){
+            o1='<div class="yy__4">1328</div>' + o1;
         }
         return o1;
     }

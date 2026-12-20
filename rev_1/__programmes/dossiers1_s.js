@@ -122,7 +122,6 @@ class dossiers1{
                 if(ignorer === 1){
                     continue;
                 }else{
-
                     les_inserts+='\n(';
                     let l_insert='';
                     for( let j=0 ; j < tableau_des_enregistrements[i].length ; j++ ){
@@ -142,7 +141,7 @@ class dossiers1{
             if(les_inserts !== ''){
                 les_inserts=les_inserts.substr( 0 , les_inserts.length - 1 );
                 if(avec_ignorer === 1){
-                    // this.__ig1.ma_trace1("avec_ignorer="+avec_ignorer);
+                    /* this.__ig1.ma_trace1("avec_ignorer="+avec_ignorer); */
                     sql0='INSERT OR IGNORE INTO  ' + la_table + ' (\n' + les_champs.join( ' ,\n' ) + '\n) VALUES ';
                 }else{
                     sql0='INSERT INTO  ' + la_table + ' (\n' + les_champs.join( ' ,\n' ) + '\n) VALUES ';
@@ -413,7 +412,6 @@ class dossiers1{
                             nombre_d_entrees++;
                             if(nombre_max_d_entrees > 0 && nombre_d_entrees > nombre_max_d_entrees){
                                 let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
-                                    this.__ig1.ma_trace1("hello 1");
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
                                     await file.close();
@@ -429,7 +427,6 @@ class dossiers1{
                                       this.__ig1.ma_trace1('le_debug=' , le_debug );
                                   }
                                 */
-                                    this.__ig1.ma_trace1("hello 2");
                                 let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
@@ -460,7 +457,6 @@ class dossiers1{
             /* this.__ig1.ma_trace1("tableau_des_enregistrements=" , tableau_des_enregistrements); */
             /* this.__ig1.ma_trace1("la_table=" , la_table); */
             /* this.__ig1.ma_trace1("les_champs=" , les_champs); */
-                this.__ig1.ma_trace1("hello 3");
             let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
             if(ret2.__xst !== __xsu){
                 await __db_cible.close();
@@ -494,9 +490,7 @@ class dossiers1{
     /*
       =========================== extrait =========================================================================
     */
-    async asynchrone_importer_un_csv_methode_03( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
-
-
+    async asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
         /* let nom_complet_du_fichier='./__fichiers_generes/' + nom_du_fichier; */
         if(__db1 === null){
             /*
@@ -601,7 +595,6 @@ class dossiers1{
             await __db_cible.close();
             return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
         }
-        
         let continuer=true;
         let dans_quotes=false;
         let tab=[];
@@ -615,28 +608,26 @@ class dossiers1{
                 continuer=false;
                 break;
             }
-            l_enreg_binaire.push(...buf);
+            l_enreg_binaire.push( ...buf );
             let l01=l_enreg_binaire.length;
             for( let i=0 ; i < l01 && continuer === true ; i++ ){
                 if(l_enreg_binaire[i] === 0){
                     break;
                 }else if(l_enreg_binaire[i] === 10){
                     /* saut de ligne */
-                    if(dans_quotes === true ){
+                    if(dans_quotes === true){
                     }else{
                     }
                 }else if(l_enreg_binaire[i] === 34){
                     /* quote */
-                    if(dans_quotes === true ){
+                    if(dans_quotes === true){
                     }else{
-                         /* enregistrement suivant */
-                         numero_de_ligne++;
+                        /* enregistrement suivant */
+                        numero_de_ligne++;
                     }
                 }
             }
         }
-        
-
     }
     /*
       =========================== extrait =========================================================================
@@ -771,13 +762,12 @@ class dossiers1{
                           un guillemet
                         */
                         if(dans_quotes === true){
-                            if( i=== taille_du_buffer -1){
-                                /* 
+                            if(i === taille_du_buffer - 1){
+                                /*
                                   problème : si le dernier caractère est une ", on ne sait pas encore si c'est la derniere " du texte ou bien si c'est une "" 
                                   mais si ce bug apparaît , il suffit de modifier la taille du buffer ( de 1 000 000 à 1 000 001 par exemple )
                                 */
                             }
-                            
                             if(i < taille_du_buffer - 1 && buf[i + 1] === 34){
                                 buf_cumule.push( buf[i] );
                                 i++;
@@ -878,8 +868,8 @@ class dossiers1{
                             /* c'est une fin de ligne */
                             buffer_temporaire=new Uint8Array( buf_cumule );
                             texte_du_buffer=new TextDecoder().decode( buffer_temporaire );
-                            if(false && numero_de_ligne === 3307  ){
-                                this.__ig1.ma_trace1("texte_du_buffer=",texte_du_buffer);
+                            if(false && numero_de_ligne === 3307){
+                                this.__ig1.ma_trace1( "texte_du_buffer=" , texte_du_buffer );
                             }
                             if(texte_du_buffer === '\r'){
                             }else{
@@ -899,7 +889,7 @@ class dossiers1{
                             nombre_d_entrees++;
                             if(nombre_max_d_entrees > 0 && nombre_d_entrees > nombre_max_d_entrees){
                                 if(false){
-                                    this.__ig1.ma_trace1(" 1 appel a integrer_des_enregistrements_de_fichier_csv1" , tableau_des_enregistrements );
+                                    this.__ig1.ma_trace1( " 1 appel a integrer_des_enregistrements_de_fichier_csv1" , tableau_des_enregistrements );
                                 }
                                 let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
@@ -918,7 +908,7 @@ class dossiers1{
                                   }
                                 */
                                 if(false){
-                                    this.__ig1.ma_trace1(" 2 appel a integrer_des_enregistrements_de_fichier_csv1");
+                                    this.__ig1.ma_trace1( " 2 appel a integrer_des_enregistrements_de_fichier_csv1" );
                                 }
                                 let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
@@ -948,7 +938,7 @@ class dossiers1{
         }
         if(tableau_des_enregistrements.length > 0){
             if(false){
-                this.__ig1.ma_trace1(" 3 appel a integrer_des_enregistrements_de_fichier_csv1");
+                this.__ig1.ma_trace1( " 3 appel a integrer_des_enregistrements_de_fichier_csv1" );
             }
             let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
             if(ret2.__xst !== __xsu){
@@ -957,7 +947,7 @@ class dossiers1{
                 return({"__xst" : __xer ,"__xme" : ret2.__xme});
             }
         }
-        console.log("ici 4");
+        console.log( "ici 4" );
         /* comptage */
         let __nbEnregs=0;
         try{
@@ -1125,7 +1115,6 @@ class dossiers1{
                 vv_sauter_enreg=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === 'avec_ignorer' && mat[i][2] === 'f' && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 avec_ignorer=parseInt( mat[i + 1][1] , 10 );
-                
             }
         }
         if(chi_id_dossier > 0 && chi_id_basedd > 0 && chi_id_source > 0 && la_table !== ''){
@@ -1186,7 +1175,7 @@ class dossiers1{
                 this.fermer_bdd( this.__ig1.options_generales.base_de_travail , __db1 );
                 /* __db1.close(); */
                 this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , avec_ignorer , vv_nb_enreg , false , null );
-                this.__ig1.ma_trace1("ici 000");
+                this.__ig1.ma_trace1( "ici 000" );
                 this.__ig1.donnees_retournees.__xsi[__xal].push( 'l\'import a été lancé en arrière plan' );
                 return({"__xst" : __xsu});
             }

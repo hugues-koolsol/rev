@@ -1910,7 +1910,7 @@ class w_rev_vers_sql1{
                     case 'verifier_contrainte' :
                         obj=this.traite_sqlite_fonction_de_champ( this.#tb , i + 1 , niveau , options );
                         if(obj.__xst === __xsu){
-                            if(obj.__xva!== '' && obj.__xva.substr(0,1) !== '('){
+                            if(obj.__xva !== '' && obj.__xva.substr( 0 , 1 ) !== '('){
                                 t+=' , CHECK(' + obj.__xva + ')';
                             }else{
                                 t+=' , CHECK' + obj.__xva;

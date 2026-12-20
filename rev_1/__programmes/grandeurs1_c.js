@@ -113,7 +113,7 @@ class grandeurs1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chx_parametre_grandeur" ,"lib" : 'id du paramètre'},
-            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.2'},
+            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.1'},
             {"nt" : 'non_vide1' ,"nz" : "cht_rev_grandeur" ,"lib" : 'rev de la grandeur'},
             {"nt" : 'zero_un1' ,"nz" : "che_actif_grandeur" ,"lib" : 'la grandeur est active'}
         ];
@@ -154,7 +154,7 @@ class grandeurs1{
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "modification1" ,"longueur_du_champ" : '64.2' ,"libelle_du_champ" : "cle de la grandeur"} );
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "modification1" ,"longueur_du_champ" : '64.1' ,"libelle_du_champ" : "cle de la grandeur"} );
         /*
           =====================================================================================================
         */
@@ -229,7 +229,7 @@ class grandeurs1{
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "supprimer1" ,"longueur_du_champ" : "64.2" ,"libelle_du_champ" : "cle de la grandeur"} );
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "supprimer1" ,"longueur_du_champ" : "64.1" ,"libelle_du_champ" : "cle de la grandeur"} );
         /*
           =====================================================================================================
         */
@@ -312,7 +312,7 @@ class grandeurs1{
         let __les_tests=[
             /*  */
             {"nt" : 'non_vide1' ,"nz" : "chx_parametre_grandeur" ,"lib" : 'id du paramètre'},
-            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.2'},
+            {"nt" : 'non_vide1' ,"nz" : "chp_cle_grandeur" ,"lib" : 'cle de la grandeur' ,"ldc" : '64.1'},
             {"nt" : 'non_vide1' ,"nz" : "cht_rev_grandeur" ,"lib" : 'rev de la grandeur'},
             {"nt" : 'parmis1' ,"nz" : "che_actif_grandeur" ,"lib" : 'la grandeur est active' ,"p" : [0,1]}
         ];
@@ -351,7 +351,7 @@ class grandeurs1{
         /*
           =====================================================================================================
         */
-        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "creer1" ,"libelle_du_champ" : "cle de la grandeur" ,"non_nulle" : true ,"longueur_du_champ" : '64.2'} );
+        o1+=this.__ig1.__fnt1.html_edition_de_zones_text2( tup , {"nom_du_champ" : "chp_cle_grandeur" ,"__contexte" : "creer1" ,"libelle_du_champ" : "cle de la grandeur" ,"non_nulle" : true ,"longueur_du_champ" : '64.1'} );
         /*
           =====================================================================================================
         */
@@ -386,34 +386,6 @@ class grandeurs1{
         this.__ig1.maj_hash( mat , 0 );
         this.__ig1.maj_title_htm1( 'création ' + this.DUN_DUNE_ELEMENT_GERE );
         this.__ig1.repositionner_les_boutons_action( 'vv_ecran_creation_zone_boutons' );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    filtre1( mat , d , le_colis1=null ){
-        let a=document.getElementById( 'vv_ecran_liste_zone_contenu' );
-        if(a === null){
-            return(this.liste1( mat , d , le_colis1 ));
-        }
-        let tt=this.zones_liste1( le_colis1 );
-        this.__ig1.maj_htm2( 'vv_ecran_liste_zone_contenu' , o1 );
-        this.vv_ecran_liste_zones_navigation1( le_colis1 , this.vv_ecran_liste_boutons_avant );
-        let lst=document.getElementById( 'vv_filtre1' ).querySelectorAll( "input" );
-        this.filtres={};
-        for( let i=0 ; i < lst.length ; i++ ){
-            if(lst[i].id){
-                this.filtres[lst[i].id]=lst[i].value;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + '_' + this.moi );
-        if(aa === null){
-            sessionStorage.setItem( this.__ig1.cle_lst0 + '_' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }else{
-            let jso=JSON.parse( aa );
-            jso['filtres']=this.filtres;
-            sessionStorage.setItem( this.__ig1.cle_lst0 + '_' + this.moi , JSON.stringify( jso ) );
-        }
         return({"__xst" : __xsu});
     }
     /*
@@ -644,6 +616,9 @@ class grandeurs1{
             }else{
                 o1+=this.__ig1.la_liste_est_vide();
             }
+        }
+        if(this.__ig1.__deverminage === 2){
+            o1='<div class="yy__4">1201</div>' + o1;
         }
         return o1;
     }

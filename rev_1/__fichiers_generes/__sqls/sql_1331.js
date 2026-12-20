@@ -93,7 +93,7 @@ class sql_1331{
         if(tup.n_chp_nom_genre === null || tup.n_chp_nom_genre === ''){
             return({"__xst" : __xer ,"__xme" : this.moi + ' : la valeur pour "nom du genre" doit être renseignée [' + this.__ig1.nl2() + ']'});
         }
-                if(tup.n_chp_nom_genre.length < 2 || tup.n_chp_nom_genre.substr( 0 , 1 ) === ' '  || tup.n_chp_nom_genre.charCodeAt( 0 ) === 160 ){
+                if(tup.n_chp_nom_genre.length < 2 || tup.n_chp_nom_genre.substr( 0 , 1 ) === ' '  || tup.n_chp_nom_genre.charCodeAt( 0 ) === 160){
                     return({"__xst" : __xer ,"__xme" : this.moi + ' : le champ "nom du genre" doit contenir au moins 2 caractères et ne doit pas commencer par un espace [' + this.__ig1.nl2() + ']'});
                 }
         /* test "non nul" sur le champ "che_ordre_genre" */

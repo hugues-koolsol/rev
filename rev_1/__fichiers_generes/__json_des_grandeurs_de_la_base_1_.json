@@ -7,5 +7,50 @@
     "__couleur_fond": "red",
     "__liste_des_parametres": [],
     "__parametre": 10000
+  },
+  "20001": {
+    "__cle": "en file d'attente",
+    "__rev": "0",
+    "__actif": 0,
+    "__couleur_texte": null,
+    "__couleur_fond": null,
+    "__liste_des_parametres": [],
+    "__parametre": 10001
+  },
+  "20002": {
+    "__cle": "terminé OK",
+    "__rev": "0",
+    "__actif": 0,
+    "__couleur_texte": "black",
+    "__couleur_fond": "lime",
+    "__liste_des_parametres": [],
+    "__parametre": 10001
+  },
+  "20003": {
+    "__cle": "terminé KO",
+    "__rev": "0",
+    "__actif": 0,
+    "__couleur_texte": "yellow",
+    "__couleur_fond": "red",
+    "__liste_des_parametres": [],
+    "__parametre": 10001
+  },
+  "20004": {
+    "__cle": "en cours",
+    "__rev": "0",
+    "__actif": 0,
+    "__couleur_texte": "white",
+    "__couleur_fond": "blue",
+    "__liste_des_parametres": [],
+    "__parametre": 10001
+  },
+  "20005": {
+    "__cle": "ok mais avertissement",
+    "__rev": "0",
+    "__actif": 0,
+    "__couleur_texte": "white",
+    "__couleur_fond": "blueviolet",
+    "__liste_des_parametres": [],
+    "__parametre": 10001
   }
 }
