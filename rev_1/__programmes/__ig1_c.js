@@ -1246,6 +1246,7 @@ class __ig1{
         let nom_champ_dans_parent2='';
         let chi_id_parametre=0;
         let __sous_titre_a_afficher='';
+        let methode_sur_click2='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][1] === 'module_appelant1' && mat[i][2] === 'f' && mat[i][8] === 1){
                 module_appelant1=mat[i + 1][1];
@@ -1259,6 +1260,9 @@ class __ig1{
                 chi_id_parametre=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === '__sous_titre_a_afficher' && mat[i][2] === 'f' && mat[i][8] === 1){
                 __sous_titre_a_afficher=mat[i + 1][1];
+            }else if(mat[i][1] === 'methode_sur_click2' && mat[i][2] === 'f'){
+                let obj1=this.__rev1.m2t( mat , i );
+                methode_sur_click2=obj1.__xva;
             }
         }
         if(module_appelant1 !== '' && module_appele1 !== '' && nom_champ_dans_parent2 !== '' && nom_libelle_dans_parent2 !== ''){
@@ -1268,33 +1272,47 @@ class __ig1{
             o1+='<div id="vv_contenu_de_sous_liste2">';
             if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( 'sous_liste2' )){
                 let la_methode='m1(n1(__ig1),f1(choisir_dans_sous_fenetre2(';
+                if(methode_sur_click2 !== ''){
+                    /* n1(bentos1),f1(selectionner_une_grandeur_pour_l_entree_du_bento1(chi_id_ben(9722)))' */
+                    if(methode_sur_click2.substr( methode_sur_click2.length - 2 , 2 ) === '))'){
+                        la_methode=methode_sur_click2.substr( 0 , methode_sur_click2.length - 2 );
+                    }else{
+                        debugger;
+                    }
+                }
                 let lst='';
                 let les_libelles_complementaires=[];
+                const btn1='<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><use xlink:href="#les_svg1_rond_vert1"></use></svg></div>';
+                const btn0='<div style="display:inline-block;height:var(--t_police);width:var(--t_police);margin:0 auto;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50  100 100"><use xlink:href="#les_svg1_rond_rouge1"></use></svg></div>';
                 for(let i in le_colis1.__xva.sous_liste2){
                     let tup=le_colis1.__xva.sous_liste2[i];
                     lst+='<tr>';
                     lst+='<td style="text-wrap-mode: nowrap;">';
-                    let parametres='';
-                    parametres+=la_methode;
-                    parametres+=' nom_champ_dans_parent2(' + nom_champ_dans_parent2 + ')';
-                    parametres+=' nom_libelle_dans_parent2(' + nom_libelle_dans_parent2 + ')';
-                    parametres+=' id2(' + tup.T0_chi_id_grandeur + ')';
-                    let libelle2='';
-                    /* libelle2+='(' + tup.T0_chi_id_grandeur + ') , '; */
-                    if(tup.T0_chc_couleur_fond_grandeur !== null){
-                        libelle2+='<div style="color:' + tup.T0_chc_couleur_texte_grandeur + ';background:' + tup.T0_chc_couleur_fond_grandeur + ';">';
-                        libelle2+=tup.T0_chp_cle_grandeur ? ( this.fi2( tup.T0_chp_cle_grandeur ) ) : ( '' );
+                    if(methode_sur_click2 !== ''){
+                        lst+='  <button class="yy_b1 yy__2"  rev_clic1="m1(' + la_methode + 'id2(' + tup.T0_chi_id_grandeur + '))))' + '">=&gt;</button>';
                     }else{
-                        libelle2+='<div>';
-                        libelle2+='' + tup.T0_chp_cle_grandeur ? ( this.fi2( tup.T0_chp_cle_grandeur ) ) : ( '' );
+                        let parametres='';
+                        parametres+=la_methode;
+                        parametres+=' nom_champ_dans_parent2(' + nom_champ_dans_parent2 + ')';
+                        parametres+=' nom_libelle_dans_parent2(' + nom_libelle_dans_parent2 + ')';
+                        parametres+=' id2(' + tup.T0_chi_id_grandeur + ')';
+                        let libelle2='';
+                        /* libelle2+='(' + tup.T0_chi_id_grandeur + ') , '; */
+                        if(tup.T0_chc_couleur_fond_grandeur !== null){
+                            libelle2+='<div style="color:' + tup.T0_chc_couleur_texte_grandeur + ';background:' + tup.T0_chc_couleur_fond_grandeur + ';">';
+                            libelle2+=tup.T0_chp_cle_grandeur ? ( this.fi2( tup.T0_chp_cle_grandeur ) ) : ( '' );
+                        }else{
+                            libelle2+='<div>';
+                            libelle2+='' + tup.T0_chp_cle_grandeur ? ( this.fi2( tup.T0_chp_cle_grandeur ) ) : ( '' );
+                        }
+                        libelle2+='</div>';
+                        libelle2+=' ';
+                        parametres+=' libelle2(\'';
+                        parametres+=this.fi1( libelle2 ).replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' );
+                        parametres+='\')';
+                        parametres+=')))';
+                        lst+='  <button class="yy_b1 yy__2"  rev_clic1="' + parametres + '">=&gt;</button>';
                     }
-                    libelle2+='</div>';
-                    libelle2+=' ';
-                    parametres+=' libelle2(\'';
-                    parametres+=this.fi1( libelle2 ).replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' );
-                    parametres+='\')';
-                    parametres+=')))';
-                    lst+='  <button class="yy_b1 yy__2"  rev_clic1="' + parametres + '">=&gt;</button>';
                     lst+='</td>';
                     lst+='<td style="text-align:center;">';
                     lst+=this.fi2( tup.T0_chi_id_grandeur );
@@ -1308,12 +1326,18 @@ class __ig1{
                     lst+='</td>';
                     if(tup.T0_cht_rev_grandeur && tup.T0_cht_rev_grandeur !== ''){
                         let la_grandeur=this.__liste_des_grandeurs[le_colis1.__xva.chi_id_basedd][tup.T0_chi_id_grandeur];
+                        lst+='<td>';
                         for(let j in la_grandeur.__liste_des_parametres){
                             let sous_val=la_grandeur.__liste_des_parametres[j];
-                            lst+='<td>';
-                            lst+=this.fi2( la_grandeur[sous_val.__nom] );
-                            lst+='</td>';
+                            if(sous_val.genre_du_parametre === 5){
+                                lst+='<b>' + sous_val.libelle + '</b> : ' + (la_grandeur[sous_val.__nom] === 1 ? ( btn1 ) : ( btn0 )) + '<br />';
+                            }else{
+                                if(la_grandeur[sous_val.__nom] !== null && la_grandeur[sous_val.__nom] !== ''){
+                                    lst+='<b>' + sous_val.libelle + '</b> : ' + this.fi2( la_grandeur[sous_val.__nom] ) + '<br />';
+                                }
+                            }
                         }
+                        lst+='</td>';
                         if(les_libelles_complementaires.length === 0){
                             for(let j in la_grandeur.__liste_des_parametres){
                                 let sous_val=la_grandeur.__liste_des_parametres[j];
@@ -1335,9 +1359,11 @@ class __ig1{
                           ) : ( 
                             __sous_titre_a_afficher.replace( /\\\\/g , '\\' ).replace( /\\\'/g , '\'' )
                           ) ) + '</th>';
+                    o1+='<th style="width:50%;">';
                     for(let i in les_libelles_complementaires){
-                        o1+='<th>' + this.fi2( les_libelles_complementaires[i] ) + '</th>';
+                        o1+=this.fi2( les_libelles_complementaires[i] ) + ' , ';
                     }
+                    o1+='</th>';
                     o1+='</tr>';
                     o1+=lst;
                     o1+='</table>';

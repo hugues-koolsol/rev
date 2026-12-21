@@ -3611,14 +3611,52 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         let tt=new Date();
-        let t=tt.getFullYear() + sepa_date + (tt.getMonth() + 1 < 10 ? ( '0' + (tt.getMonth() + 1) ) : ( tt.getMonth() + 1 )) + sepa_date + (tt.getDate() < 10 ? ( '0' + tt.getDate() ) : ( tt.getDate() ));
-        document.getElementById( nom_du_champ ).value=t;
+        let date1=tt.getFullYear() + sepa_date + (tt.getMonth() + 1 < 10 ? ( '0' + (tt.getMonth() + 1) ) : ( tt.getMonth() + 1 )) + sepa_date + (tt.getDate() < 10 ? ( '0' + tt.getDate() ) : ( tt.getDate() ));
+        if(revt_date1 !== ''){
+            let obj1=this.__ig1.__rev1.t2m( revt_date1 );
+            if(obj1.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+            }
+            let mat2=obj1.__xva;
+            let l02=mat2.length;
+            for( let i=1 ; i < l02 ; i=mat2[i][12] ){
+                if(mat2[i][1] === 'm1' && mat2[i][2] === 'f'){
+                    for( let j=i + 1 ; j < l02 ; j=mat2[j][12] ){
+                        if(mat2[j][1] === 'f1' && mat2[j][2] === 'f'){
+                            for( let k=j + 1 ; k < l02 ; k=mat2[k][12] ){
+                                if(mat2[k][1] === 'maj_date1' && mat2[k][2] === 'f'){
+                                    for( let l=k + 1 ; l < l02 ; l=mat2[l][12] ){
+                                        if(mat2[l][1] === 'nom_de_fonction_date' && mat2[l][2] === 'f'){
+                                            let obj2=this.__ig1.__rev1.m2t( mat2 , l , false );
+                                            if(obj2.__xst !== __xsu){
+                                                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+                                            }
+                                            if(obj2.__xva.substr( obj2.__xva.length - 3 , 3 ) === ')))'){
+                                                let cmd=obj2.__xva.substr( 0 , obj2.__xva.length - 3 ) + 'date1(' + date1 + '))))';
+                                                this.__ig1.fermer_la_sous_fenetre();
+                                                this.__ig1.executer1( cmd , null , null );
+                                                return({"__xst" : __xsu});
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+        }
+        document.getElementById( nom_du_champ ).value=date1;
         this.__ig1.fermer_la_sous_fenetre();
         return({"__xst" : __xsu});
     }
@@ -3633,6 +3671,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3642,11 +3681,47 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
-        let t=annee + sepa_date + (mois < 10 ? ( '0' + mois ) : ( mois )) + sepa_date + (jour < 10 ? ( '0' + jour ) : ( jour ));
-        document.getElementById( nom_du_champ ).value=t;
-        this.__ig1.fermer_la_sous_fenetre();
+        let date1=annee + sepa_date + (mois < 10 ? ( '0' + mois ) : ( mois )) + sepa_date + (jour < 10 ? ( '0' + jour ) : ( jour ));
+        if(revt_date1 !== ''){
+            let obj1=this.__ig1.__rev1.t2m( revt_date1 );
+            if(obj1.__xst !== __xsu){
+                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+            }
+            let mat2=obj1.__xva;
+            let l02=mat2.length;
+            for( let i=1 ; i < l02 ; i=mat2[i][12] ){
+                if(mat2[i][1] === 'm1' && mat2[i][2] === 'f'){
+                    for( let j=i + 1 ; j < l02 ; j=mat2[j][12] ){
+                        if(mat2[j][1] === 'f1' && mat2[j][2] === 'f'){
+                            for( let k=j + 1 ; k < l02 ; k=mat2[k][12] ){
+                                if(mat2[k][1] === 'maj_date1' && mat2[k][2] === 'f'){
+                                    for( let l=k + 1 ; l < l02 ; l=mat2[l][12] ){
+                                        if(mat2[l][1] === 'nom_de_fonction_date' && mat2[l][2] === 'f'){
+                                            let obj2=this.__ig1.__rev1.m2t( mat2 , l , false );
+                                            if(obj2.__xst !== __xsu){
+                                                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+                                            }
+                                            if(obj2.__xva.substr( obj2.__xva.length - 3 , 3 ) === ')))'){
+                                                let cmd=obj2.__xva.substr( 0 , obj2.__xva.length - 3 ) + 'date1(' + date1 + '))))';
+                                                this.__ig1.fermer_la_sous_fenetre();
+                                                this.__ig1.executer1( cmd , null , null );
+                                                return({"__xst" : __xsu});
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+        }
+        document.getElementById( nom_du_champ ).value=date1;
         return({"__xst" : __xsu});
     }
     /*
@@ -3659,6 +3734,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3666,6 +3742,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(mois === 12){
@@ -3674,7 +3752,7 @@ class __fnt1{
         }else{
             mois++;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3687,6 +3765,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3694,6 +3773,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(mois === 1){
@@ -3702,7 +3783,7 @@ class __fnt1{
         }else{
             mois--;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3715,6 +3796,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3722,6 +3804,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(annee > 1000){
@@ -3729,7 +3813,7 @@ class __fnt1{
         }else{
             annee=1000;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3742,6 +3826,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3749,6 +3834,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(annee < 9999){
@@ -3756,7 +3843,7 @@ class __fnt1{
         }else{
             annee=9999;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3769,15 +3856,18 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         let tt=new Date();
         annee=tt.getFullYear();
         mois=tt.getMonth() + 1;
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3790,6 +3880,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3797,10 +3888,12 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         annee=annee - annee% 50;
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3813,6 +3906,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3820,6 +3914,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(annee >= 1050){
@@ -3827,7 +3923,7 @@ class __fnt1{
         }else{
             annee=1000;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3840,6 +3936,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3847,6 +3944,8 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(annee < 9950){
@@ -3854,7 +3953,7 @@ class __fnt1{
         }else{
             annee=9950;
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , true , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
@@ -3867,6 +3966,7 @@ class __fnt1{
         let mois='';
         let annee='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -3874,19 +3974,21 @@ class __fnt1{
                 mois=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][2] === 'f' && 'annee' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 annee=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][2] === 'f' && 'revt_date1' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
+                revt_date1=mat[i + 1][1];
             }
         }
         if(!(annee >= 1000 && annee <= 9999)){
             let dt=new Date();
             annee=dt.getFullYear();
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee , mois , false , revt_date1 ) );
         return({"__xst" : __xsu});
     }
     /*
       =============================================================================================================
     */
-    html_de_date1( format_calendrier , nom_du_champ , annee_a_afficher , mois_a_afficher , afficher_siecle=false ){
+    html_de_date1( format_calendrier , nom_du_champ , annee_a_afficher , mois_a_afficher , afficher_siecle=false , revt_date1='' ){
         let o1='';
         let maintenant=new Date();
         let ref_champ_date=document.getElementById( nom_du_champ );
@@ -3895,6 +3997,7 @@ class __fnt1{
         if(ref_champ_date.value !== ''){
             annee_courante=parseInt( ref_champ_date.value.substr( 0 , 4 ) , 10 );
         }
+        let lien_revt1='revt_date1(\'' + revt_date1.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '\')';
         o1+='<table id="vv_calendrier">';
         if(afficher_siecle === true){
             o1+='<tr id="vv_premiere_ligne" style="box-shadow:none;">';
@@ -3906,7 +4009,7 @@ class __fnt1{
             let derniere_annee=annee_de_debut + 49;
             /*  */
             o1+='<td id="vv_demi_siecle_precedente">';
-            o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(demi_siecle_precedent(nom_du_champ(' + nom_du_champ + '),annee(' + annee_de_debut + '),mois(' + mois_a_afficher + '))))">&lt;</button>';
+            o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(demi_siecle_precedent(nom_du_champ(' + nom_du_champ + '),annee(' + annee_de_debut + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&lt;</button>';
             o1+='</td>';
             /*  */
             o1+='<td colspan="3">';
@@ -3914,7 +4017,7 @@ class __fnt1{
             o1+='</td>';
             /*  */
             o1+='<td id="vv_demi_siecle_precedente">';
-            o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(demi_siecle_suivant(nom_du_champ(' + nom_du_champ + '),annee(' + annee_de_debut + '),mois(' + mois_a_afficher + '))))">&gt;</button>';
+            o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(demi_siecle_suivant(nom_du_champ(' + nom_du_champ + '),annee(' + annee_de_debut + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&gt;</button>';
             o1+='</td>';
             /*  */
             o1+='</tr>';
@@ -3932,7 +4035,7 @@ class __fnt1{
                     complement_class=' yy__1';
                 }
                 o1+='<td ' + sty1 + ' data-i="' + i + '-' + (i% (nb_annees_par_ligne - 1)) + '-' + ((i - 1)% nb_annees_par_ligne) + '-' + '">';
-                o1+='<button class="yy_b1 rev_b_ctxt ' + complement_class + '" rev_clic1="m1(n1(__fnt1),f1(choisir_annee(nom_du_champ(' + nom_du_champ + '),annee(' + annee_courante + '),mois(' + mois_a_afficher + '))))">' + annee_courante + '</button>';
+                o1+='<button class="yy_b1 rev_b_ctxt ' + complement_class + '" rev_clic1="m1(n1(__fnt1),f1(choisir_annee(nom_du_champ(' + nom_du_champ + '),annee(' + annee_courante + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">' + annee_courante + '</button>';
                 o1+='</td>';
                 if(i >= nb_annees_par_ligne - 1 && (i - (nb_annees_par_ligne - 1))% nb_annees_par_ligne == 0){
                     o1+='</tr>';
@@ -3951,24 +4054,24 @@ class __fnt1{
           
         */
         o1+='<td id="vv_annee_precedente">';
-        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(annee_precedente(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '))))">&lt;</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(annee_precedente(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&lt;</button>';
         o1+='</td>';
         o1+='<td id="vv_annee_courante" colspan="2">';
-        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(afficher_siecle(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '))))">' + annee_a_afficher + '</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(afficher_siecle(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">' + annee_a_afficher + '</button>';
         o1+='</td>';
         o1+='<td id="vv_annee_suivante">';
-        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(annee_suivante(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '))))">&gt;</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(annee_suivante(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&gt;</button>';
         o1+='</td>';
         o1+='<td>&nbsp;</td>';
         o1+='<td>';
-        o1+='<button class="yy_b1 rev_b_ctxt yy__4" rev_clic1="m1(n1(__fnt1),f1(annuler_le_champ_date1(nom_du_champ(' + nom_du_champ + '))))">Ø</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt yy__4" rev_clic1="m1(n1(__fnt1),f1(annuler_le_champ_date1(nom_du_champ(' + nom_du_champ + '),' + lien_revt1 + ')))">Ø</button>';
         o1+='';
         o1+='</td>';
         o1+='<td>';
-        o1+='<button class="yy_b1 rev_b_ctxt yy__1" rev_clic1="m1(n1(__fnt1),f1(selectionner_le_jour_courant(nom_du_champ(' + nom_du_champ + '))))" title="jour courant">JC</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt yy__1" rev_clic1="m1(n1(__fnt1),f1(selectionner_le_jour_courant(nom_du_champ(' + nom_du_champ + '),' + lien_revt1 + ')))" title="jour courant">JC</button>';
         o1+='</td>';
         o1+='<td>';
-        o1+='<button class="yy_b1 rev_b_ctxt yy__4" rev_clic1="m1(n1(__fnt1),f1(affiche_mois_courant(nom_du_champ(' + nom_du_champ + '))))" title="mois courant">MC</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt yy__4" rev_clic1="m1(n1(__fnt1),f1(affiche_mois_courant(nom_du_champ(' + nom_du_champ + '),' + lien_revt1 + ')))" title="mois courant">MC</button>';
         o1+='</td>';
         /*
           
@@ -3989,14 +4092,14 @@ class __fnt1{
         */
         o1+='<td>&nbsp;</td>';
         o1+='<td id="vv_mois_precedent">';
-        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(mois_precedent(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '))))">&lt;</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(mois_precedent(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&lt;</button>';
         o1+='';
         o1+='</td>';
         o1+='<td id="vv_mois_courant" colspan="4">';
         o1+=annee_a_afficher + ' ' + (mois_a_afficher < 10 ? ( '0' + mois_a_afficher ) : ( mois_a_afficher ));
         o1+='</td>';
         o1+='<td id="vv_mois_suivant">';
-        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(mois_suivant(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '))))">&gt;</button>';
+        o1+='<button class="yy_b1 rev_b_ctxt" rev_clic1="m1(n1(__fnt1),f1(mois_suivant(nom_du_champ(' + nom_du_champ + '),annee(' + annee_a_afficher + '),mois(' + mois_a_afficher + '),' + lien_revt1 + ')))">&gt;</button>';
         o1+='';
         o1+='</td>';
         o1+='<td>&nbsp;</td>';
@@ -4119,7 +4222,7 @@ class __fnt1{
                 if(aujourd_hui_jour_courant === i && aujourd_hui_mois === mois_a_afficher && aujourd_hui_annee === annee_a_afficher){
                     complement_class=' yy__1 ';
                 }
-                o1+='<button class="yy_b1 rev_b_ctxt ' + complement_class + ' " rev_clic1="m1(n1(__fnt1),f1(selectionner_la_date1(nom_du_champ(' + nom_du_champ + '),jour(' + i + '),mois(' + mois_a_afficher + '),annee(' + annee_a_afficher + '))))">' + i + '</button>';
+                o1+='<button class="yy_b1 rev_b_ctxt ' + complement_class + ' " rev_clic1="m1(n1(__fnt1),f1(selectionner_la_date1(nom_du_champ(' + nom_du_champ + '),jour(' + i + '),mois(' + mois_a_afficher + '),annee(' + annee_a_afficher + '),' + lien_revt1 + ')))">' + i + '</button>';
             }
             o1+='</td>';
             if(jour_du_premier_jour% 7 == 0){
@@ -4159,6 +4262,7 @@ class __fnt1{
         let l01=mat.length;
         let nom_du_champ='';
         let format_calendrier=0;
+        let revt_date1='';
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][2] === 'f' && 'nom_du_champ' === mat[i][1] && mat[i][8] === 1 && mat[i + 1][2] === 'c'){
                 nom_du_champ=mat[i + 1][1];
@@ -4166,6 +4270,12 @@ class __fnt1{
                 format_calendrier=parseInt( mat[i + 1][1] , 10 );
             }
         }
+        let obj1=this.__ig1.__rev1.m2t( mat , 0 , false );
+        /* let obj1=this.__ig1.__rev1.matrice_vers_source_rev1( mat , 0 , false , 1 ); */
+        if(obj1.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+        }
+        revt_date1=obj1.__xva;
         if(nom_du_champ === ''){
             return({"__xst" : __xer ,"__xme" : 'paramètre "nom_du_champ" non trouvé !'});
         }
@@ -4206,7 +4316,7 @@ class __fnt1{
                 mois_a_afficher=parseInt( ref_champ_date.value.substr( 5 , 2 ) , 10 );
             }
         }
-        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee_a_afficher , mois_a_afficher ) );
+        this.affiche_calendrier( this.html_de_date1( format_calendrier , nom_du_champ , annee_a_afficher , mois_a_afficher , false , revt_date1 ) );
         vv_sous_fenetre1.showModal();
         return({"__xst" : __xsu});
     }

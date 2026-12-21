@@ -101,6 +101,10 @@ class parametres1{
                     }
                 }
             }
+            let __div=tt1224.__xva[i].T0_chp_cle_grandeur;
+            if(tt1224.__xva[i].T0_chc_couleur_texte_grandeur && tt1224.__xva[i].T0_chc_couleur_fond_grandeur){
+                __div='<div style="display:inline-block;color:' + tt1224.__xva[i].T0_chc_couleur_texte_grandeur + ';background-color:' + tt1224.__xva[i].T0_chc_couleur_fond_grandeur + ';">' + tt1224.__xva[i].T0_chp_cle_grandeur + '</div>';
+            }
             __liste_des_grandeurs[tt1224.__xva[i].T0_chi_id_grandeur]={
                 "__cle" : tt1224.__xva[i].T0_chp_cle_grandeur ,
                 "__rev" : tt1224.__xva[i].T0_cht_rev_grandeur ,
@@ -108,7 +112,8 @@ class parametres1{
                 "__couleur_texte" : tt1224.__xva[i].T0_chc_couleur_texte_grandeur ,
                 "__couleur_fond" : tt1224.__xva[i].T0_chc_couleur_fond_grandeur ,
                 "__liste_des_parametres" : [] ,
-                "__parametre" : chx_parametre_grandeur
+                "__parametre" : chx_parametre_grandeur ,
+                "__div" : __div
             };
             if(tt1224.__xva[i].T0_cht_rev_grandeur !== '0'){
                 let objt=this.__ig1.__rev1.t2m( tt1224.__xva[i].T0_cht_rev_grandeur );

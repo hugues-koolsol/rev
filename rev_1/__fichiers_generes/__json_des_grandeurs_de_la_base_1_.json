@@ -6,7 +6,8 @@
     "__couleur_texte": "yellow",
     "__couleur_fond": "red",
     "__liste_des_parametres": [],
-    "__parametre": 10000
+    "__parametre": 10000,
+    "__div": "<div style=\"display:inline-block;color:yellow;background-color:red;\">ne pas supprimer!</div>"
   },
   "20001": {
     "__cle": "en file d'attente",
@@ -15,7 +16,8 @@
     "__couleur_texte": null,
     "__couleur_fond": null,
     "__liste_des_parametres": [],
-    "__parametre": 10001
+    "__parametre": 10001,
+    "__div": "en file d'attente"
   },
   "20002": {
     "__cle": "terminé OK",
@@ -24,7 +26,8 @@
     "__couleur_texte": "black",
     "__couleur_fond": "lime",
     "__liste_des_parametres": [],
-    "__parametre": 10001
+    "__parametre": 10001,
+    "__div": "<div style=\"display:inline-block;color:black;background-color:lime;\">terminé OK</div>"
   },
   "20003": {
     "__cle": "terminé KO",
@@ -33,7 +36,8 @@
     "__couleur_texte": "yellow",
     "__couleur_fond": "red",
     "__liste_des_parametres": [],
-    "__parametre": 10001
+    "__parametre": 10001,
+    "__div": "<div style=\"display:inline-block;color:yellow;background-color:red;\">terminé KO</div>"
   },
   "20004": {
     "__cle": "en cours",
@@ -42,7 +46,8 @@
     "__couleur_texte": "white",
     "__couleur_fond": "blue",
     "__liste_des_parametres": [],
-    "__parametre": 10001
+    "__parametre": 10001,
+    "__div": "<div style=\"display:inline-block;color:white;background-color:blue;\">en cours</div>"
   },
   "20005": {
     "__cle": "ok mais avertissement",
@@ -51,6 +56,7 @@
     "__couleur_texte": "white",
     "__couleur_fond": "blueviolet",
     "__liste_des_parametres": [],
-    "__parametre": 10001
+    "__parametre": 10001,
+    "__div": "<div style=\"display:inline-block;color:white;background-color:blueviolet;\">ok mais avertissement</div>"
   }
 }

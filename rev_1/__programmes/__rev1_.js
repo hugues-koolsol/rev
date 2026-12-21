@@ -57,8 +57,8 @@ class __rev1{
       Des fonctions raccourcies __m__rev1.rev_tm ( texte au format rev vers matrice sans constante dans la racine ) 
       =============================================================================================================
     */
-    m2t( matrice_rev , parentId=1 ){
-        return(this.matrice_vers_source_rev1( matrice_rev , parentId , true , parentId + 1 ));
+    m2t( matrice_rev , parentId=1 , avec_les_retours_de_ligne=true ){
+        return(this.matrice_vers_source_rev1( matrice_rev , parentId , avec_les_retours_de_ligne , parentId + 1 ));
     }
     /*
       =============================================================================================================
