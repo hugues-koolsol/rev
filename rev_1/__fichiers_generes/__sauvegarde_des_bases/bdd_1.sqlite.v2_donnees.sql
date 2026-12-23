@@ -15,7 +15,7 @@ C''est le projet qui permet d''initialiser un nouveau projet','0','2000-01-01 00
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_taches offset 0 (607) */
+/*================================================================================ DEBUT BLOC TABLE tbl_taches offset 0 (608) */
 INSERT INTO tbl_taches (  chi_id_tache ,  chx_utilisateur_tache ,  chp_texte_tache ,  che_priorite_tache ,  chd__dtc_tache ,  chd__dtm_tache ,  che__nur_tache ) VALUES
 ('1','1','capturer les erreurs php','99','2000-01-01 00:00:00','2000-01-01 00:00:00.000','0'),
 ('2','1','traiter le cookie initial quand il est incomplet','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
@@ -110,7 +110,7 @@ et mettre un message d''erreur en pile','99','2000-01-01 00:00:00','2000-01-01 0
 ('76','1','bib php dans un autre répertoire','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('77','1','autocapitalize="off" sur les champs input','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('79','1','remettre le bouton paramètres quand on se déconnecte','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
-('80','1','table des bugs','13','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
+('80','1','table des bugs','9','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('81','1','faire une sauvegarde d''un fichier supprimé','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('82','1','supprimer une projet','99','2000-01-01 00:00:00','2000-01-01 00:00:00','0'),
 ('83','1','ajouter les champs 
@@ -219,7 +219,7 @@ gerer_champ_numero_de_revision( champ( `chi__nur_tache` ))
 
 champ_date_modification(`chd__dtm_tache`)
 flag champ_date_modification','99','2000-01-01 00:00:00.000','2025-06-13 17:04:41.468','4'),
-('147','1','date_default_timezone_set en fonction de l''utilisateur','14','2000-01-01 00:00:00.000','2025-07-29 17:40:19.125','1'),
+('147','1','date_default_timezone_set en fonction de l''utilisateur','10','2000-01-01 00:00:00.000','2025-07-29 17:40:19.125','1'),
 ('148','1','dans projet 2, enregistrer les matrices rev
 
 bases
@@ -259,7 +259,7 @@ select * from tbl_sources where chp_nom_source like ''%\_%'' ESCAPE ''\'';','99'
 ('168','1','faire un 
 comme1(%xxx)
 comme2(xxx%)
-comme3(xxx)','15','2025-06-26 11:34:12.549','2025-06-26 11:55:00.122','1'),
+comme3(xxx)','11','2025-06-26 11:34:12.549','2025-06-26 11:55:00.122','1'),
 ('170','1','initialiser ecran standard d''une table','99','2025-06-26 15:40:44.916','2026-02-21 11:43:00.445','0'),
 ('171','1','gérer les menus','99','2025-06-26 17:24:34.522','2025-07-10 16:37:39.788','1'),
 ('172','1','gérer les utilisateurs et les groupes et les métiers','99','2025-06-27 10:13:04.627','2025-06-27 10:25:45.031','1'),
@@ -426,7 +426,7 @@ che_est_tsc_genre
 che_est_tsm_genre','99','2025-09-01 12:50:05.454','2025-09-03 15:51:07.883','0'),
 ('246','1','ajouter un meta libelle lien','99','2025-09-04 10:47:55.252','2025-09-04 17:25:45.403','0'),
 ('247','1','ajouter les tests sur les editions/créations de champs','99','2025-09-04 17:26:41.178','2025-11-07 10:58:08.476','0'),
-('248','1','quand on affecte un numero de genre <100, on le copie dans les autres environnements','16','2025-09-05 08:53:48.856','2025-09-06 10:10:02.768','0'),
+('248','1','quand on affecte un numero de genre <100, on le copie dans les autres environnements','12','2025-09-05 08:53:48.856','2025-09-06 10:10:02.768','0'),
 ('249','1','écran création genre
 
 insérer(
@@ -470,10 +470,10 @@ $a= ''-9223372036854775807'' < ''-9223372036854775808'';
 
 9 223 372 036 854 775 807
   999 999 999 999 999 999
-1 000 000 000 000 000 000','17','2025-09-05 16:44:43.607','2026-01-30 13:48:07.929','0'),
+1 000 000 000 000 000 000','13','2025-09-05 16:44:43.607','2026-01-30 13:48:07.929','0'),
 ('257','1','traiter le integer(2) pour priorité','99','2025-09-06 16:13:30.347','2025-09-09 10:22:31.674','0'),
 ('258','1','est_utilisateur => est_session','99','2025-09-06 17:41:27.816','2025-09-08 07:47:32.581','0'),
-('259','1','ajouter positif dans les genres INTEGER','18','2025-09-08 12:46:55.496','2025-09-08 12:46:55.496','0'),
+('259','1','ajouter positif dans les genres INTEGER','14','2025-09-08 12:46:55.496','2025-09-08 12:46:55.496','0'),
 ('260','1','gérer "mes tâches" avec valeur de session','99','2025-09-09 13:24:16.968','2025-11-05 07:55:51.279','0'),
 ('261','1','générer les requêtes souches','80','2025-09-09 16:03:18.381','2025-12-21 10:24:24.144','0'),
 ('263','1','remplacer __js_des_sql par __liste_des_sql','99','2025-10-01 15:43:10.781','2025-10-04 07:11:13.006','0'),
@@ -693,14 +693,14 @@ fait avec les paramètres','99','2025-11-05 08:20:12.514','2026-07-01 09:16:14.7
 1°]
 la 108 n''est utilisée nulle part, on l''efface
 modifier(
-   valeurs(affecte(champ(`chp_parametres_utilisateur`),:n_chp_parametres_utilisateur)),
+   valeurs(affecte(champ(`chp_ parametres _utilisateur`),:n_ chp_ parametres_utilisateur)),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_utilisateurs,base(b1)))
       )
    ),
    conditions(egal(champ(`chi_id_utilisateur`),:c_chi_id_utilisateur))
-)  ','99','2025-11-09 08:53:39.337','2026-02-14 18:19:44.220','0'),
+)  ','99','2025-11-09 08:53:39.337','2026-12-23 09:47:44.532','1'),
 ('317','1','mettre le nom d''utilisateur en sha1 ?
 Non, c''est complètement idiot !','99','2025-11-10 08:29:25.743','2025-12-11 12:47:18.804','0'),
 ('319','1','voir un enregistrement','99','2025-11-11 11:24:58.393','2026-03-11 17:11:00.680','0'),
@@ -727,7 +727,7 @@ NON un nom de dossier ou un nom de fichier suffira','99','2025-11-14 08:45:22.82
 ('337','1','deno','99','2025-12-21 11:50:48.949','2026-01-30 15:38:20.876','0'),
 ('338','1','traiter 
           INSERT OR IGNORE INTO \`tbl_projets\`(
-','19','2026-01-03 12:38:51.325','2026-01-22 12:50:51.814','0'),
+','15','2026-01-03 12:38:51.325','2026-01-22 12:50:51.814','0'),
 ('339','1','sauvegarder la base système du projet 3','99','2026-01-24 17:03:02.699','2026-01-30 07:23:53.863','0'),
 ('340','1','lors du tri des menus dans rev_2 c''est le fichier dans rev_1/fichiers_generes qui est mis à jour','99','2026-01-24 17:14:47.823','2026-01-28 07:33:27.828','0'),
 ('341','1','remplacer les [''xxx''] par [xxx]
@@ -1094,7 +1094,7 @@ et non pas d''un objet ( voir fichier rpps )','99','2026-03-11 09:29:58.500','20
 ('412','1','sélecteur de date','99','2026-03-14 10:08:48.066','2026-03-31 17:42:11.818','0'),
 ('413','1','reprendre ugc
 http://localhost/ugc/ugc_www/
-http://localhost/mysqlreader/app_bbb_sample/tdo_www/','11','2026-03-14 10:14:12.822','2026-04-01 16:58:20.105','1'),
+http://localhost/mysqlreader/app_bbb_sample/tdo_www/','7','2026-03-14 10:14:12.822','2026-04-01 16:58:20.105','1'),
 ('414','1','traiter le champ date aaaa_mm_jj Ø','99','2026-03-14 13:41:33.194','2026-03-17 17:37:23.386','0'),
 ('415','1','traiter le champ heure 8 hh_mm_ss','99','2026-03-14 14:22:42.444','2026-03-17 17:37:27.012','0'),
 ('416','1','voir l''utilité des requetes manuelles','99','2026-03-19 07:35:21.160','2026-03-19 08:31:26.252','0'),
@@ -1630,7 +1630,7 @@ vv_sous_fenetre1.innerHTML=','99','2026-03-31 13:59:48.543','2026-03-31 17:41:54
 
 ','99','2026-03-31 15:44:02.141','2026-05-18 16:50:55.611','0'),
 ('429','1','après avoir cliqué sur le bouton pour compiler une requête, revenir à la sélection du filtre','99','2026-03-31 17:41:45.006','2026-04-01 16:02:44.327','0'),
-('430','1','mettre la table des taches en virtuelle','12','2026-04-01 10:38:17.287','2026-04-01 10:38:17.287','0'),
+('430','1','mettre la table des taches en virtuelle','8','2026-04-01 10:38:17.287','2026-04-01 10:38:17.287','0'),
 ('431','1','non dans le code uniquement
 ajouter des valeurs préférées ( 0.25 , 0.50 , 0.75 , 1.00 )','99','2026-04-03 08:25:31.277','2026-04-22 14:27:35.731','0'),
 ('432','1','utiliser indexedDb du navigateur','80','2026-04-04 09:51:44.238','2026-05-11 11:00:06.136','0'),
@@ -1659,9 +1659,9 @@ AND sql LIKE \''%CREATE virtual%\''','99','2026-04-12 17:48:10.740','2026-05-11 
 ('437','1','téléversement de gros fichiers','99','2026-04-13 07:54:17.849','2026-04-20 08:15:39.479','0'),
 ('438','1','virer che_contient_version_source','99','2026-04-14 08:40:48.064','2026-04-20 10:42:51.871','0'),
 ('439','1','recherche / remplacer dans les sources','99','2026-04-14 08:50:50.799','2026-04-20 10:43:00.151','0'),
-('440','1','naviguer dans les répertoires des sauvegardes','20','2026-04-15 10:55:39.872','2026-04-15 10:55:39.872','0'),
+('440','1','naviguer dans les répertoires des sauvegardes','16','2026-04-15 10:55:39.872','2026-04-15 10:55:39.872','0'),
 ('441','1','externaliser le téléversement et ajouter un paramètre','99','2026-04-20 08:14:52.262','2026-04-20 10:42:47.201','0'),
-('442','1','mesurer la vitesse du réseau et adapter la taille des blocs de téléversement en fonction','21','2026-04-20 10:44:40.682','2026-04-20 10:44:40.682','0'),
+('442','1','mesurer la vitesse du réseau et adapter la taille des blocs de téléversement en fonction','17','2026-04-20 10:44:40.682','2026-04-20 10:44:40.682','0'),
 ('443','1','envoyer un message au client lors de la fin d''un batch','99','2026-04-20 12:25:27.031','2026-05-08 09:12:48.980','0'),
 ('444','1','ajouter un ordre (rang) de la table dans le svg pour la sauvegarde
 par exemple, mettre facture en avant dernier devant prestation car les prestations 
@@ -2164,7 +2164,7 @@ nom_en_session()
 che_est_session_genre
 chp_nom_en_session_genre','99','2026-06-10 16:58:33.212','2026-06-11 11:45:09.424','0'),
 ('506','1','renuméroter les requêtes','99','2026-06-11 11:44:45.610','2026-06-13 15:51:55.705','0'),
-('507','1','paramètres langue ( sans traduction ) et pays ( avec traductions )','10','2026-06-14 08:26:43.716','2026-06-22 09:23:22.427','0'),
+('507','1','paramètres langue ( sans traduction ) et pays ( avec traductions )','6','2026-06-14 08:26:43.716','2026-06-22 09:23:22.427','0'),
 ('508','1','non ajouter un SMALLTEXT
 oui virer LONGTEXT et ajouter le nb de lignes et substr d''affichage dans les meta
 longueur_du_champ(20.200),','99','2026-06-14 09:05:19.379','2026-06-20 15:23:24.323','0'),
@@ -2248,7 +2248,7 @@ Deno.serve({ port: 8080 }, (req) => {
 NON, le paramètre est en rev maintenant','99','2026-06-23 07:58:55.087','2026-06-28 15:41:48.843','0'),
 ('516','1','renuméroter une grandeur','99','2026-06-28 08:55:25.267','2026-06-28 15:40:55.609','0'),
 ('517','1','signaler si un nur est KO avant de l''utiliser','99','2026-06-30 12:40:09.098','2026-06-30 12:40:09.098','1'),
-('518','1','faire une table des log diff quand update','9','2026-06-30 12:40:51.030','2026-10-12 09:15:29.424','1'),
+('518','1','faire une table des log diff quand update','5','2026-06-30 12:40:51.030','2026-10-12 09:15:29.424','1'),
 ('519','1','gérer un champ multi pays, par exemple une liste de pays visités
 non, pas une bonne idée, passer par une table croisée','99','2026-06-30 12:43:16.890','2026-11-14 16:44:46.288','2'),
 ('520','1','ajouter une description ( commentaire ) du champ','99','2026-07-01 09:14:34.906','2026-09-28 09:11:59.423','0'),
@@ -2256,7 +2256,7 @@ non, pas une bonne idée, passer par une table croisée','99','2026-06-30 12:43:
 ('523','1','importer dans rev_1 et rev_3 les paramètres et grandeurs de rev_4','99','2026-07-03 18:25:01.258','2026-07-07 08:11:51.565','0'),
 ('524','1','exporter une requete de rev_1 vers rev_3','99','2026-07-04 16:50:25.453','2026-07-05 11:45:20.114','0'),
 ('525','1','renommer 
-chp_parametres_utilisateur
+chp_ parametres _utilisateur
 cht_parametres_acces
 
 élément
@@ -2268,7 +2268,7 @@ indice
 module
 notion
 parcelle
-référence','8','2026-07-07 08:11:33.386','2026-07-07 08:11:33.386','0'),
+référence','4','2026-07-07 08:11:33.386','2026-12-23 09:47:28.393','1'),
 ('526','1','téléversement de dessin','99','2026-07-07 14:41:09.959','2026-07-09 09:42:06.379','0'),
 ('527','1','ajouter un commentaire long par exemple pour le champ
 sequence du modele','99','2026-07-11 15:10:23.485','2026-07-11 16:01:51.741','0'),
@@ -2289,11 +2289,11 @@ sequence du modele','99','2026-07-11 15:10:23.485','2026-07-11 16:01:51.741','0'
 ('534','1','vérouiller ma maj automatique d''un source','99','2026-07-21 10:50:00.079','2026-07-21 14:25:53.981','0'),
 ('535','1','champ filtre pour 0/1','99','2026-07-21 11:24:52.027','2026-07-22 10:37:01.306','0'),
 ('536','1','variable à initialiser dans constructor
-exemple dans genres1, tri_arbre','7','2026-07-22 10:37:58.894','2026-07-22 10:37:58.894','0'),
+exemple dans genres1, tri_arbre','99','2026-07-22 10:37:58.894','2026-12-22 09:14:59.551','0'),
 ('537','1','format_colonne(''text-align: center; max-width: 279px;overflow-wrap: break-word;'')
 cls','99','2026-07-26 16:04:18.482','2026-08-08 08:41:58.123','0'),
 ('538','1','this.__ig1.__fnt1.valeur_interface1(''date_maintenant'')
-cht_fonction_init','6','2026-07-26 18:50:24.209','2026-07-26 18:50:24.209','0'),
+cht_fonction_init','3','2026-07-26 18:50:24.209','2026-07-26 18:50:24.209','0'),
 ('539','1','premier champ lien des jointures_gauches appartient à la table','99','2026-07-27 14:27:54.051','2026-07-27 14:41:11.388','0'),
 ('540','1','tous les champs id ont des noms différents','99','2026-07-27 14:28:23.243','2026-08-02 11:04:34.426','0'),
 ('541','1','ajouter la méthode liste_des_boutons_action1
@@ -2374,7 +2374,7 @@ NON, ça complique inutilement la programmation, plutôt passer par une table cr
 fait dans 4, à reporter dans 1','99','2026-08-09 11:28:20.956','2026-08-11 15:32:35.208','3'),
 ('566','1','bug sur liste_des_cles modeles1_s.js','99','2026-08-09 12:44:45.761','2026-08-09 15:06:08.173','1'),
 ('567','1','déplacer le bouton supprimer','99','2026-08-09 15:06:32.024','2026-08-12 16:39:17.896','0'),
-('568','1','redimentionner une image dans le navigateur','5','2026-08-09 15:22:33.955','2026-08-09 15:22:33.955','3'),
+('568','1','redimentionner une image dans le navigateur','2','2026-08-09 15:22:33.955','2026-08-09 15:22:33.955','3'),
 ('569','1','surligner le menu courant
 pas urgent','80','2026-08-10 14:46:00.005','2026-08-10 14:46:00.005','1'),
 ('570','1','pour les paramètres et les grandeurs, mettre les id à 10000 et 20000','99','2026-08-11 09:35:59.539','2026-08-11 15:32:18.983','1'),
@@ -2388,7 +2388,7 @@ che_usage_source
 en 
 che_est_fragment_source en 0/1','99','2026-08-12 07:42:08.000','2026-08-12 15:57:18.557','1'),
 ('576','1','quand on est sur le projet 1, poufoir faire une requete sur les bases système 2,3,4','99','2026-08-12 09:40:40.099','2026-08-12 15:36:16.771','0'),
-('577','1','vérifier la validité d''une image et faire une mini image','4','2026-08-13 07:48:45.746','2026-08-13 07:48:45.746','1'),
+('577','1','vérifier la validité d''une image et faire une mini image','1','2026-08-13 07:48:45.746','2026-08-13 07:48:45.746','1'),
 ('579','1','remplacer les T0. par des T0_','99','2026-08-13 08:42:01.592','2026-09-28 09:09:56.821','3'),
 ('580','1','déplacer le bouton déconnexion dans la page connexion','99','2026-08-13 10:17:02.512','2026-08-13 10:17:02.512','1'),
 ('582','1','cohérence tbl_sources est_fragment => dossier null','99','2026-08-15 09:03:18.778','2026-11-14 16:38:31.846','0'),
@@ -2400,7 +2400,7 @@ che_est_fragment_source en 0/1','99','2026-08-12 07:42:08.000','2026-08-12 15:57
 par. => tup.','99','2026-08-16 10:11:50.689','2026-08-16 10:59:04.762','3'),
 ('588','1','Faire systématiquement un programme sous liste.','99','2026-08-17 09:47:05.753','2026-08-20 08:17:57.886','2'),
 ('589','1','quand on modifie la formule des champs combinaison, il faut garder le commentaire','99','2026-08-17 10:11:37.744','2026-08-17 12:30:44.402','1'),
-('590','1','pouvoir créer une tâche à partir d''un bouton de l''interface','3','2026-08-17 10:13:46.556','2026-11-21 16:33:03.233','4'),
+('590','1','pouvoir créer une tâche à partir d''un bouton de l''interface','80','2026-08-17 10:13:46.556','2026-12-23 09:19:33.489','5'),
 ('591','1','retirer le paramètre
 this.donnees_retournees
 de l''appel 
@@ -2687,7 +2687,7 @@ END;
 projet 1, autorisations1_c qui fait référence à sources2
 donc projet 4 doit contenir un autorisation3_c à la place d''un autorisations1_c
 
-','2','2026-11-22 17:05:59.435','2026-11-23 08:09:09.686','13'),
+','99','2026-11-22 17:05:59.435','2026-12-18 11:15:19.531','13'),
 ('643','1','ajouter des sons
 
   <br>
@@ -2780,7 +2780,8 @@ function beep() {
 
 </script>
 ','80','2026-11-25 12:02:35.848','2026-11-25 12:02:35.848','0'),
-('644','1','bug sur cohérence fonctions_coherence_sql1','99','2026-12-05 11:07:54.149','2026-12-06 17:17:27.805','0');
+('644','1','bug sur cohérence fonctions_coherence_sql1','99','2026-12-05 11:07:54.149','2026-12-06 17:17:27.805','0'),
+('645','1','mettre l''état du travail en grandeur','99','2026-12-18 11:16:16.076','2026-12-19 09:42:27.949','0');
 /*================================================================================ FIN BLOC TABLE tbl_taches offset 0 */
 
 
@@ -7102,13 +7103,14 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
          )
       ),
       #(
-        =========================================================================================================
+        =========================== extrait =========================================================================
       ),
       méthode(
          definition(nom(integrer_csv0),argument(mat),argument(d)),
          contenu(
             declare_variable(chi_id_dossier,0),
             declare_variable(chi_id_source,0),
+            declare_variable(avec_ignorer,0),
             declare_variable(l01,mat.length),
             boucle(
                initialisation(declare_variable(i,plus(d,1))),
@@ -7171,6 +7173,41 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         alors(
                            affecte(
                               chi_id_source,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
+                     ),
+                     sinonsi(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''avec_ignorer''),
+                              egal(mat[i][8],1),
+                              egal(mat[i][2],''f''),
+                              egal(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              avec_ignorer,
                               appelf(
                                  nomf(parseInt),
                                  p(
@@ -7254,6 +7291,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                        affectop(''+='',cmd,concat('' la_table(\'''',la_table,''\'')'')),
                                        affectop(''+='',cmd,concat('' vv_nb_enreg('',vv_nb_enreg,'')'')),
                                        affectop(''+='',cmd,concat('' vv_sauter_enreg('',vv_sauter_enreg,'')'')),
+                                       affectop(''+='',cmd,concat('' avec_ignorer('',avec_ignorer,'')'')),
                                        affectop(''+='',cmd,''))))''),
                                        appelf(
                                           element(this.__ig1),
@@ -7586,7 +7624,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
          )
       ),
       #(
-        =========================================================================================================
+        =========================== extrait =========================================================================
       ),
       méthode(
          definition(nom(selectionner_une_table_pour_csv_sans_entete1),argument(mat),argument(d)),
@@ -7816,7 +7854,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                appelf(
                   element(document),
                   nomf(getElementById),
-                  p(''bouton_importer''),
+                  p(''bouton_importer1''),
                   prop(style),
                   prop(display)
                ),
@@ -7880,7 +7918,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         appelf(
                            element(document),
                            nomf(getElementById),
-                           p(''bouton_importer''),
+                           p(''bouton_importer1''),
                            prop(style),
                            prop(display)
                         ),
@@ -8098,7 +8136,17 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                appelf(
                   element(document),
                   nomf(getElementById),
-                  p(''bouton_importer''),
+                  p(''bouton_importer1''),
+                  prop(style),
+                  prop(display)
+               ),
+               ''none''
+            ),
+            affecte(
+               appelf(
+                  element(document),
+                  nomf(getElementById),
+                  p(''bouton_importer2''),
                   prop(style),
                   prop(display)
                ),
@@ -8162,7 +8210,17 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         appelf(
                            element(document),
                            nomf(getElementById),
-                           p(''bouton_importer''),
+                           p(''bouton_importer1''),
+                           prop(style),
+                           prop(display)
+                        ),
+                        ''inline-block''
+                     ),
+                     affecte(
+                        appelf(
+                           element(document),
+                           nomf(getElementById),
+                           p(''bouton_importer2''),
                            prop(style),
                            prop(display)
                         ),
@@ -8324,7 +8382,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                appelf(
                   element(document),
                   nomf(getElementById),
-                  p(''bouton_importer''),
+                  p(''bouton_importer1''),
                   prop(style),
                   prop(display)
                ),
@@ -8746,7 +8804,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                ''+='',
                o1,
                concat(
-                  ''<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('',
+                  ''<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('',
                   this.moi,
                   ''),f1(integrer_csv_sans_entete1(chi_id_source('',
                   chi_id_source,
@@ -9124,13 +9182,26 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                ''+='',
                o1,
                concat(
-                  ''<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('',
+                  ''<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('',
                   this.moi,
                   ''),f1(integrer_csv0(chi_id_source('',
                   chi_id_source,
                   ''),chi_id_dossier('',
                   chi_id_dossier,
                   ''))))" >intégrer ce csv</button>''
+               )
+            ),
+            affectop(
+               ''+='',
+               o1,
+               concat(
+                  ''<button id="bouton_importer2" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('',
+                  this.moi,
+                  ''),f1(integrer_csv0(chi_id_source('',
+                  chi_id_source,
+                  ''),chi_id_dossier('',
+                  chi_id_dossier,
+                  ''),avec_ignorer(1))))" >intégrer ce csv ignorer</button>''
                )
             ),
             affectop(''+='',o1,concat(''<button id="bouton_vider" class="yy_b1 yy__0" style="display:none;" rev_clic1="m1(n1('',this.moi,''),f1(vider_la_table()))" >vider la table</button>'')),
@@ -10224,17 +10295,20 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         return({"__xst" : __xer ,"__xme" : ''chi_id_dossier='' + chi_id_dossier + '' , chi_id_source='' + chi_id_source + ''''});
     }
     /*
-      =============================================================================================================
+      =========================== extrait =========================================================================
     */
     integrer_csv0( mat , d ){
         let chi_id_dossier=0;
         let chi_id_source=0;
+        let avec_ignorer=0;
         let l01=mat.length;
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][1] === ''chi_id_dossier'' && mat[i][8] == 1 && mat[i][2] == ''f'' && mat[i + 1][2] == ''c''){
                 chi_id_dossier=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === ''chi_id_source'' && mat[i][8] == 1 && mat[i][2] == ''f'' && mat[i + 1][2] == ''c''){
                 chi_id_source=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][1] === ''avec_ignorer'' && mat[i][8] == 1 && mat[i][2] == ''f'' && mat[i + 1][2] == ''c''){
+                avec_ignorer=parseInt( mat[i + 1][1] , 10 );
             }
         }
         if(chi_id_dossier > 0 && chi_id_source > 0){
@@ -10256,6 +10330,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     cmd+='' la_table(\'''' + la_table + ''\'')'';
                     cmd+='' vv_nb_enreg('' + vv_nb_enreg + '')'';
                     cmd+='' vv_sauter_enreg('' + vv_sauter_enreg + '')'';
+                    cmd+='' avec_ignorer('' + avec_ignorer + '')'';
                     cmd+=''))))'';
                     this.__ig1.envoyer_un_colis_au_worker( {"__xac" : cmd ,"__xva" : {"les_champs" : les_champs}} );
                     return({"__xst" : __xsu});
@@ -10402,7 +10477,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         return({"__xst" : __xsu});
     }
     /*
-      =============================================================================================================
+      =========================== extrait =========================================================================
     */
     selectionner_une_table_pour_csv_sans_entete1( mat , d ){
         let zone_select='''';
@@ -10463,14 +10538,14 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         }
         document.getElementById( ''vv_correspondance2'' ).innerHTML=tab1;
         /* document.getElementById( ''champs_csv'' ).innerHTML=o2; */
-        document.getElementById( ''bouton_importer'' ).style.display=''none'';
+        document.getElementById( ''bouton_importer1'' ).style.display=''none'';
         document.getElementById( ''bouton_vider'' ).style.display=''none'';
         document.getElementById( ''vv_nb_enreg'' ).style.display=''none'';
         document.getElementById( ''vv_sauter_enreg'' ).style.display=''none'';
         document.getElementById( ''vv_libelle_nb_enregs'' ).style.display=''none'';
         document.getElementById( ''vv_libelle_sauter_enregs'' ).style.display=''none'';
         if(o1 !== '''' && o2 !== ''''){
-            document.getElementById( ''bouton_importer'' ).style.display=''inline-block'';
+            document.getElementById( ''bouton_importer1'' ).style.display=''inline-block'';
             document.getElementById( ''bouton_vider'' ).style.display=''inline-block'';
             document.getElementById( ''vv_nb_enreg'' ).style.display=''inline-block'';
             document.getElementById( ''vv_sauter_enreg'' ).style.display=''inline-block'';
@@ -10510,14 +10585,16 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             }
         }
         document.getElementById( ''champs_csv'' ).innerHTML=o2;
-        document.getElementById( ''bouton_importer'' ).style.display=''none'';
+        document.getElementById( ''bouton_importer1'' ).style.display=''none'';
+        document.getElementById( ''bouton_importer2'' ).style.display=''none'';
         document.getElementById( ''bouton_vider'' ).style.display=''none'';
         document.getElementById( ''vv_nb_enreg'' ).style.display=''none'';
         document.getElementById( ''vv_sauter_enreg'' ).style.display=''none'';
         document.getElementById( ''vv_libelle_nb_enregs'' ).style.display=''none'';
         document.getElementById( ''vv_libelle_sauter_enregs'' ).style.display=''none'';
         if(o1 !== '''' && o2 !== ''''){
-            document.getElementById( ''bouton_importer'' ).style.display=''inline-block'';
+            document.getElementById( ''bouton_importer1'' ).style.display=''inline-block'';
+            document.getElementById( ''bouton_importer2'' ).style.display=''inline-block'';
             document.getElementById( ''bouton_vider'' ).style.display=''inline-block'';
             document.getElementById( ''vv_nb_enreg'' ).style.display=''inline-block'';
             document.getElementById( ''vv_sauter_enreg'' ).style.display=''inline-block'';
@@ -10547,7 +10624,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                 }
             }
         }
-        document.getElementById( ''bouton_importer'' ).style.display=''none'';
+        document.getElementById( ''bouton_importer1'' ).style.display=''none'';
         document.getElementById( ''bouton_vider'' ).style.display=''none'';
         document.getElementById( ''vv_nb_enreg'' ).style.display=''none'';
         document.getElementById( ''vv_sauter_enreg'' ).style.display=''none'';
@@ -10655,7 +10732,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         o1+=''</span>'';
         o1+=''<input type="text" value="0" id="vv_sauter_enreg" maxlength="32" size="5" style="display:none;"/>'';
         o1+=''<br />'';
-        o1+=''<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(integrer_csv_sans_entete1(chi_id_source('' + chi_id_source + ''),chi_id_dossier('' + chi_id_dossier + ''))))" >intégrer ce csv</button>'';
+        o1+=''<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(integrer_csv_sans_entete1(chi_id_source('' + chi_id_source + ''),chi_id_dossier('' + chi_id_dossier + ''))))" >intégrer ce csv</button>'';
         o1+=''<button id="bouton_vider" class="yy_b1 yy__0" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(vider_la_table()))" >vider la table</button>'';
         o1+=''</td>'';
         o1+=''</tr>'';
@@ -10761,7 +10838,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         o1+=''</span>'';
         o1+=''<input type="text" value="0" id="vv_sauter_enreg" maxlength="32" size="5" style="display:none;"/>'';
         o1+=''<br />'';
-        o1+=''<button id="bouton_importer" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(integrer_csv0(chi_id_source('' + chi_id_source + ''),chi_id_dossier('' + chi_id_dossier + ''))))" >intégrer ce csv</button>'';
+        o1+=''<button id="bouton_importer1" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(integrer_csv0(chi_id_source('' + chi_id_source + ''),chi_id_dossier('' + chi_id_dossier + ''))))" >intégrer ce csv</button>'';
+        o1+=''<button id="bouton_importer2" class="yy_b1 yy__2" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(integrer_csv0(chi_id_source('' + chi_id_source + ''),chi_id_dossier('' + chi_id_dossier + ''),avec_ignorer(1))))" >intégrer ce csv ignorer</button>'';
         o1+=''<button id="bouton_vider" class="yy_b1 yy__0" style="display:none;" rev_clic1="m1(n1('' + this.moi + ''),f1(vider_la_table()))" >vider la table</button>'';
         o1+=''</td>'';
         o1+=''</tr>'';
@@ -11579,7 +11657,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             argument(les_champs),
             argument(__db1),
             argument(nombre_d_entrees),
-            argument(nombre_max_d_entrees)
+            argument(nombre_max_d_entrees),
+            argument(avec_ignorer)
          ),
          contenu(
             #( this.__ig1.ma_trace1(''tableau_des_enregistrements='',tableau_des_enregistrements, la_table , les_champs); ),
@@ -11592,51 +11671,72 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                      condition(inf(i,tableau_des_enregistrements.length)),
                      increment(i++),
                      faire(
-                        affectop(''+='',les_inserts,''\n(''),
-                        declare_variable(l_insert,''''),
-                        boucle(
-                           initialisation(declare_variable(j,0)),
-                           condition(inf(j,tableau_des_enregistrements[i].length)),
-                           increment(j++),
-                           faire(
-                              choix(
-                                 si(
-                                    condition(
-                                       egalstricte(tableau(nomt(tableau_des_enregistrements[i]),p(j)),null)
-                                    ),
-                                    alors(affectop(''+='',l_insert,'' NULL ,''))
-                                 ),
-                                 sinon(
-                                    alors(
-                                       affectop(
-                                          ''+='',
-                                          l_insert,
-                                          concat(
-                                             '' \'''',
-                                             appelf(
-                                                element(tableau(nomt(tableau_des_enregistrements[i]),p(j))),
-                                                nomf(replace),
-                                                p(/\''/g),
-                                                p(''\''\'''')
+                        declare_variable(ignorer,0),
+                        #(
+                          si les données en entrée comportent des foreign keys invalides :
+                          les foreign_keys incorrectes ne sont pas traitées dans le insert ignore
+                          on est obligé de les supprimer manuellement
+                          Le source ci dessous doit être commenté en mode normal
+                        ),
+                        #(#
+                          let exceptions_a_ignorer=[''1'',''2'',''3'',''4'',''37'',''131'',''177'',''255'',''328'',''366'',''386'',''395'',''537'',''663'',''924'',''934'',''964'',''1014'',''1046'',''1053'',''1069'',''1073'',''1092'',''1122'',''1166'',''1167'',''1204'',''1315'',''1324'',''1329'',''1383'',''1385'',''1421'',''1440'',''1461'',''1466'',''1467'',''1486'',''1498'',''1527'',''1548'',''1550'',''1554'',''1558'',''1570'',''1590'',''1598'',''1625'',''1652'',''1715'',''1716'',''1760'',''1770'',''1780'',''1811'',''1845'',''1883'',''1912''];
+                          if(exceptions_a_ignorer.includes(tableau_des_enregistrements[i][1])){
+                              ignorer=1;
+                          }
+                        ),
+                        #( fin d''exception ),
+                        choix(
+                           si(condition(egalstricte(ignorer,1)),alors(continue())),
+                           sinon(
+                              alors(
+                                 affectop(''+='',les_inserts,''\n(''),
+                                 declare_variable(l_insert,''''),
+                                 boucle(
+                                    initialisation(declare_variable(j,0)),
+                                    condition(inf(j,tableau_des_enregistrements[i].length)),
+                                    increment(j++),
+                                    faire(
+                                       choix(
+                                          si(
+                                             condition(
+                                                egalstricte(tableau(nomt(tableau_des_enregistrements[i]),p(j)),null)
                                              ),
-                                             ''\'' ,''
+                                             alors(affectop(''+='',l_insert,'' NULL ,''))
+                                          ),
+                                          sinon(
+                                             alors(
+                                                affectop(
+                                                   ''+='',
+                                                   l_insert,
+                                                   concat(
+                                                      '' \'''',
+                                                      appelf(
+                                                         element(tableau(nomt(tableau_des_enregistrements[i]),p(j))),
+                                                         nomf(replace),
+                                                         p(/\''/g),
+                                                         p(''\''\'''')
+                                                      ),
+                                                      ''\'' ,''
+                                                   )
+                                                )
+                                             )
                                           )
                                        )
                                     )
-                                 )
-                              )
-                           )
-                        ),
-                        choix(
-                           si(
-                              condition(diffstricte(l_insert,'''')),
-                              alors(
-                                 affecte(
-                                    l_insert,
-                                    appelf(element(l_insert),nomf(substr),p(0),p(moins(l_insert.length,1)))
                                  ),
-                                 affectop(''+='',les_inserts,l_insert),
-                                 affectop(''+='',les_inserts,''),'')
+                                 choix(
+                                    si(
+                                       condition(diffstricte(l_insert,'''')),
+                                       alors(
+                                          affecte(
+                                             l_insert,
+                                             appelf(element(l_insert),nomf(substr),p(0),p(moins(l_insert.length,1)))
+                                          ),
+                                          affectop(''+='',les_inserts,l_insert),
+                                          affectop(''+='',les_inserts,''),'')
+                                       )
+                                    )
+                                 )
                               )
                            )
                         )
@@ -11650,14 +11750,36 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                               les_inserts,
                               appelf(element(les_inserts),nomf(substr),p(0),p(moins(les_inserts.length,1)))
                            ),
-                           affecte(
-                              sql0,
-                              concat(
-                                 ''INSERT INTO  '',
-                                 la_table,
-                                 '' (\n'',
-                                 appelf(element(les_champs),nomf(join),p('' ,\n'')),
-                                 ''\n) VALUES ''
+                           choix(
+                              si(
+                                 condition(egalstricte(avec_ignorer,1)),
+                                 alors(
+                                    #( this.__ig1.ma_trace1("avec_ignorer="+avec_ignorer); ),
+                                    affecte(
+                                       sql0,
+                                       concat(
+                                          ''INSERT OR IGNORE INTO  '',
+                                          la_table,
+                                          '' (\n'',
+                                          appelf(element(les_champs),nomf(join),p('' ,\n'')),
+                                          ''\n) VALUES ''
+                                       )
+                                    )
+                                 )
+                              ),
+                              sinon(
+                                 alors(
+                                    affecte(
+                                       sql0,
+                                       concat(
+                                          ''INSERT INTO  '',
+                                          la_table,
+                                          '' (\n'',
+                                          appelf(element(les_champs),nomf(join),p('' ,\n'')),
+                                          ''\n) VALUES ''
+                                       )
+                                    )
+                                 )
                               )
                            ),
                            affectop(''+='',sql0,les_inserts),
@@ -12515,7 +12637,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
          )
       ),
       #(
-        =========================================================================================================
+        =========================== extrait =========================================================================
       ),
       méthode(
          definition(
@@ -12770,6 +12892,347 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             declare_variable(fileInfo,null),
             declare_variable(tableau_des_enregistrements,[]),
             declare_variable(comptage_du_nombre_d_enregistrements_inseres,0),
+            declare_variable(le_dernier_caractere_du_buffer_est_une_quote,false),
+            essayer(
+               faire(
+                  affecte(
+                     fileInfo,
+                     await(appelf(element(file),nomf(stat),p()))
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     appelf(element(this.__ig1),nomf(ma_trace1),p(''\n\n==== ERREUR CE N\''EST PAS UN FICHIER ========================================='')),
+                     await(appelf(element(__db_cible),nomf(close),p())),
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(continuer,true),
+            declare_variable(dans_quotes,false),
+            declare_variable(tab,[]),
+            declare_variable(l_enreg_texte,''''),
+            declare_variable(l_enreg_binaire,[]),
+            declare_variable(debut_enreg_binaire,0),
+            tantQue(
+               condition(egalstricte(continuer,true)),
+               faire(
+                  declare_variable(
+                     buf,
+                     new(appelf(nomf(Uint8Array),p(taille_du_buffer)))
+                  ),
+                  declare_variable(
+                     numberOfBytesRead,
+                     await(appelf(element(file),nomf(readSync),p(buf)))
+                  ),
+                  choix(
+                     si(condition(egalstricte(numberOfBytesRead,null)),alors(affecte(continuer,false),break()))
+                  ),
+                  appelf(element(l_enreg_binaire),nomf(push),p(spread(buf))),
+                  declare_variable(l01,l_enreg_binaire.length),
+                  boucle(
+                     initialisation(declare_variable(i,0)),
+                     condition(et(inf(i,l01),egalstricte(continuer,true))),
+                     increment(i++),
+                     faire(
+                        choix(
+                           si(condition(egalstricte(l_enreg_binaire[i],0)),alors(break())),
+                           sinonsi(
+                              condition(egalstricte(l_enreg_binaire[i],10)),
+                              alors(
+                                 #( saut de ligne ),
+                                 choix(
+                                    si(condition(egalstricte(dans_quotes,true)),alors()),
+                                    sinon(alors())
+                                 )
+                              )
+                           ),
+                           sinonsi(
+                              condition(egalstricte(l_enreg_binaire[i],34)),
+                              alors(
+                                 #( quote ),
+                                 choix(
+                                    si(condition(egalstricte(dans_quotes,true)),alors()),
+                                    sinon(
+                                       alors(
+                                          #( enregistrement suivant ),
+                                          postinc(numero_de_ligne)
+                                       )
+                                    )
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            )
+         )
+      ),
+      #(
+        =========================== extrait =========================================================================
+      ),
+      méthode(
+         definition(
+            nom(asynchrone_importer_un_csv_methode_01),
+            asynchrone(),
+            argument(chi_id_dossier),
+            argument(chi_id_basedd),
+            argument(chi_id_source),
+            argument(la_table),
+            argument(les_champs),
+            argument(sauter_n_enregistrements,defaut(1)),
+            argument(avec_ignorer,defaut(0)),
+            argument(nombre_max_d_entrees,defaut(0)),
+            argument(interactif,defaut(false)),
+            argument(__db1,defaut(null))
+         ),
+         contenu(
+            #( let nom_complet_du_fichier=''./__fichiers_generes/'' + nom_du_fichier; ),
+            choix(
+               si(
+                  condition(egalstricte(__db1,null)),
+                  alors(
+                     #(
+                       en batch, il faut ouvrir la base manuellement
+                     ),
+                     declare_variable(chemin_bdd_1,concat(''./__bases_de_donnees/bdd_'',this.__ig1.options_generales.base_de_travail,''.sqlite'')),
+                     essayer(
+                        faire(
+                           affecte(
+                              __db1,
+                              new(
+                                 appelf(
+                                    nomf(Database),
+                                    p(chemin_bdd_1),
+                                    p(obj(("create",false)))
+                                 )
+                              )
+                           )
+                        ),
+                        sierreur(
+                           e,
+                           faire(
+                              appelf(element(this.__ig1),nomf(ma_trace1),p("erreur ici"),p(e)),
+                              retourner(
+                                 obj(
+                                    ("__xst",__xer),
+                                    ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                                 )
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               obj,
+               await(appelf(element(this),nomf(construire_chemin),p(chi_id_dossier),p(__db1)))
+            ),
+            choix(
+               si(
+                  condition(diffstricte(obj.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(''le chemin absolu n\''a pas pu être récupéré ['',appelf(element(this.__ig1),nomf(nl2),p()),'']'')
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(criteres_select_1419,obj(("T0_chi_id_source",chi_id_source))),
+            declare_variable(
+               tt1419,
+               await(
+                  appelf(
+                     element(this.__ig1),
+                     nomf(sql_iij),
+                     p(1419),
+                     p(criteres_select_1419),
+                     p(__db1)
+                  )
+               )
+            ),
+            choix(
+               si(
+                  condition(diffstricte(tt1419.__xst,__xsu)),
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           (
+                              "__xme",
+                              concat(
+                                 ''les données n\''ont pas pu être récupérées pour le source '',
+                                 chi_id_source,
+                                 ''  ['',
+                                 appelf(element(this.__ig1),nomf(nl2),p()),
+                                 '']''
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(
+               chemin_du_fichier,
+               concat(tableau(nomt(obj.__xva),p(''chemin_absolu'')),''/'',tt1419.__xva[0].T0_chp_nom_source)
+            ),
+            #( this.__ig1.ma_trace1(''chemin_fichier=''+chemin_fichier); ),
+            choix(
+               si(
+                  condition(egalstricte(interactif,false)),
+                  alors(appelf(element(__db1),nomf(close),p()))
+               )
+            ),
+            declare_variable(
+               chemin_base_cible,
+               concat(
+                  ''../rev_'',
+                  this.__ig1.donnees_retournees.chi_id_projet,
+                  ''/__bases_de_donnees/bdd_'',
+                  chi_id_basedd,
+                  ''.sqlite''
+               )
+            ),
+            #( this.__ig1.ma_trace1( ''chemin_base_cible='' + chemin_base_cible ); ),
+            choix(
+               si(
+                  condition(
+                     await(appelf(element(this.__ig1),nomf(is_file),p(chemin_base_cible)))
+                  ),
+                  alors(
+                     #( this.__ig1.ma_trace1(''c\''est un fichier bdd''); )
+                  )
+               ),
+               sinon(
+                  alors(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p()))
+                        )
+                     )
+                  )
+               )
+            ),
+            declare_variable(__db_cible,null),
+            declare_variable(debut,appelf(element(performance),nomf(now),p())),
+            essayer(
+               faire(
+                  affecte(
+                     __db_cible,
+                     await(
+                        appelf(
+                           element(this.__ig1),
+                           nomf(ouvrir_bdd_temp),
+                           p(chemin_base_cible),
+                           p(this.__ig1.donnees_retournees),
+                           p(this.__ig1.options_generales)
+                        )
+                     )
+                  )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              =============================================================================================
+            ),
+            fonction(
+               definition(nom(sleep1),argument(ms)),
+               contenu(
+                  retourner(
+                     new(
+                        appelf(
+                           nomf(Promise),
+                           p(
+                              appelf(
+                                 flechee(),
+                                 p(resolve),
+                                 contenu(appelf(nomf(setTimeout),p(resolve),p(ms)))
+                              )
+                           )
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              =============================================================================================
+            ),
+            declare_variable(le_debug,false),
+            declare_variable(buf_cumule,[]),
+            declare_variable(texte_du_buffer,''''),
+            declare_variable(buffer_temporaire,null),
+            declare_variable(numero_de_ligne,0),
+            declare_variable(nombre_d_entrees,0),
+            declare_variable(tableau_des_lignes_a_integrer,[]),
+            declare_variable(file,null),
+            essayer(
+               faire(
+                  affecte(
+                     file,
+                     await(
+                        appelf(
+                           element(Deno),
+                           nomf(open),
+                           p(chemin_du_fichier),
+                           p(obj(("read",true)))
+                        )
+                     )
+                  ),
+                  #( this.__ig1.ma_trace1(''le fichier est ouvert''); )
+               ),
+               sierreur(
+                  e,
+                  faire(
+                     await(appelf(element(__db_cible),nomf(close),p())),
+                     retourner(
+                        obj(
+                           ("__xst",__xer),
+                           ("__xme",appelf(element(this.__ig1),nomf(nl2),p(e)))
+                        )
+                     )
+                  )
+               )
+            ),
+            #(
+              =============================================================================================
+              avec ces deux constantes il faut compter en moyenne une milliseconde par enregistrement
+            ),
+            declare_constante(taille_du_buffer,1000000),
+            declare_constante(nb_enregistrements_par_insert,1000),
+            #(
+              =============================================================================================
+            ),
+            declare_variable(ligne_du_csv,''''),
+            declare_variable(fileInfo,null),
+            declare_variable(tableau_des_enregistrements,[]),
+            declare_variable(comptage_du_nombre_d_enregistrements_inseres,0),
+            declare_variable(le_dernier_caractere_du_buffer_est_une_quote,false),
             essayer(
                faire(
                   affecte(
@@ -12837,6 +13300,17 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                 alors(
                                                    choix(
                                                       si(
+                                                         condition(egalstricte(i,moins(taille_du_buffer,1))),
+                                                         alors(
+                                                            #(
+                                                              problème : si le dernier caractère est une ", on ne sait pas encore si c''est la derniere " du texte ou bien si c''est une "" 
+                                                              mais si ce bug apparaît , il suffit de modifier la taille du buffer ( de 1 000 000 à 1 000 001 par exemple )
+                                                            )
+                                                         )
+                                                      )
+                                                   ),
+                                                   choix(
+                                                      si(
                                                          condition(
                                                             et(
                                                                inf(i,moins(taille_du_buffer,1)),
@@ -12865,7 +13339,6 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                   p(buffer_temporaire)
                                                                )
                                                             ),
-                                                            #( this.__ig1.ma_trace1(''texte_du_buffer=''+texte_du_buffer); ),
                                                             choix(
                                                                si(
                                                                   condition(
@@ -13118,6 +13591,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                       )
                                                    ),
                                                    choix(
+                                                      si(
+                                                         condition(et(false,egalstricte(numero_de_ligne,3307))),
+                                                         alors(appelf(element(this.__ig1),nomf(ma_trace1),p("texte_du_buffer="),p(texte_du_buffer)))
+                                                      )
+                                                   ),
+                                                   choix(
                                                       si(condition(egalstricte(texte_du_buffer,''\r'')),alors()),
                                                       sinon(
                                                          alors(
@@ -13158,6 +13637,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                       si(
                                                          condition(et(sup(nombre_max_d_entrees,0),sup(nombre_d_entrees,nombre_max_d_entrees))),
                                                          alors(
+                                                            choix(
+                                                               si(
+                                                                  condition(false),
+                                                                  alors(appelf(element(this.__ig1),nomf(ma_trace1),p(" 1 appel a integrer_des_enregistrements_de_fichier_csv1"),p(tableau_des_enregistrements)))
+                                                               )
+                                                            ),
                                                             declare_variable(
                                                                ret1,
                                                                await(
@@ -13169,7 +13654,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                      p(les_champs),
                                                                      p(__db_cible),
                                                                      p(nombre_d_entrees),
-                                                                     p(nombre_max_d_entrees)
+                                                                     p(nombre_max_d_entrees),
+                                                                     p(avec_ignorer)
                                                                   )
                                                                )
                                                             ),
@@ -13197,6 +13683,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                   this.__ig1.ma_trace1(''le_debug='' , le_debug );
                                                               }
                                                             ),
+                                                            choix(
+                                                               si(
+                                                                  condition(false),
+                                                                  alors(appelf(element(this.__ig1),nomf(ma_trace1),p(" 2 appel a integrer_des_enregistrements_de_fichier_csv1")))
+                                                               )
+                                                            ),
                                                             declare_variable(
                                                                ret1,
                                                                await(
@@ -13208,7 +13700,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                      p(les_champs),
                                                                      p(__db_cible),
                                                                      p(nombre_d_entrees),
-                                                                     p(nombre_max_d_entrees)
+                                                                     p(nombre_max_d_entrees),
+                                                                     p(avec_ignorer)
                                                                   )
                                                                )
                                                             ),
@@ -13257,6 +13750,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                si(
                   condition(sup(tableau_des_enregistrements.length,0)),
                   alors(
+                     choix(
+                        si(
+                           condition(false),
+                           alors(appelf(element(this.__ig1),nomf(ma_trace1),p(" 3 appel a integrer_des_enregistrements_de_fichier_csv1")))
+                        )
+                     ),
                      declare_variable(
                         ret2,
                         await(
@@ -13268,7 +13767,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                               p(les_champs),
                               p(__db_cible),
                               p(nombre_d_entrees),
-                              p(nombre_max_d_entrees)
+                              p(nombre_max_d_entrees),
+                              p(avec_ignorer)
                            )
                         )
                      ),
@@ -13285,6 +13785,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                   )
                )
             ),
+            appelf(element(console),nomf(log),p("ici 4")),
             #( comptage ),
             declare_variable(__nbEnregs,0),
             essayer(
@@ -13878,6 +14379,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             declare_variable(vv_nb_enreg,0),
             declare_variable(vv_sauter_enreg,0),
             declare_variable(la_table,''''),
+            declare_variable(avec_ignorer,0),
             declare_variable(l01,mat.length),
             boucle(
                initialisation(declare_variable(i,plus(d,1))),
@@ -14088,6 +14590,41 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                               )
                            )
                         )
+                     ),
+                     sinonsi(
+                        condition(
+                           et(
+                              egalstricte(mat[i][1],''avec_ignorer''),
+                              egalstricte(mat[i][2],''f''),
+                              egalstricte(mat[i][8],1),
+                              egalstricte(
+                                 tableau(
+                                    nomt(
+                                       tableau(nomt(mat),p(plus(i,1)))
+                                    ),
+                                    p(2)
+                                 ),
+                                 ''c''
+                              )
+                           )
+                        ),
+                        alors(
+                           affecte(
+                              avec_ignorer,
+                              appelf(
+                                 nomf(parseInt),
+                                 p(
+                                    tableau(
+                                       nomt(
+                                          tableau(nomt(mat),p(plus(i,1)))
+                                       ),
+                                       p(1)
+                                    )
+                                 ),
+                                 p(10)
+                              )
+                           )
+                        )
                      )
                   )
                )
@@ -14245,6 +14782,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                        p(la_table),
                                        p(this.__ig1.donnees_recues.__xva.les_champs),
                                        p(plus(vv_sauter_enreg,1)),
+                                       p(avec_ignorer),
                                        p(vv_nb_enreg),
                                        p(true),
                                        p(__db1)
@@ -14290,10 +14828,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                  p(la_table),
                                  p(this.__ig1.donnees_recues.__xva.les_champs),
                                  p(plus(vv_sauter_enreg,1)),
+                                 p(avec_ignorer),
                                  p(vv_nb_enreg),
                                  p(false),
                                  p(null)
                               ),
+                              appelf(element(this.__ig1),nomf(ma_trace1),p("ici 000")),
                               appelf(element(this.__ig1.donnees_retournees.__xsi[__xal]),nomf(push),p(''l\''import a été lancé en arrière plan'')),
                               retourner(obj(("__xst",__xsu)))
                            )
@@ -17553,30 +18093,53 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
     /*
       =============================================================================================================
     */
-    async integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db1 , nombre_d_entrees , nombre_max_d_entrees ){
+    async integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db1 , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer ){
         /* this.__ig1.ma_trace1(''tableau_des_enregistrements='',tableau_des_enregistrements, la_table , les_champs); */
         let les_inserts='''';
         let sql0='''';
         try{
             for( let i=0 ; i < tableau_des_enregistrements.length ; i++ ){
-                les_inserts+=''\n('';
-                let l_insert='''';
-                for( let j=0 ; j < tableau_des_enregistrements[i].length ; j++ ){
-                    if(tableau_des_enregistrements[i][j] === null){
-                        l_insert+='' NULL ,'';
-                    }else{
-                        l_insert+='' \'''' + tableau_des_enregistrements[i][j].replace( /\''/g , ''\''\'''' ) + ''\'' ,'';
+                let ignorer=0;
+                /*
+                  si les données en entrée comportent des foreign keys invalides :
+                  les foreign_keys incorrectes ne sont pas traitées dans le insert ignore
+                  on est obligé de les supprimer manuellement
+                  Le source ci dessous doit être commenté en mode normal
+                */
+                /*#
+                  let exceptions_a_ignorer=[''1'',''2'',''3'',''4'',''37'',''131'',''177'',''255'',''328'',''366'',''386'',''395'',''537'',''663'',''924'',''934'',''964'',''1014'',''1046'',''1053'',''1069'',''1073'',''1092'',''1122'',''1166'',''1167'',''1204'',''1315'',''1324'',''1329'',''1383'',''1385'',''1421'',''1440'',''1461'',''1466'',''1467'',''1486'',''1498'',''1527'',''1548'',''1550'',''1554'',''1558'',''1570'',''1590'',''1598'',''1625'',''1652'',''1715'',''1716'',''1760'',''1770'',''1780'',''1811'',''1845'',''1883'',''1912''];
+                  if(exceptions_a_ignorer.includes(tableau_des_enregistrements[i][1])){
+                      ignorer=1;
+                  }
+                */
+                /* fin d''exception */
+                if(ignorer === 1){
+                    continue;
+                }else{
+                    les_inserts+=''\n('';
+                    let l_insert='''';
+                    for( let j=0 ; j < tableau_des_enregistrements[i].length ; j++ ){
+                        if(tableau_des_enregistrements[i][j] === null){
+                            l_insert+='' NULL ,'';
+                        }else{
+                            l_insert+='' \'''' + tableau_des_enregistrements[i][j].replace( /\''/g , ''\''\'''' ) + ''\'' ,'';
+                        }
                     }
-                }
-                if(l_insert !== ''''){
-                    l_insert=l_insert.substr( 0 , l_insert.length - 1 );
-                    les_inserts+=l_insert;
-                    les_inserts+=''),'';
+                    if(l_insert !== ''''){
+                        l_insert=l_insert.substr( 0 , l_insert.length - 1 );
+                        les_inserts+=l_insert;
+                        les_inserts+=''),'';
+                    }
                 }
             }
             if(les_inserts !== ''''){
                 les_inserts=les_inserts.substr( 0 , les_inserts.length - 1 );
-                sql0=''INSERT INTO  '' + la_table + '' (\n'' + les_champs.join( '' ,\n'' ) + ''\n) VALUES '';
+                if(avec_ignorer === 1){
+                    /* this.__ig1.ma_trace1("avec_ignorer="+avec_ignorer); */
+                    sql0=''INSERT OR IGNORE INTO  '' + la_table + '' (\n'' + les_champs.join( '' ,\n'' ) + ''\n) VALUES '';
+                }else{
+                    sql0=''INSERT INTO  '' + la_table + '' (\n'' + les_champs.join( '' ,\n'' ) + ''\n) VALUES '';
+                }
                 sql0+=les_inserts;
                 /* this.__ig1.ma_trace1(''sql0=''+sql0); */
                 let res=await __db1.exec( sql0 );
@@ -17919,7 +18482,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         return({"__xst" : __xsu ,"comptage_du_nombre_d_enregistrements_inseres" : comptage_du_nombre_d_enregistrements_inseres});
     }
     /*
-      =============================================================================================================
+      =========================== extrait =========================================================================
     */
     async asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
         /* let nom_complet_du_fichier=''./__fichiers_generes/'' + nom_du_fichier; */
@@ -18018,6 +18581,149 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         let fileInfo=null;
         let tableau_des_enregistrements=[];
         let comptage_du_nombre_d_enregistrements_inseres=0;
+        let le_dernier_caractere_du_buffer_est_une_quote=false;
+        try{
+            fileInfo=await file.stat();
+        }catch(e){
+            this.__ig1.ma_trace1( ''\n\n==== ERREUR CE N\''EST PAS UN FICHIER ========================================='' );
+            await __db_cible.close();
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        let continuer=true;
+        let dans_quotes=false;
+        let tab=[];
+        let l_enreg_texte='''';
+        let l_enreg_binaire=[];
+        let debut_enreg_binaire=0;
+        while(continuer === true){
+            let buf=new Uint8Array( taille_du_buffer );
+            let numberOfBytesRead=await file.readSync( buf );
+            if(numberOfBytesRead === null){
+                continuer=false;
+                break;
+            }
+            l_enreg_binaire.push( ...buf );
+            let l01=l_enreg_binaire.length;
+            for( let i=0 ; i < l01 && continuer === true ; i++ ){
+                if(l_enreg_binaire[i] === 0){
+                    break;
+                }else if(l_enreg_binaire[i] === 10){
+                    /* saut de ligne */
+                    if(dans_quotes === true){
+                    }else{
+                    }
+                }else if(l_enreg_binaire[i] === 34){
+                    /* quote */
+                    if(dans_quotes === true){
+                    }else{
+                        /* enregistrement suivant */
+                        numero_de_ligne++;
+                    }
+                }
+            }
+        }
+    }
+    /*
+      =========================== extrait =========================================================================
+    */
+    async asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , les_champs , sauter_n_enregistrements=1 , avec_ignorer=0 , nombre_max_d_entrees=0 , interactif=false , __db1=null ){
+        /* let nom_complet_du_fichier=''./__fichiers_generes/'' + nom_du_fichier; */
+        if(__db1 === null){
+            /*
+              en batch, il faut ouvrir la base manuellement
+            */
+            let chemin_bdd_1=''./__bases_de_donnees/bdd_'' + this.__ig1.options_generales.base_de_travail + ''.sqlite'';
+            try{
+                __db1=new Database( chemin_bdd_1 , {"create" : false} );
+            }catch(e){
+                this.__ig1.ma_trace1( "erreur ici" , e );
+                return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+            }
+        }
+        let obj=await this.construire_chemin( chi_id_dossier , __db1 );
+        if(obj.__xst !== __xsu){
+            return({"__xst" : __xer ,"__xme" : ''le chemin absolu n\''a pas pu être récupéré ['' + this.__ig1.nl2() + '']''});
+        }
+        let criteres_select_1419={"T0_chi_id_source" : chi_id_source};
+        let tt1419=await this.__ig1.sql_iij(
+        /*sql_inclure_deb*/ /*#
+        SELECT 
+        `T0`.`chi_id_source` , `T0`.`chx_dossier_id_source` , `T0`.`chp_nom_source` , `T0`.`cht_commentaire_source` , `T0`.`cht_rev_source` , 
+        `T0`.`cht_genere_source` , `T0`.`che_binaire_source` , `T0`.`che_autorisation_globale_source` , `T1`.`chp_nom_dossier` , `T0`.`cht_condition_rev_source` , 
+        `T0`.`cht_condition_js_source` , `T0`.`cht_notification_ko_source` , `T0`.`che_est_extrait_source` , `T0`.`che_pour_util_source` , `T0`.`che_est_verrouille_source` , 
+        `T0`.`cht_import_module_rev_source`
+         FROM b1.tbl_sources T0
+         LEFT JOIN b1.tbl_dossiers T1 ON T1.chi_id_dossier = T0.chx_dossier_id_source
+        
+        WHERE (   `T0`.`chi_id_source` = :T0_chi_id_source)
+        ;
+        */
+        /*sql_inclure_fin*/ 1419 , criteres_select_1419 , __db1 );
+        if(tt1419.__xst !== __xsu){
+            return({
+                    "__xst" : __xer ,
+                    "__xme" : ''les données n\''ont pas pu être récupérées pour le source '' + chi_id_source + ''  ['' + this.__ig1.nl2() + '']''
+                });
+        }
+        let chemin_du_fichier=obj.__xva[''chemin_absolu''] + ''/'' + tt1419.__xva[0].T0_chp_nom_source;
+        /* this.__ig1.ma_trace1(''chemin_fichier=''+chemin_fichier); */
+        if(interactif === false){
+            __db1.close();
+        }
+        let chemin_base_cible=''../rev_'' + this.__ig1.donnees_retournees.chi_id_projet + ''/__bases_de_donnees/bdd_'' + chi_id_basedd + ''.sqlite'';
+        /* this.__ig1.ma_trace1( ''chemin_base_cible='' + chemin_base_cible ); */
+        if((await this.__ig1.is_file( chemin_base_cible ))){
+            /* this.__ig1.ma_trace1(''c\''est un fichier bdd''); */
+        }else{
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
+        }
+        let __db_cible=null;
+        let debut=performance.now();
+        try{
+            __db_cible=await this.__ig1.ouvrir_bdd_temp( chemin_base_cible , this.__ig1.donnees_retournees , this.__ig1.options_generales );
+        }catch(e){
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        /*
+          =====================================================================================================
+        */
+        function sleep1( ms ){
+            return(new Promise( ( resolve ) => {
+                    setTimeout( resolve , ms );
+                } ));
+        }
+        /*
+          =====================================================================================================
+        */
+        let le_debug=false;
+        let buf_cumule=[];
+        let texte_du_buffer='''';
+        let buffer_temporaire=null;
+        let numero_de_ligne=0;
+        let nombre_d_entrees=0;
+        let tableau_des_lignes_a_integrer=[];
+        let file=null;
+        try{
+            file=await Deno.open( chemin_du_fichier , {"read" : true} );
+            /* this.__ig1.ma_trace1(''le fichier est ouvert''); */
+        }catch(e){
+            await __db_cible.close();
+            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2( e )});
+        }
+        /*
+          =====================================================================================================
+          avec ces deux constantes il faut compter en moyenne une milliseconde par enregistrement
+        */
+        const taille_du_buffer=1000000;
+        const nb_enregistrements_par_insert=1000;
+        /*
+          =====================================================================================================
+        */
+        let ligne_du_csv='''';
+        let fileInfo=null;
+        let tableau_des_enregistrements=[];
+        let comptage_du_nombre_d_enregistrements_inseres=0;
+        let le_dernier_caractere_du_buffer_est_une_quote=false;
         try{
             fileInfo=await file.stat();
         }catch(e){
@@ -18050,6 +18756,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                           un guillemet
                         */
                         if(dans_quotes === true){
+                            if(i === taille_du_buffer - 1){
+                                /*
+                                  problème : si le dernier caractère est une ", on ne sait pas encore si c''est la derniere " du texte ou bien si c''est une "" 
+                                  mais si ce bug apparaît , il suffit de modifier la taille du buffer ( de 1 000 000 à 1 000 001 par exemple )
+                                */
+                            }
                             if(i < taille_du_buffer - 1 && buf[i + 1] === 34){
                                 buf_cumule.push( buf[i] );
                                 i++;
@@ -18057,7 +18769,6 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                 dans_quotes=false;
                                 buffer_temporaire=new Uint8Array( buf_cumule );
                                 texte_du_buffer=new TextDecoder().decode( buffer_temporaire );
-                                /* this.__ig1.ma_trace1(''texte_du_buffer=''+texte_du_buffer); */
                                 if(texte_du_buffer.substr( 0 , 5 ) === '',NULL''){
                                     /* il faut boucler sur tous les "null potentiels */
                                     let en_boucle=true;
@@ -18151,6 +18862,9 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                             /* c''est une fin de ligne */
                             buffer_temporaire=new Uint8Array( buf_cumule );
                             texte_du_buffer=new TextDecoder().decode( buffer_temporaire );
+                            if(false && numero_de_ligne === 3307){
+                                this.__ig1.ma_trace1( "texte_du_buffer=" , texte_du_buffer );
+                            }
                             if(texte_du_buffer === ''\r''){
                             }else{
                                 if(texte_du_buffer.substr( 0 , 1 ) === '','' || texte_du_buffer.substr( 0 , 1 ) === '';''){
@@ -18168,7 +18882,10 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                             }
                             nombre_d_entrees++;
                             if(nombre_max_d_entrees > 0 && nombre_d_entrees > nombre_max_d_entrees){
-                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+                                if(false){
+                                    this.__ig1.ma_trace1( " 1 appel a integrer_des_enregistrements_de_fichier_csv1" , tableau_des_enregistrements );
+                                }
+                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
                                     await file.close();
@@ -18184,7 +18901,10 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                       this.__ig1.ma_trace1(''le_debug='' , le_debug );
                                   }
                                 */
-                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+                                if(false){
+                                    this.__ig1.ma_trace1( " 2 appel a integrer_des_enregistrements_de_fichier_csv1" );
+                                }
+                                let ret1=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
                                 if(ret1.__xst !== __xsu){
                                     await __db_cible.close();
                                     await file.close();
@@ -18211,13 +18931,17 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             }
         }
         if(tableau_des_enregistrements.length > 0){
-            let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees );
+            if(false){
+                this.__ig1.ma_trace1( " 3 appel a integrer_des_enregistrements_de_fichier_csv1" );
+            }
+            let ret2=await this.integrer_des_enregistrements_de_fichier_csv1( tableau_des_enregistrements , la_table , les_champs , __db_cible , nombre_d_entrees , nombre_max_d_entrees , avec_ignorer );
             if(ret2.__xst !== __xsu){
                 await __db_cible.close();
                 await file.close();
                 return({"__xst" : __xer ,"__xme" : ret2.__xme});
             }
         }
+        console.log( "ici 4" );
         /* comptage */
         let __nbEnregs=0;
         try{
@@ -18368,6 +19092,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         let vv_nb_enreg=0;
         let vv_sauter_enreg=0;
         let la_table='''';
+        let avec_ignorer=0;
         let l01=mat.length;
         for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
             if(mat[i][1] === ''chi_id_dossier'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
@@ -18382,6 +19107,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                 vv_nb_enreg=parseInt( mat[i + 1][1] , 10 );
             }else if(mat[i][1] === ''vv_sauter_enreg'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
                 vv_sauter_enreg=parseInt( mat[i + 1][1] , 10 );
+            }else if(mat[i][1] === ''avec_ignorer'' && mat[i][2] === ''f'' && mat[i][8] === 1 && mat[i + 1][2] === ''c''){
+                avec_ignorer=parseInt( mat[i + 1][1] , 10 );
             }
         }
         if(chi_id_dossier > 0 && chi_id_basedd > 0 && chi_id_source > 0 && la_table !== ''''){
@@ -18432,7 +19159,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             */
             if(fileInfo.size < 500e3 || vv_nb_enreg > 0 && vv_nb_enreg <= 1000){
                 /* await asynchrone donc synchrone */
-                let ret0=await this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , vv_nb_enreg , true , __db1 );
+                let ret0=await this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , avec_ignorer , vv_nb_enreg , true , __db1 );
                 if(ret0.__xst !== __xsu){
                     return({"__xst" : __xer ,"__xme" : ret0.__xme + ''<br /> erreur d\''itégration ['' + this.__ig1.nl2() + '']''});
                 }
@@ -18441,7 +19168,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
             }else{
                 this.fermer_bdd( this.__ig1.options_generales.base_de_travail , __db1 );
                 /* __db1.close(); */
-                this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , vv_nb_enreg , false , null );
+                this.asynchrone_importer_un_csv_methode_01( chi_id_dossier , chi_id_basedd , chi_id_source , la_table , this.__ig1.donnees_recues.__xva.les_champs , vv_sauter_enreg + 1 , avec_ignorer , vv_nb_enreg , false , null );
+                this.__ig1.ma_trace1( "ici 000" );
                 this.__ig1.donnees_retournees.__xsi[__xal].push( ''l\''import a été lancé en arrière plan'' );
                 return({"__xst" : __xsu});
             }
@@ -24854,149 +25582,6 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                )
             )
          )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(zones_liste1),argument(le_colis1)),
-         contenu(
-            declare_variable(o1,''''),
-            choix(
-               si(
-                  condition(
-                     et(diffstricte(le_colis1,null),appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''liste1'')))
-                  ),
-                  alors(
-                     declare_variable(lst,''''),
-                     boucle_sur_objet_dans(
-                        pourChaque(
-                           dans(declare_variable(i,null()),tableau(nomt(le_colis1.__xva),p(''liste1''),prop(__xva)))
-                        ),
-                        faire(
-                           declare_variable(
-                              tup,
-                              tableau(
-                                 nomt(tableau(nomt(le_colis1.__xva),p(''liste1''),prop(__xva))),
-                                 p(i)
-                              )
-                           ),
-                           affectop(''+='',lst,''<tr>''),
-                           affectop(''+='',lst,''<td>''),
-                           affectop(''+='',lst,appelf(element(this),nomf(liste_des_boutons_action1),p(tup),p(le_colis1))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chi_id_travail))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_resume_travail))),
-                           choix(
-                              si(
-                                 condition(diffstricte(tup.T0_chp_etat_travail,null)),
-                                 alors(
-                                    affectop(''+='',lst,''<br />''),
-                                    choix(
-                                       si(condition(egalstricte(''en_file_d_attente'',tup.T0_chp_etat_travail)),alors(affectop(''+='',lst,''<span class="yy__xif">''))),
-                                       sinonsi(condition(egalstricte(''ok_termine'',tup.T0_chp_etat_travail)),alors(affectop(''+='',lst,''<span class="yy__xsu">''))),
-                                       sinonsi(condition(egalstricte(''ko_termine'',tup.T0_chp_etat_travail)),alors(affectop(''+='',lst,''<span class="yy__xer">''))),
-                                       sinon(alors(affectop(''+='',lst,''<span class="yy__xdv">'')))
-                                    ),
-                                    affectop(
-                                       ''+='',
-                                       lst,
-                                       concat(appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_etat_travail)),''</span>'')
-                                    )
-                                 )
-                              )
-                           ),
-                           affectop(''+='',lst,''<br />''),
-                           affectop(''+='',lst,concat(''('',tup.T0_chx_utilisateur_travail,'')'')),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T1_chp_nom_de_connexion_utilisateur))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="max-width:360px;overflow:hidden;">''),
-                           affectop(
-                              ''+='',
-                              lst,
-                              appelf(
-                                 element(appelf(element(this.__ig1),nomf(fi2),p(tup.T0_cht_rev_travail))),
-                                 nomf(replace),
-                                 p(/f1\(/),
-                                 p(''f1(<br />'')
-                              )
-                           ),
-                           affectop(''+='',lst,''</td>''),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chx_projet_travail))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chn_duree_travail))),
-                           affectop(''+='',lst,''</td>''),
-                           affectop(''+='',lst,''</tr>'')
-                        )
-                     ),
-                     choix(
-                        si(
-                           condition(diffstricte(lst,'''')),
-                           alors(
-                              affectop(''+='',o1,''<div class="yy_conteneur_table">''),
-                              affectop(''+='',o1,''<table border="1">''),
-                              affectop(''+='',o1,''<tr>''),
-                              affectop(''+='',o1,''<th>action</th>''),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chi_id_travail ),
-                                 ''<th>id</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chp_resume_travail ),
-                                 ''<th>resumé/état/utilisateur</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( cht_rev_travail ),
-                                 ''<th style="max-width:360px;">rev</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chx_projet_travail ),
-                                 ''<th>projet</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chn_duree_travail ),
-                                 ''<th>durée</th>''
-                              ),
-                              affectop(''+='',o1,''</tr>''),
-                              affectop(''+='',o1,lst),
-                              affectop(''+='',o1,''</table>''),
-                              affectop(''+='',o1,''</div>'')
-                           )
-                        ),
-                        sinon(
-                           alors(
-                              affectop(''+='',o1,appelf(element(this.__ig1),nomf(la_liste_est_vide),p()))
-                           )
-                        )
-                     )
-                  )
-               )
-            ),
-            retourner(o1)
-         )
       )
    )
 )','class travaux1{
@@ -25055,80 +25640,6 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
     */
     sous_liste2( mat , d , le_colis1 ){
         return(this.__ig1.generique_sous_liste2( mat , d , le_colis1 , this.moi ));
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_liste1( le_colis1 ){
-        let o1='''';
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''liste1'' )){
-            let lst='''';
-            for(let i in le_colis1.__xva[''liste1''].__xva){
-                let tup=le_colis1.__xva[''liste1''].__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td>'';
-                lst+=this.liste_des_boutons_action1( tup , le_colis1 );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chi_id_travail );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chp_resume_travail );
-                if(tup.T0_chp_etat_travail !== null){
-                    lst+=''<br />'';
-                    if(''en_file_d_attente'' === tup.T0_chp_etat_travail){
-                        lst+=''<span class="yy__xif">'';
-                    }else if(''ok_termine'' === tup.T0_chp_etat_travail){
-                        lst+=''<span class="yy__xsu">'';
-                    }else if(''ko_termine'' === tup.T0_chp_etat_travail){
-                        lst+=''<span class="yy__xer">'';
-                    }else{
-                        lst+=''<span class="yy__xdv">'';
-                    }
-                    lst+=this.__ig1.fi2( tup.T0_chp_etat_travail ) + ''</span>'';
-                }
-                lst+=''<br />'';
-                lst+=''('' + tup.T0_chx_utilisateur_travail + '')'';
-                lst+=this.__ig1.fi2( tup.T1_chp_nom_de_connexion_utilisateur );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="max-width:360px;overflow:hidden;">'';
-                lst+=this.__ig1.fi2( tup.T0_cht_rev_travail ).replace( /f1\(/ , ''f1(<br />'' );
-                lst+=''</td>'';
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chx_projet_travail );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chn_duree_travail );
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table border="1">'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_travail */''<th>id</th>'';
-                o1+=/* chp_resume_travail */''<th>resumé/état/utilisateur</th>'';
-                o1+=/* cht_rev_travail */''<th style="max-width:360px;">rev</th>'';
-                o1+=/* chx_projet_travail */''<th>projet</th>'';
-                o1+=/* chn_duree_travail */''<th>durée</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        return o1;
     }
 }','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1027','parametres1_c.js',NULL,NULL,'0','2',NULL,'0',NULL,NULL,NULL,'1','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -30972,6 +31483,30 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                            )
                         )
                      ),
+                     choix(
+                        si(
+                           condition(egalstricte(mat[d][1],''enregister_nouveau_parametre3'')),
+                           alors(
+                              appelf(
+                                 nomf(setTimeout),
+                                 p(
+                                    appelf(
+                                       nomf(function),
+                                       contenu(
+                                          appelf(
+                                             element(appelf(element(document),nomf(getElementById),p(''chp_cle_grandeur''))),
+                                             nomf(focus),
+                                             p()
+                                          )
+                                       ),
+                                       p()
+                                    )
+                                 ),
+                                 p(50)
+                              )
+                           )
+                        )
+                     ),
                      break()
                   )
                ),
@@ -31368,7 +31903,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                        ''+='',
                                        o2,
                                        concat(
-                                          ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_'',
+                                          ''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_'',
                                           les_grandeurs_du_parametre[i].chi_id_grandeur,
                                           ''),m1(n1('',
                                           this.moi,
@@ -31377,7 +31912,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     ),
                                     affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                     affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                    affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                    affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                     affectop(''+='',o2,''</div>''),
                                     affectop(''+='',o2,''</td>''),
                                     #(
@@ -31405,7 +31940,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                 ''+='',
                                                 o2,
                                                 concat(
-                                                   ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_'',
+                                                   ''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_'',
                                                    les_grandeurs_du_parametre[i].chi_id_grandeur,
                                                    ''),m1(n1('',
                                                    this.moi,
@@ -31414,7 +31949,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                              ),
                                              affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                              affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                             affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                             affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                              affectop(''+='',o2,''</div>''),
                                              affectop(''+='',o2,''</td>'')
                                           )
@@ -31431,7 +31966,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                        ''+='',
                                        o2,
                                        concat(
-                                          ''  <button style="" class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_'',
+                                          ''  <button style="" class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_'',
                                           les_grandeurs_du_parametre[i].chi_id_grandeur,
                                           ''),m1(n1('',
                                           this.moi,
@@ -31440,7 +31975,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     ),
                                     affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                     affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                    affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                    affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                     #(  ),
                                     affectop(
                                        ''+='',
@@ -31465,11 +32000,12 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                    les_grandeurs_du_parametre[i].chc_couleur_fond_grandeur,
                                                    '';color:'',
                                                    les_grandeurs_du_parametre[i].chc_couleur_texte_grandeur,
-                                                   ''"''
+                                                   '';width:calc(95% - 3*var(--h_mini_but));"''
                                                 )
                                              )
                                           )
-                                       )
+                                       ),
+                                       sinon(alors(affectop(''+='',o2,'' style="width:calc(95% - 3*var(--h_mini_but));"'')))
                                     ),
                                     affectop(''+='',o2,'' />''),
                                     #(  ),
@@ -31504,11 +32040,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     affectop(''+='',o2,concat(''nom_du_champ_a_modifier(chp_cle_grandeur_'',les_grandeurs_du_parametre[i].chi_id_grandeur,'')'')),
                                     affectop(''+='',o2,''format_palette(2_couleurs)''),
                                     affectop(''+='',o2,concat('')))">'',this.__ig1.les_svg.palette,''</button>'')),
-                                    affectop(''+='',o2,''  <div class="yy_b1 yy__4" rev_clic1="m1(n1(__fnt1),f1(raz_zone_couleur2(''),
+                                    affectop(''+='',o2,''  <button class="yy_b1 yy__4" rev_clic1="m1(n1(__fnt1),f1(raz_zone_couleur2(''),
                                     affectop(''+='',o2,concat(''nom_du_champ1(chc_couleur_fond_grandeur_'',les_grandeurs_du_parametre[i].chi_id_grandeur,'')'')),
                                     affectop(''+='',o2,concat(''nom_du_champ2(chc_couleur_texte_grandeur_'',les_grandeurs_du_parametre[i].chi_id_grandeur,'')'')),
                                     affectop(''+='',o2,concat(''nom_du_champ_a_modifier(chp_cle_grandeur_'',les_grandeurs_du_parametre[i].chi_id_grandeur,'')'')),
-                                    affectop(''+='',o2,'')))" >x</div>''),
+                                    affectop(''+='',o2,'')))" >x</button>''),
                                     affectop(''+='',o2,''</div>''),
                                     #(  ),
                                     affectop(''+='',o2,''</div>''),
@@ -31707,12 +32243,19 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                                     nom_d_val,
                                                                                     ''_'',
                                                                                     les_grandeurs_du_parametre[i].chi_id_grandeur,
-                                                                                    ''" class="" value="'',
+                                                                                    ''" class="yy_input1" value="'',
                                                                                     appelf(
-                                                                                       element(appelf(element(valeur_de_val),nomf(replace),p(/\\\\/g),p(''\\''))),
+                                                                                       element(
+                                                                                          appelf(
+                                                                                             element(appelf(element(valeur_de_val),nomf(replace),p(/\\\\/g),p(''\\''))),
+                                                                                             nomf(replace),
+                                                                                             p(/\\\''/g),
+                                                                                             p(''\'''')
+                                                                                          )
+                                                                                       ),
                                                                                        nomf(replace),
-                                                                                       p(/\\\''/g),
-                                                                                       p(''\'''')
+                                                                                       p(/"/g),
+                                                                                       p(''&quot;'')
                                                                                     ),
                                                                                     ''" />''
                                                                                  )
@@ -31726,7 +32269,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                         ''+='',
                                                                         o2,
                                                                         concat(
-                                                                           ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
+                                                                           ''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
                                                                            les_grandeurs_du_parametre[i].chi_id_grandeur,
                                                                            ''_'',
                                                                            j,
@@ -31737,7 +32280,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                      ),
                                                                      affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                                                      affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                                                     affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                                                     affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                                                      #(  ),
                                                                      affectop(''+='',o2,''</div>''),
                                                                      affectop(''+='',o2,''</td>''),
@@ -31799,7 +32342,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                            les_grandeurs_du_parametre[i].chi_id_grandeur,
                                                                            ''_'',
                                                                            k,
-                                                                           ''" class="" value="'',
+                                                                           ''" class="yy_input1" value="'',
                                                                            le_tableau_parametre[k].nom_du_parametre,
                                                                            ''" />''
                                                                         )
@@ -31832,7 +32375,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                                     le_tableau_parametre[k].nom_du_parametre,
                                                                                     ''_'',
                                                                                     les_grandeurs_du_parametre[i].chi_id_grandeur,
-                                                                                    ''" class="" value="" />''
+                                                                                    ''" class="yy_input1" value="" />''
                                                                                  )
                                                                               )
                                                                            )
@@ -31843,7 +32386,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                         ''+='',
                                                                         o2,
                                                                         concat(
-                                                                           ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
+                                                                           ''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
                                                                            les_grandeurs_du_parametre[i].chi_id_grandeur,
                                                                            ''_'',
                                                                            k,
@@ -31854,7 +32397,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                      ),
                                                                      affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                                                      affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                                                     affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                                                     affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                                                      #(  ),
                                                                      affectop(''+='',o2,''</div>''),
                                                                      affectop(''+='',o2,''</td>''),
@@ -31946,7 +32489,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                            le_tableau_parametre[j].nom_du_parametre,
                                                                            ''_'',
                                                                            les_grandeurs_du_parametre[i].chi_id_grandeur,
-                                                                           ''" class="" value="" />''
+                                                                           ''" class="yy_input1" style="background:yellow;" value="" />''
                                                                         )
                                                                      )
                                                                   )
@@ -31957,7 +32500,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                                ''+='',
                                                                o2,
                                                                concat(
-                                                                  ''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
+                                                                  ''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'',
                                                                   les_grandeurs_du_parametre[i].chi_id_grandeur,
                                                                   ''_'',
                                                                   j,
@@ -31968,7 +32511,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                             ),
                                                             affectop(''+='',o2,concat(''chi_id_grandeur('',les_grandeurs_du_parametre[i].chi_id_grandeur,''),'')),
                                                             affectop(''+='',o2,concat(''chi_id_parametre('',tup.T0_chi_id_parametre,'')'')),
-                                                            affectop(''+='',o2,''))))" title="modifier">💾</button>''),
+                                                            affectop(''+='',o2,concat(''))))" title="modifier">'',this.__ig1.les_svg.editer,''</button>'')),
                                                             #(  ),
                                                             affectop(''+='',o2,''</div>''),
                                                             affectop(''+='',o2,''</td>''),
@@ -32089,6 +32632,20 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     condition(egalstricte(les_grandeurs_du_parametre.length,0)),
                                     alors(affectop(''+='',o2,concat(''<button class="yy_svg1 yy__2" rev_clic1="pm1(m1(n1(parametres1),f1(page_confirmation_supprimer1(chi_id_parametre('',tup.T0_chi_id_parametre,'')))))" >'')),affectop(''+='',o2,''vous pouvez supprimer ce paramétrage''),affectop(''+='',o2,''</button>''))
                                  )
+                              ),
+                              affectop(''+='',o2,''''),
+                              choix(
+                                 si(
+                                    condition(supeg(les_grandeurs_du_parametre.length,1)),
+                                    alors(
+                                       affectop(''+='',o2,''<div>''),
+                                       boucle_sur_objet_dans(
+                                          pourChaque(dans(declare_variable(i,null()),les_grandeurs_du_parametre)),
+                                          faire(affectop(''+='',o2,concat(les_grandeurs_du_parametre[i].chi_id_grandeur,'','',les_grandeurs_du_parametre[i].chp_cle_grandeur,''<br />'')))
+                                       ),
+                                       affectop(''+='',o2,''</div>'')
+                                    )
+                                 )
                               )
                            )
                         )
@@ -32096,9 +32653,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                   )
                )
             ),
-            choix(
-               si(condition(diffstricte(o2,'''')),alors(affectop(''+='',o2,''<div class="yy__bdp1"></div>'')))
-            ),
+            affectop(''+='',o2,''<div class="yy__bdp1"></div>''),
             affecte(appelf(element(document),nomf(getElementById),p(''vv_ecran_visualisation_zone_complement''),prop(innerHTML)),o2),
             choix(
                si(
@@ -32430,6 +32985,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     let cmd=''pm1(m1(n1('' + this.moi + ''),f1(page_voir1(chi_id_parametre('' + chi_id_parametre + '')))))'';
                     this.__ig1.executer1( cmd , null , null );
                 }
+                if(mat[d][1] === ''enregister_nouveau_parametre3''){
+                    setTimeout( function(){
+                            (document.getElementById( ''chp_cle_grandeur'' )).focus();
+                    } , 50 );
+                }
                 break;
                 
             default:
@@ -32611,10 +33171,10 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     o2+=''<div id="vv_modifier_actif_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''">'';
                     o2+=''<input type="range" id="che_actif_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_ouinon" min="0" max="1" step="1" value="'' + les_grandeurs_du_parametre[i].che_actif_grandeur + ''">'';
                     /*  */
-                    o2+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_actif_de1('';
+                    o2+=''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_actif_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_actif_de1('';
                     o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                     o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                    o2+=''))))" title="modifier">💾</button>'';
+                    o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                     o2+=''</div>'';
                     o2+=''</td>'';
                     /*
@@ -32625,10 +33185,10 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         o2+=''<div id="vv_modifier_verouillee_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''">'';
                         o2+=''<input type="range" id="che_verouillee_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_ouinon" min="0" max="1" step="1" value="'' + les_grandeurs_du_parametre[i].che_verouillee_grandeur + ''">'';
                         /*  */
-                        o2+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_verouillee_de1('';
+                        o2+=''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_verouillee_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_verouillee_de1('';
                         o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                         o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                        o2+=''))))" title="modifier">💾</button>'';
+                        o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                         o2+=''</div>'';
                         o2+=''</td>'';
                     }
@@ -32639,16 +33199,18 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     /* clé */
                     o2+=''<div id="vv_modifier_la_cle_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''">'';
                     /*  */
-                    o2+=''  <button style="" class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_la_cle_de1('';
+                    o2+=''  <button style="" class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_cle_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),m1(n1('' + this.moi + ''),f1(modifier_la_cle_de1('';
                     o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                     o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                    o2+=''))))" title="modifier">💾</button>'';
+                    o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                     /*  */
                     o2+=''<input type="text" class="yy_input1" size="15" maxlength="64" id="chp_cle_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="" value="'' + les_grandeurs_du_parametre[i].chp_cle_grandeur + ''"'';
                     if(les_grandeurs_du_parametre[i].chc_couleur_texte_grandeur !== null
                            && les_grandeurs_du_parametre[i].chc_couleur_fond_grandeur !== null
                     ){
-                        o2+='' style="background:'' + les_grandeurs_du_parametre[i].chc_couleur_fond_grandeur + '';color:'' + les_grandeurs_du_parametre[i].chc_couleur_texte_grandeur + ''"'';
+                        o2+='' style="background:'' + les_grandeurs_du_parametre[i].chc_couleur_fond_grandeur + '';color:'' + les_grandeurs_du_parametre[i].chc_couleur_texte_grandeur + '';width:calc(95% - 3*var(--h_mini_but));"'';
+                    }else{
+                        o2+='' style="width:calc(95% - 3*var(--h_mini_but));"'';
                     }
                     o2+='' />'';
                     /*  */
@@ -32663,11 +33225,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     o2+=''nom_du_champ_a_modifier(chp_cle_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + '')'';
                     o2+=''format_palette(2_couleurs)'';
                     o2+='')))">'' + this.__ig1.les_svg.palette + ''</button>'';
-                    o2+=''  <div class="yy_b1 yy__4" rev_clic1="m1(n1(__fnt1),f1(raz_zone_couleur2('';
+                    o2+=''  <button class="yy_b1 yy__4" rev_clic1="m1(n1(__fnt1),f1(raz_zone_couleur2('';
                     o2+=''nom_du_champ1(chc_couleur_fond_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + '')'';
                     o2+=''nom_du_champ2(chc_couleur_texte_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + '')'';
                     o2+=''nom_du_champ_a_modifier(chp_cle_grandeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + '')'';
-                    o2+='')))" >x</div>'';
+                    o2+='')))" >x</button>'';
                     o2+=''</div>'';
                     /*  */
                     o2+=''</div>'';
@@ -32716,14 +33278,14 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     }else if(genre_de_la_grandeur === 6){
                                         o2+=''<textarea id="'' + nom_d_val + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''">'' + valeur_de_val.replace( /\\\\/g , ''\\'' ).replace( /\\\''/g , ''\'''' ).replace( /¶LF¶/g , ''\n'' ).replace( /¶CR¶/g , ''\r'' ).replace( /¶CRLF¶/g , ''\r\n'' ) + ''</textarea>'';
                                     }else{
-                                        o2+=''<input type="text" id="'' + nom_d_val + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="" value="'' + valeur_de_val.replace( /\\\\/g , ''\\'' ).replace( /\\\''/g , ''\'''' ) + ''" />'';
+                                        o2+=''<input type="text" id="'' + nom_d_val + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_input1" value="'' + valeur_de_val.replace( /\\\\/g , ''\\'' ).replace( /\\\''/g , ''\'''' ).replace( /"/g , ''&quot;'' ) + ''" />'';
                                     }
                                     les_grandeurs_du_parametre[i][''valeur_de_val'']=valeur_de_val;
                                     /*  */
-                                    o2+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + j + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
+                                    o2+=''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + j + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
                                     o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                                     o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                                    o2+=''))))" title="modifier">💾</button>'';
+                                    o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                                     /*  */
                                     o2+=''</div>'';
                                     o2+=''</td>'';
@@ -32749,18 +33311,18 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                     /* debugger */
                                     o2+=''<div id="vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + k + ''">'';
                                     /*  */
-                                    o2+=''<input type="hidden" id="__le_nom_de_la_valeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + k + ''" class="" value="'' + le_tableau_parametre[k].nom_du_parametre + ''" />'';
+                                    o2+=''<input type="hidden" id="__le_nom_de_la_valeur_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + k + ''" class="yy_input1" value="'' + le_tableau_parametre[k].nom_du_parametre + ''" />'';
                                     let genre_de_la_grandeur=le_tableau_parametre[k].genre_du_parametre;
                                     if(genre_de_la_grandeur === 5){
                                         o2+=''<input type="range" id="'' + le_tableau_parametre[k].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_ouinon" min="0" max="1" step="1" value="0" />'';
                                     }else{
-                                        o2+=''<input type="text" id="'' + le_tableau_parametre[k].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="" value="" />'';
+                                        o2+=''<input type="text" id="'' + le_tableau_parametre[k].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_input1" value="" />'';
                                     }
                                     /*  */
-                                    o2+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + k + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
+                                    o2+=''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + k + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
                                     o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                                     o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                                    o2+=''))))" title="modifier">💾</button>'';
+                                    o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                                     /*  */
                                     o2+=''</div>'';
                                     o2+=''</td>'';
@@ -32790,13 +33352,13 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                 if(le_tableau_parametre[j].genre_du_parametre === 5){
                                     o2+=''<input type="range" id="'' + le_tableau_parametre[j].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_ouinon" min="0" max="1" step="1" value="0" >'';
                                 }else{
-                                    o2+=''<input type="text" id="'' + le_tableau_parametre[j].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="" value="" />'';
+                                    o2+=''<input type="text" id="'' + le_tableau_parametre[j].nom_du_parametre + ''_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''" class="yy_input1" style="background:yellow;" value="" />'';
                                 }
                                 /*  */
-                                o2+=''<button class="yy_b1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + j + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
+                                o2+=''<button class="yy_svg1 yy__3" rev_clic1="fo1(co1(vv_modifier_la_valeur_de_'' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''_'' + j + ''),m1(n1('' + this.moi + ''),f1(modifier_la_valeur_de1('';
                                 o2+=''chi_id_grandeur('' + les_grandeurs_du_parametre[i].chi_id_grandeur + ''),'';
                                 o2+=''chi_id_parametre('' + tup.T0_chi_id_parametre + '')'';
-                                o2+=''))))" title="modifier">💾</button>'';
+                                o2+=''))))" title="modifier">'' + this.__ig1.les_svg.editer + ''</button>'';
                                 /*  */
                                 o2+=''</div>'';
                                 o2+=''</td>'';
@@ -32859,11 +33421,17 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                     o2+=''vous pouvez supprimer ce paramétrage'';
                     o2+=''</button>'';
                 }
+                o2+='''';
+                if(les_grandeurs_du_parametre.length >= 1){
+                    o2+=''<div>'';
+                    for(let i in les_grandeurs_du_parametre){
+                        o2+=les_grandeurs_du_parametre[i].chi_id_grandeur + '','' + les_grandeurs_du_parametre[i].chp_cle_grandeur + ''<br />'';
+                    }
+                    o2+=''</div>'';
+                }
             }
         }
-        if(o2 !== ''''){
-            o2+=''<div class="yy__bdp1"></div>'';
-        }
+        o2+=''<div class="yy__bdp1"></div>'';
         document.getElementById( ''vv_ecran_visualisation_zone_complement'' ).innerHTML=o2;
         if(this.__ig1.__decallage_page_avant_envoi > 0){
             try{
@@ -33213,7 +33781,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         ("__actif",tt1224.__xva[i].T0_che_actif_grandeur),
                         ("__couleur_texte",tt1224.__xva[i].T0_chc_couleur_texte_grandeur),
                         ("__couleur_fond",tt1224.__xva[i].T0_chc_couleur_fond_grandeur),
-                        ("__liste_des_parametres",[])
+                        ("__liste_des_parametres",[]),
+                        ("__parametre",chx_parametre_grandeur)
                      )
                   ),
                   choix(
@@ -35745,7 +36314,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                 "__actif" : tt1224.__xva[i].T0_che_actif_grandeur ,
                 "__couleur_texte" : tt1224.__xva[i].T0_chc_couleur_texte_grandeur ,
                 "__couleur_fond" : tt1224.__xva[i].T0_chc_couleur_fond_grandeur ,
-                "__liste_des_parametres" : []
+                "__liste_des_parametres" : [] ,
+                "__parametre" : chx_parametre_grandeur
             };
             if(tt1224.__xva[i].T0_cht_rev_grandeur !== ''0''){
                 let objt=this.__ig1.__rev1.t2m( tt1224.__xva[i].T0_cht_rev_grandeur );
@@ -48037,26 +48607,26 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
    nom_classe(sources2),
    contenu(
       #(
-        =========================================================================================================
+        =========================== extrait =========================================================================
       ),
       méthode(
          definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
          contenu(
-            affecte(tableau(nomt(criteres_xxxx),p(''T0_che_est_fragment_source'')),0),
+            affecte(tableau(nomt(criteres_xxxx),p(''T0_che_est_extrait_source'')),0),
             affecte(tableau(nomt(criteres_xxxx),p(''T0_che_autorisation_globale_source'')),0),
-            affecte(tableau(nomt(criteres_xxxx),p(''T0_che_pour_util_source'')),1),
+            #( criteres_xxxx[''T0_che_pour_util_source'']=1; ),
             affecte(tableau(nomt(criteres_xxxx),p(''T0_che_binaire_source'')),0)
          )
       )
    )
 )','class sources2{
     /*
-      =============================================================================================================
+      =========================== extrait =========================================================================
     */
     ajoute_criteres_sous_liste2( criteres_xxxx ){
-        criteres_xxxx[''T0_che_est_fragment_source'']=0;
+        criteres_xxxx[''T0_che_est_extrait_source'']=0;
         criteres_xxxx[''T0_che_autorisation_globale_source'']=0;
-        criteres_xxxx[''T0_che_pour_util_source'']=1;
+        /* criteres_xxxx[''T0_che_pour_util_source'']=1; */
         criteres_xxxx[''T0_che_binaire_source'']=0;
     }
 }','0',NULL,NULL,'0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
@@ -51102,7 +51672,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
    nom_classe(travaux1),
    contenu(
       #(
-        =========================================================================================================
+        =========================== extrait =========================================================================
       ),
       méthode(
          definition(nom(lancer_la_compilation),asynchrone(),argument(mat),argument(d)),
@@ -51278,8 +51848,9 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                        obj(
                                           #(
                                             on ne prend que 50 travaux par projet pour ne pas bloquer les autres
+                                            en file d''attente : 20001
                                           ),
-                                          ("T0_chp_etat_travail",''en_file_d_attente''),
+                                          ("T0_chx_etat_travail",20001),
                                           (
                                              "quantitee",
                                              #( 5 ),
@@ -51308,7 +51879,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                           )
                                        )
                                     ),
-                                    #( this.__ig1.ma_trace1( ''tt1400.__xva.length='' + tt1400.__xva.length ); ),
+                                    #( en cours : 20004 ),
                                     boucle(
                                        initialisation(declare_variable(i,0)),
                                        condition(inf(i,tt1400.__xva.length)),
@@ -51328,7 +51899,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                              criteres_1401_0,
                                              obj(
                                                 ("c_chi_id_travail",tableau(nomt(tt1400.__xva[i]),p(''T0_chi_id_travail''))),
-                                                ("n_chp_etat_travail",''en_cours''),
+                                                ("n_chx_etat_travail",20004),
                                                 (
                                                    "n_cht_log_travail",
                                                    appelf(
@@ -51467,11 +52038,14 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                          )
                                                       )
                                                    ),
+                                                   #(
+                                                     ko_termine : 20003
+                                                   ),
                                                    declare_variable(
                                                       criteres_1401,
                                                       obj(
                                                          ("c_chi_id_travail",tableau(nomt(tt1400.__xva[i]),p(''T0_chi_id_travail''))),
-                                                         ("n_chp_etat_travail",''ko_termine''),
+                                                         ("n_chx_etat_travail",20003),
                                                          (
                                                             "n_cht_log_travail",
                                                             appelf(
@@ -51520,7 +52094,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                              )
                                           ),
                                           declare_variable(heure_fin_travail,appelf(element(performance),nomf(now),p())),
-                                          declare_variable(etat_travail,''ok_termine''),
+                                          #( ok_termine ),
+                                          declare_variable(etat_travail,20002),
                                           declare_variable(
                                              duree,
                                              divi(
@@ -51538,7 +52113,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                                 condition(supeg(duree,3000)),
                                                 alors(
                                                    #( un travail qui dure 3 secondes doit être signalé ),
-                                                   affecte(etat_travail,''ok_mais_avertissement''),
+                                                   affecte(
+                                                      etat_travail,
+                                                      #( ok_mais_avertissement ),
+                                                      20005
+                                                   ),
                                                    affectop(''+='',cht_log_travail,''duree_superieure_a_3000_ms()'')
                                                 )
                                              )
@@ -51558,7 +52137,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                              obj(
                                                 #(  ),
                                                 ("c_chi_id_travail",tableau(nomt(tt1400.__xva[i]),p(''T0_chi_id_travail''))),
-                                                ("n_chp_etat_travail",etat_travail),
+                                                ("n_chx_etat_travail",etat_travail),
                                                 ("n_cht_log_travail",cht_log_travail),
                                                 ("n_chn_duree_travail",duree)
                                              )
@@ -51705,7 +52284,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                criteres_1404,
                obj(
                   #(  ),
-                  ("chp_etat_travail",''ok_termine'')
+                  (
+                     "chx_etat_travail",
+                     #( ''ok_termine'' ),
+                     20002
+                  )
                )
             ),
             declare_variable(
@@ -51904,7 +52487,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         criteres_1401,
                         obj(
                            ("c_chi_id_travail",chi_id_travail),
-                           ("n_chp_etat_travail",''ko_termine''),
+                           (
+                              "n_chx_etat_travail",
+                              #( ko_termine ),
+                              20003
+                           ),
                            (
                               "n_cht_log_travail",
                               appelf(
@@ -51943,7 +52530,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                )
             ),
             declare_variable(heure_fin_travail,appelf(element(performance),nomf(now),p())),
-            declare_variable(etat_travail,''ok_termine''),
+            declare_variable(
+               etat_travail,
+               #( ''ok_termine'' ),
+               20002
+            ),
             declare_variable(
                duree,
                divi(
@@ -51961,7 +52552,11 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                   condition(supeg(duree,3000)),
                   alors(
                      #( un travail qui dure 3 secondes doit être signalé ),
-                     affecte(etat_travail,''ok_mais_avertissement''),
+                     affecte(
+                        etat_travail,
+                        #( ''ok_mais_avertissement'' ),
+                        20005
+                     ),
                      affectop(''+='',cht_log_travail,''duree_superieure_a_3000_ms()'')
                   )
                )
@@ -51971,7 +52566,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                obj(
                   #(  ),
                   ("c_chi_id_travail",chi_id_travail),
-                  ("n_chp_etat_travail",etat_travail),
+                  ("n_chx_etat_travail",etat_travail),
                   ("n_cht_log_travail",cht_log_travail),
                   ("n_chn_duree_travail",duree)
                )
@@ -51994,7 +52589,7 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
    )
 )','class travaux1{
     /*
-      =============================================================================================================
+      =========================== extrait =========================================================================
     */
     async lancer_la_compilation( mat , d ){
         /*
@@ -52076,19 +52671,20 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         let criteres_1400={
                              /*
                               on ne prend que 50 travaux par projet pour ne pas bloquer les autres
+                              en file d''attente : 20001
                              */
-                            "T0_chp_etat_travail" : ''en_file_d_attente'' ,
+                            "T0_chx_etat_travail" : 20001 ,
                             "quantitee" : /* 5 */50
                         };
                         let tt1400=await this.__ig1.sql_iij(
                         /*sql_inclure_deb*/ /*#
                         SELECT 
                         `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-                        `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur`
+                        `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`chx_etat_travail`
                          FROM b1.tbl_travaux T0
                          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
                         
-                        WHERE (`T0`.`chp_etat_travail` = :T0_chp_etat_travail) 
+                        WHERE (   `T0`.`chx_etat_travail` = :T0_chx_etat_travail) 
                         ORDER BY `T0`.`chi_id_travail` ASC  
                         LIMIT :quantitee OFFSET 0 
                         ;
@@ -52098,21 +52694,21 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                         if(tt1400.__xst !== __xsu){
                             return({"__xst" : __xer ,"__xme" : tt1400.__xme});
                         }
-                        /* this.__ig1.ma_trace1( ''tt1400.__xva.length='' + tt1400.__xva.length ); */
+                        /* en cours : 20004 */
                         for( let i=0 ; i < tt1400.__xva.length ; i++ ){
                             __dbn=new Database( chemin_bdd_1 , {"create" : false} );
                             let criteres_1401_0={
                                 "c_chi_id_travail" : tt1400.__xva[i][''T0_chi_id_travail''] ,
-                                "n_chp_etat_travail" : ''en_cours'' ,
+                                "n_chx_etat_travail" : 20004 ,
                                 "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                                 "n_chn_duree_travail" : 0
                             };
                             let tt1401_0=await this.__ig1.sql_iij(
                             /*sql_inclure_deb*/ /*#
                             UPDATE b1.tbl_travaux SET 
-                               `chp_etat_travail` = :n_chp_etat_travail , 
                                `cht_log_travail` = :n_cht_log_travail , 
-                               `chn_duree_travail` = :n_chn_duree_travail
+                               `chn_duree_travail` = :n_chn_duree_travail , 
+                               `chx_etat_travail` = :n_chx_etat_travail
                             WHERE `chi_id_travail` = :c_chi_id_travail ;
                             */
                             /*sql_inclure_fin*/ 1401 , criteres_1401_0 , __dbn );
@@ -52162,18 +52758,21 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                             }
                             if(ret.__xst !== __xsu){
                                 __dbn=new Database( chemin_bdd_1 , {"create" : false} );
+                                /*
+                                  ko_termine : 20003
+                                */
                                 let criteres_1401={
                                     "c_chi_id_travail" : tt1400.__xva[i][''T0_chi_id_travail''] ,
-                                    "n_chp_etat_travail" : ''ko_termine'' ,
+                                    "n_chx_etat_travail" : 20003 ,
                                     "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                                     "n_chn_duree_travail" : 0
                                 };
                                 let tt1401=await this.__ig1.sql_iij(
                                 /*sql_inclure_deb*/ /*#
                                 UPDATE b1.tbl_travaux SET 
-                                   `chp_etat_travail` = :n_chp_etat_travail , 
                                    `cht_log_travail` = :n_cht_log_travail , 
-                                   `chn_duree_travail` = :n_chn_duree_travail
+                                   `chn_duree_travail` = :n_chn_duree_travail , 
+                                   `chx_etat_travail` = :n_chx_etat_travail
                                 WHERE `chi_id_travail` = :c_chi_id_travail ;
                                 */
                                 /*sql_inclure_fin*/ 1401 , criteres_1401 , __dbn );
@@ -52185,28 +52784,29 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
                                 return({"__xst" : __xer ,"__xme" : '' erreur de appel_fonction ['' + this.__ig1.nl2() + '']''});
                             }
                             let heure_fin_travail=performance.now();
-                            let etat_travail=''ok_termine'';
+                            /* ok_termine */
+                            let etat_travail=20002;
                             let duree=parseInt( (heure_fin_travail - heure_debut_travail) * 1000 , 10 ) / 1000;
                             let cht_log_travail=''statut(OK),executer_job_cron('' + duree + '')'';
                             if(duree >= 3000){
                                 /* un travail qui dure 3 secondes doit être signalé */
-                                etat_travail=''ok_mais_avertissement'';
+                                etat_travail=/* ok_mais_avertissement */20005;
                                 cht_log_travail+=''duree_superieure_a_3000_ms()'';
                             }
                             __dbn=new Database( chemin_bdd_1 , {"create" : false} );
                             let criteres_1401={
                                  /*  */
                                 "c_chi_id_travail" : tt1400.__xva[i][''T0_chi_id_travail''] ,
-                                "n_chp_etat_travail" : etat_travail ,
+                                "n_chx_etat_travail" : etat_travail ,
                                 "n_cht_log_travail" : cht_log_travail ,
                                 "n_chn_duree_travail" : duree
                             };
                             let tt1401=await this.__ig1.sql_iij(
                             /*sql_inclure_deb*/ /*#
                             UPDATE b1.tbl_travaux SET 
-                               `chp_etat_travail` = :n_chp_etat_travail , 
                                `cht_log_travail` = :n_cht_log_travail , 
-                               `chn_duree_travail` = :n_chn_duree_travail
+                               `chn_duree_travail` = :n_chn_duree_travail , 
+                               `chx_etat_travail` = :n_chx_etat_travail
                             WHERE `chi_id_travail` = :c_chi_id_travail ;
                             */
                             /*sql_inclure_fin*/ 1401 , criteres_1401 , __dbn );
@@ -52273,14 +52873,14 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_de_travail );
         let criteres_1404={
              /*  */
-            "chp_etat_travail" : ''ok_termine''
+            "chx_etat_travail" : /* ''ok_termine'' */20002
         };
         let tt1404=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         meta(ne_pas_tester_les_dependances_de_suppression(1))
         
         DELETE FROM b1.tbl_travaux
-        WHERE `chp_etat_travail` = :chp_etat_travail
+        WHERE `chx_etat_travail` = :chx_etat_travail
         */
         /*sql_inclure_fin*/ 1404 , criteres_1404 , __db1 );
         if(tt1404.__xst !== __xsu){
@@ -52331,8 +52931,8 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         /*sql_inclure_deb*/ /*#
         SELECT 
         `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , 
-        `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+        `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , `T0`.`cht_utilisateur_travail` , 
+        `T0`.`chn_duree_travail` , `T0`.`chx_etat_travail`
          FROM b1.tbl_travaux T0
          LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chx_acces_utilisateur = T0.chx_utilisateur_travail
         
@@ -52366,43 +52966,44 @@ sup(this.donnees_retournees.chi_id_projet,0)','this.donnees_retournees.chi_id_pr
         if(ret.__xst !== __xsu){
             let criteres_1401={
                 "c_chi_id_travail" : chi_id_travail ,
-                "n_chp_etat_travail" : ''ko_termine'' ,
+                "n_chx_etat_travail" : /* ko_termine */20003 ,
                 "n_cht_log_travail" : JSON.stringify( this.__ig1.donnees_retournees.__xsi , null , 2 ) ,
                 "n_chn_duree_travail" : 0
             };
             let tt1401=await this.__ig1.sql_iij(
             /*sql_inclure_deb*/ /*#
             UPDATE b1.tbl_travaux SET 
-               `chp_etat_travail` = :n_chp_etat_travail , 
                `cht_log_travail` = :n_cht_log_travail , 
-               `chn_duree_travail` = :n_chn_duree_travail
+               `chn_duree_travail` = :n_chn_duree_travail , 
+               `chx_etat_travail` = :n_chx_etat_travail
             WHERE `chi_id_travail` = :c_chi_id_travail ;
             */
             /*sql_inclure_fin*/ 1401 , criteres_1401 , __db1 );
             return({"__xst" : __xer ,"__xme" : '' erreur de appel_fonction ['' + this.__ig1.nl2() + '']''});
         }
         let heure_fin_travail=performance.now();
-        let etat_travail=''ok_termine'';
+        /* ''ok_termine'' */
+        let etat_travail=20002;
         let duree=parseInt( (heure_fin_travail - heure_debut_travail) * 1000 , 10 ) / 1000;
         let cht_log_travail=''statut(OK),executer_job_cron('' + duree + '')'';
         if(duree >= 3000){
             /* un travail qui dure 3 secondes doit être signalé */
-            etat_travail=''ok_mais_avertissement'';
+            etat_travail=/* ''ok_mais_avertissement'' */20005;
             cht_log_travail+=''duree_superieure_a_3000_ms()'';
         }
         let criteres_1401={
              /*  */
             "c_chi_id_travail" : chi_id_travail ,
-            "n_chp_etat_travail" : etat_travail ,
+            "n_chx_etat_travail" : etat_travail ,
             "n_cht_log_travail" : cht_log_travail ,
             "n_chn_duree_travail" : duree
         };
         let tt1401=await this.__ig1.sql_iij(
         /*sql_inclure_deb*/ /*#
         UPDATE b1.tbl_travaux SET 
-           `chp_etat_travail` = :n_chp_etat_travail , 
            `cht_log_travail` = :n_cht_log_travail , 
-           `chn_duree_travail` = :n_chn_duree_travail
+           `chn_duree_travail` = :n_chn_duree_travail , 
+           `chx_etat_travail` = :n_chx_etat_travail
         WHERE `chi_id_travail` = :c_chi_id_travail ;
         */
         /*sql_inclure_fin*/ 1401 , criteres_1401 , __db1 );
@@ -52506,7 +53107,7 @@ INSERT INTO tbl_bdds (  chi_id_basedd ,  chp_rev_travail_basedd ,  chp_fournisse
    genre_meta(base_de_données),
    default_charset(''utf8mb4''),
    collate(''utf8mb4_unicode_ci''),
-   transform_base_sur_svg(translate(108.5,-9.5))
+   transform_base_sur_svg(translate(-533.5,-146.5))
 ),
 créer_table(
    nom_de_la_table(''tbl_projets''),
@@ -54465,6 +55066,24 @@ créer_table(
             typologie(chn),
             genre(21)
          )
+      ),
+      champ(
+         nom_du_champ(''chx_etat_travail''),
+         espece_du_champ(INTEGER),
+         references(tbl_grandeurs,chi_id_grandeur),
+         a_une_valeur_par_defaut(1),
+         la_valeur_par_defaut_est_caractere(0),
+         valeur_par_defaut(NULL),
+         meta(
+            genre_meta(champ),
+            nom_du_champ(''chx_etat_travail''),
+            nom_bref_du_champ(''état''),
+            libelle_du_champ(''état''),
+            libelle_grandeur(''état''),
+            chi_id_parametre(''10001''),
+            typologie(chx),
+            genre(8)
+         )
       )
    )
 ),
@@ -55416,24 +56035,6 @@ choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
          )
       ),
       champ(
-         nom_du_champ(''chp_parametres_utilisateur''),
-         espece_du_champ(TEXT),
-         longueur_du_champ(10.200),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_parametres_utilisateur''),
-            nom_bref_du_champ(''parametres''),
-            libelle_du_champ(''parametres''),
-            entete_distant_du_champ(''parametres utilisateur''),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
-         )
-      ),
-      champ(
          nom_du_champ(''chi_compteur1_utilisateur''),
          espece_du_champ(INTEGER),
          non_nulle(1),
@@ -55927,7 +56528,6 @@ WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00
       champ(`T0`,`chi_id_utilisateur`),
       champ(`T0`,`chp_nom_de_connexion_utilisateur`),
       champ(`T0`,`chp_mot_de_passe_utilisateur`),
-      champ(`T0`,`chp_parametres_utilisateur`),
       champ(`T0`,`chi_compteur1_utilisateur`),
       champ(`T0`,`chx_acces_utilisateur`),
       champ(`T1`,`chp_nom_acces`)
@@ -55943,8 +56543,8 @@ WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00
    ),
    conditions(egal(champ(`T0`,`chi_id_utilisateur`),(:T0_chi_id_utilisateur)))
 )  ','SELECT 
-`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chp_parametres_utilisateur` , `T0`.`chi_compteur1_utilisateur` , 
-`T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces`
+`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chi_compteur1_utilisateur` , `T0`.`chx_acces_utilisateur` , 
+`T1`.`chp_nom_acces`
  FROM b1.tbl_utilisateurs T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_utilisateur
 
@@ -56184,7 +56784,6 @@ LIMIT :quantitee OFFSET :debut
       champ(`T0`,`chi_id_utilisateur`),
       champ(`T0`,`chp_nom_de_connexion_utilisateur`),
       champ(`T0`,`chp_mot_de_passe_utilisateur`),
-      champ(`T0`,`chp_parametres_utilisateur`),
       champ(`T0`,`chi_compteur1_utilisateur`),
       champ(`T0`,`che__nur_utilisateur`),
       champ(`T0`,`chd__dtm_utilisateur`),
@@ -56204,9 +56803,8 @@ LIMIT :quantitee OFFSET :debut
    ),
    conditions(egal(champ(`T0`,`chi_id_utilisateur`),:T0_chi_id_utilisateur))
 )  ','SELECT 
-`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chp_parametres_utilisateur` , `T0`.`chi_compteur1_utilisateur` , 
-`T0`.`che__nur_utilisateur` , `T0`.`chd__dtm_utilisateur` , `T0`.`chd__dtc_utilisateur` , `T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces` , 
-`T0`.`che_actif_utilisateur`
+`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chi_compteur1_utilisateur` , `T0`.`che__nur_utilisateur` , 
+`T0`.`chd__dtm_utilisateur` , `T0`.`chd__dtc_utilisateur` , `T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces` , `T0`.`che_actif_utilisateur`
  FROM b1.tbl_utilisateurs T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_utilisateur
 
@@ -59591,14 +60189,24 @@ WHERE `chi_id_projet` = :c_chi_id_projet ;',NULL,'0','2000-01-01 00:00:00.000','
    valeurs(
       champ(`T0`,`chi_id_travail`),
       champ(`T0`,`chp_resume_travail`),
-      champ(`T0`,`cht_rev_travail`),
-      champ(`T0`,`chx_utilisateur_travail`),
-      champ(`T0`,`chd_dtc_travail`),
+      champ(`T0`,`chx_etat_travail`),
       champ(`T1`,`chp_nom_de_connexion_utilisateur`),
-      champ(`T0`,`chp_etat_travail`),
+      champ(`T0`,`chx_utilisateur_travail`),
+      champ(`T0`,`cht_rev_travail`),
       champ(`T0`,`chx_projet_travail`),
-      champ(`T0`,`cht_utilisateur_travail`),
       champ(`T0`,`chn_duree_travail`)
+   ),
+   champs_combinaison_liste(
+      (
+         #(),
+         entete_liste(''résumé / état / utilisateur''),
+         format_colonne(''text-align: center; overflow-wrap: break-word;''),
+         format_entete(''min-width: 24em;''),
+         utiliser(champ(`T0`,`chp_resume_travail`)),
+         utiliser(htm_pref(''<br />''),champ(`T0`,`chx_etat_travail`)),
+         utiliser(htm_pref(''<br />(''),champ(`T0`,`chx_utilisateur_travail`),htm_post('') '')),
+         utiliser(champ(`T1`,`chp_nom_de_connexion_utilisateur`))
+      )
    ),
    provenance(
       table_reference(
@@ -59617,7 +60225,7 @@ WHERE `chi_id_projet` = :c_chi_id_projet ;',NULL,'0','2000-01-01 00:00:00.000','
          egal(champ(`T0`,`chx_utilisateur_travail`),:T0_chx_utilisateur_travail),
          comme(champ(`T0`,`chd_dtc_travail`),:T0_chd_dtc_travail),
          comme(champ(`T1`,`chp_nom_de_connexion_utilisateur`),:T1_chp_nom_de_connexion_utilisateur),
-         comme(champ(`T0`,`chp_etat_travail`),:T0_chp_etat_travail),
+         egal(champ(`T0`,`chx_etat_travail`),:T0_chx_etat_travail),
          supegal(champ(`T0`,`chn_duree_travail`),:T0_chn_duree_travail)
       )
    ),
@@ -59626,8 +60234,8 @@ WHERE `chi_id_projet` = :c_chi_id_projet ;',NULL,'0','2000-01-01 00:00:00.000','
       limité_à(quantité(:quantitee),début(:debut))
    )
 )  ','SELECT 
-`T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-`T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+`T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`chx_etat_travail` , `T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_utilisateur_travail` , 
+`T0`.`cht_rev_travail` , `T0`.`chx_projet_travail` , `T0`.`chn_duree_travail`
  FROM b1.tbl_travaux T0
  LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
 
@@ -59637,7 +60245,7 @@ WHERE (`T0`.`chi_id_travail` = :T0_chi_id_travail
    AND `T0`.`chx_utilisateur_travail` = :T0_chx_utilisateur_travail
    AND `T0`.`chd_dtc_travail` LIKE :T0_chd_dtc_travail
    AND `T1`.`chp_nom_de_connexion_utilisateur` LIKE :T1_chp_nom_de_connexion_utilisateur
-   AND `T0`.`chp_etat_travail` LIKE :T0_chp_etat_travail
+   AND `T0`.`chx_etat_travail` = :T0_chx_etat_travail
    AND `T0`.`chn_duree_travail` >= :T0_chn_duree_travail) 
 ORDER BY `T0`.`chi_id_travail` DESC  
 LIMIT :quantitee OFFSET :debut 
@@ -59650,12 +60258,12 @@ LIMIT :quantitee OFFSET :debut
       champ(`T0`,`chx_utilisateur_travail`),
       champ(`T0`,`chd_dtc_travail`),
       champ(`T1`,`chp_nom_de_connexion_utilisateur`),
-      champ(`T0`,`chp_etat_travail`),
       champ(`T0`,`chx_projet_travail`),
       champ(`T1`,`chx_acces_utilisateur`),
       champ(`T0`,`cht_log_travail`),
       champ(`T0`,`cht_utilisateur_travail`),
-      champ(`T0`,`chn_duree_travail`)
+      champ(`T0`,`chn_duree_travail`),
+      champ(`T0`,`chx_etat_travail`)
    ),
    provenance(
       table_reference(
@@ -59669,8 +60277,8 @@ LIMIT :quantitee OFFSET :debut
    conditions(egal(champ(`T0`,`chi_id_travail`),:T0_chi_id_travail))
 )  ','SELECT 
 `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-`T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , 
-`T0`.`cht_utilisateur_travail` , `T0`.`chn_duree_travail`
+`T1`.`chp_nom_de_connexion_utilisateur` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`cht_log_travail` , `T0`.`cht_utilisateur_travail` , 
+`T0`.`chn_duree_travail` , `T0`.`chx_etat_travail`
  FROM b1.tbl_travaux T0
  LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chx_acces_utilisateur = T0.chx_utilisateur_travail
 
@@ -59682,10 +60290,10 @@ WHERE `T0`.`chi_id_travail` = :T0_chi_id_travail
       affecte(champ(`cht_rev_travail`),:n_cht_rev_travail),
       affecte(champ(`chx_utilisateur_travail`),:n_chx_utilisateur_travail),
       affecte(champ(`cht_utilisateur_travail`),:n_cht_utilisateur_travail),
-      affecte(champ(`chp_etat_travail`),:n_chp_etat_travail),
       affecte(champ(`cht_log_travail`),:n_cht_log_travail),
       affecte(champ(`chn_duree_travail`),:n_chn_duree_travail),
-      affecte(champ(`chx_projet_travail`),session(chi_id_projet))
+      affecte(champ(`chx_projet_travail`),session(chi_id_projet)),
+      affecte(champ(`chx_etat_travail`),:n_chx_etat_travail)
    ),
    provenance(
       table_reference(
@@ -59698,10 +60306,10 @@ WHERE `T0`.`chi_id_travail` = :T0_chi_id_travail
    `cht_rev_travail` = :n_cht_rev_travail , 
    `chx_utilisateur_travail` = :n_chx_utilisateur_travail , 
    `cht_utilisateur_travail` = :n_cht_utilisateur_travail , 
-   `chp_etat_travail` = :n_chp_etat_travail , 
    `cht_log_travail` = :n_cht_log_travail , 
    `chn_duree_travail` = :n_chn_duree_travail , 
-   `chx_projet_travail` = chi_id_projet
+   `chx_projet_travail` = chi_id_projet , 
+   `chx_etat_travail` = :n_chx_etat_travail
 WHERE `chi_id_travail` = :c_chi_id_travail ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_travaux','1'),
 ('1398','tbl_travaux','insert','insérer(
    valeurs(
@@ -59709,9 +60317,9 @@ WHERE `chi_id_travail` = :c_chi_id_travail ;',NULL,'0','2000-01-01 00:00:00.000'
       affecte(champ(`cht_rev_travail`),:cht_rev_travail),
       affecte(champ(`chx_utilisateur_travail`),:chx_utilisateur_travail),
       affecte(champ(`chd_dtc_travail`),:chd_dtc_travail),
-      affecte(champ(`chp_etat_travail`),:chp_etat_travail),
       affecte(champ(`cht_utilisateur_travail`),:cht_utilisateur_travail),
-      affecte(champ(`chx_projet_travail`),session(chi_id_projet))
+      affecte(champ(`chx_projet_travail`),session(chi_id_projet)),
+      affecte(champ(`chx_etat_travail`),:chx_etat_travail)
    ),
    provenance(
       table_reference(
@@ -59726,17 +60334,17 @@ WHERE `chi_id_travail` = :c_chi_id_travail ;',NULL,'0','2000-01-01 00:00:00.000'
     `cht_rev_travail` , 
     `chx_utilisateur_travail` , 
     `chd_dtc_travail` , 
-    `chp_etat_travail` , 
     `cht_utilisateur_travail` , 
-    `chx_projet_travail`
+    `chx_projet_travail` , 
+    `chx_etat_travail`
 ) VALUES (
     :chp_resume_travail , 
     :cht_rev_travail , 
     :chx_utilisateur_travail , 
     :chd_dtc_travail , 
-    :chp_etat_travail , 
     :cht_utilisateur_travail , 
-    chi_id_projet
+    chi_id_projet , 
+    :chx_etat_travail
 );',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_travaux','1'),
 ('1399','tbl_travaux','delete','supprimer(
    provenance(
@@ -59748,16 +60356,15 @@ WHERE `chi_id_travail` = :c_chi_id_travail ;',NULL,'0','2000-01-01 00:00:00.000'
 )  ','DELETE FROM b1.tbl_travaux
 WHERE `chi_id_travail` = :chi_id_travail',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_travaux','1'),
 ('1400','tbl_travaux','select','sélectionner(
-
    valeurs(
       champ(`T0`,`chi_id_travail`),
       champ(`T0`,`chp_resume_travail`),
       champ(`T0`,`cht_rev_travail`),
       champ(`T0`,`chx_utilisateur_travail`),
       champ(`T0`,`chd_dtc_travail`),
-      champ(`T0`,`chp_etat_travail`),
       champ(`T0`,`chx_projet_travail`),
-      champ(`T1`,`chx_acces_utilisateur`)
+      champ(`T1`,`chx_acces_utilisateur`),
+      champ(`T0`,`chx_etat_travail`)
    ),
    provenance(
       table_reference(
@@ -59769,7 +60376,10 @@ WHERE `chi_id_travail` = :chi_id_travail',NULL,'0','2000-01-01 00:00:00.000','20
       )
    ),
    conditions(
-      et(egal(champ(`T0`,`chp_etat_travail`),:T0_chp_etat_travail))
+      et(
+         #(),
+         egal(champ(`T0`,`chx_etat_travail`),:T0_chx_etat_travail)
+      )
    ),
    complements(
       trier_par((champ(`T0`,`chi_id_travail`),croissant())),
@@ -59777,16 +60387,16 @@ WHERE `chi_id_travail` = :chi_id_travail',NULL,'0','2000-01-01 00:00:00.000','20
    )
 )  ','SELECT 
 `T0`.`chi_id_travail` , `T0`.`chp_resume_travail` , `T0`.`cht_rev_travail` , `T0`.`chx_utilisateur_travail` , `T0`.`chd_dtc_travail` , 
-`T0`.`chp_etat_travail` , `T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur`
+`T0`.`chx_projet_travail` , `T1`.`chx_acces_utilisateur` , `T0`.`chx_etat_travail`
  FROM b1.tbl_travaux T0
  LEFT JOIN b1.tbl_utilisateurs T1 ON T1.chi_id_utilisateur = T0.chx_utilisateur_travail
 
-WHERE (`T0`.`chp_etat_travail` = :T0_chp_etat_travail) 
+WHERE ( /* */ `T0`.`chx_etat_travail` = :T0_chx_etat_travail) 
 ORDER BY `T0`.`chi_id_travail` ASC  
 LIMIT :quantitee OFFSET 0 
 ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_travaux','1'),
 ('1401','tbl_travaux','update','modifier(
-   valeurs(affecte(champ(`chp_etat_travail`),:n_chp_etat_travail),affecte(champ(`cht_log_travail`),:n_cht_log_travail),affecte(champ(`chn_duree_travail`),:n_chn_duree_travail)),
+   valeurs(affecte(champ(`cht_log_travail`),:n_cht_log_travail),affecte(champ(`chn_duree_travail`),:n_chn_duree_travail),affecte(champ(`chx_etat_travail`),:n_chx_etat_travail)),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_travaux,alias(),base(b1)))
@@ -59794,9 +60404,9 @@ LIMIT :quantitee OFFSET 0
    ),
    conditions(egal(champ(`chi_id_travail`),:c_chi_id_travail))
 )  ','UPDATE b1.tbl_travaux SET 
-   `chp_etat_travail` = :n_chp_etat_travail , 
    `cht_log_travail` = :n_cht_log_travail , 
-   `chn_duree_travail` = :n_chn_duree_travail
+   `chn_duree_travail` = :n_chn_duree_travail , 
+   `chx_etat_travail` = :n_chx_etat_travail
 WHERE `chi_id_travail` = :c_chi_id_travail ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_travaux','1'),
 ('1402',NULL,'select','sélectionner(
    valeurs(
@@ -59845,16 +60455,17 @@ supprimer(
 DELETE FROM b1.tbl_travaux',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_travaux','1'),
 ('1404',NULL,'delete','#(meta(ne_pas_tester_les_dependances_de_suppression(1))),
 supprimer(
+   valeurs(),
    provenance(
       table_reference(
          source(nom_de_la_table(tbl_travaux,base(b1)))
       )
    ),
-   conditions(egal(champ(`chp_etat_travail`),:chp_etat_travail))
+   conditions(egal(champ(`chx_etat_travail`),:chx_etat_travail))
 )  ','/*meta(ne_pas_tester_les_dependances_de_suppression(1))*/
 
 DELETE FROM b1.tbl_travaux
-WHERE `chp_etat_travail` = :chp_etat_travail',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_travaux','1'),
+WHERE `chx_etat_travail` = :chx_etat_travail',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_travaux','1'),
 ('1405','tbl_requetes','select','sélectionner(
    valeurs(
       champ(`T0`,`chi_id_requete`),
@@ -60470,17 +61081,23 @@ WHERE `T0`.`chp_nom_source` IN (:T0_chp_nom_source)
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_parametres offset 0 (1) */
+/*================================================================================ DEBUT BLOC TABLE tbl_parametres offset 0 (2) */
 INSERT INTO tbl_parametres (  chi_id_parametre ,  chp_cle_parametre ,  chp_nom_parametre ,  cht_commentaire_parametre ,  cht_rev_parametre ,  cht_ordre_parametre ,  che_pour_admin_parametre ,  chd__dtc_parametre ,  chd__dtm_parametre ,  che__nur_parametre ) VALUES
-('10000','ne_pas_supprimer','ne pas supprimer','ceci est un paramètre non utilisé pour initialiser les indices à 10000','#()','20000','1','2026-10-12 14:57:33.862','2026-10-12 14:57:33.862','14');
+('10000','ne_pas_supprimer','ne pas supprimer','ceci est un paramètre non utilisé pour initialiser les indices à 10000','#()','20000','1','2026-10-12 14:57:33.862','2026-10-12 14:57:33.862','14'),
+('10001','travail_etat','travail_etat',NULL,'#()','20005,20004,20003,20002,20001','0','2026-12-18 11:17:27.225','2026-12-18 11:17:27.225','0');
 /*================================================================================ FIN BLOC TABLE tbl_parametres offset 0 */
 
 
 /*========================================================================================================================*/
 
-/*================================================================================ DEBUT BLOC TABLE tbl_grandeurs offset 0 (1) */
+/*================================================================================ DEBUT BLOC TABLE tbl_grandeurs offset 0 (6) */
 INSERT INTO tbl_grandeurs (  chi_id_grandeur ,  chx_parametre_grandeur ,  chp_cle_grandeur ,  cht_rev_grandeur ,  che_actif_grandeur ,  che_verouillee_grandeur ,  chc_couleur_texte_grandeur ,  chc_couleur_fond_grandeur ,  chd__dtc_grandeur ,  chd__dtm_grandeur ,  che__nur_grandeur ) VALUES
-('20000','10000','ne pas supprimer!','0','0','1','yellow','red','2026-08-11 12:38:48.894','2026-08-11 12:38:48.894','0');
+('20000','10000','ne pas supprimer!','0','0','1','yellow','red','2026-08-11 12:38:48.894','2026-08-11 12:38:48.894','0'),
+('20001','10001','en file d''attente','0','0','1',NULL,NULL,'2026-12-18 11:17:56.303','2026-12-18 11:17:56.303','0'),
+('20002','10001','terminé OK','0','0','1','black','lime','2026-12-18 11:18:14.161','2026-12-18 11:18:14.161','0'),
+('20003','10001','terminé KO','0','0','1','yellow','red','2026-12-18 11:18:35.972','2026-12-18 11:18:35.972','0'),
+('20004','10001','en cours','0','0','1','white','blue','2026-12-18 11:34:30.118','2026-12-18 11:34:30.118','0'),
+('20005','10001','ok mais avertissement','0','0','1','white','blueviolet','2026-12-18 11:39:06.650','2026-12-18 11:39:06.650','0');
 /*================================================================================ FIN BLOC TABLE tbl_grandeurs offset 0 */
 
 
@@ -61223,7 +61840,7 @@ sup(this.__ig1.donnees_retournees.chi_id_utilisateur,0)','this.__ig1.donnees_ret
 /*========================================================================================================================*/
 
 /*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (2) */
-INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
-('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa',NULL,'1916','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
-('2','admin','$2a$10$xv.rjW4JKTTCufVo1hMVuuLcUwGkGktjC3vXwdw7XhG/kuT.qh5EW',NULL,'20','2','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','1');
+INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
+('1','dev','$2a$10$aKN2PBwBvSUo94sDqhwKeuRXA9Ca7vV.Rxn0fPm.0MZwlsrnsIsIa','1926','1','2000-01-01 00:00:00','2000-01-01 00:00:00','0','1'),
+('2','admin','$2a$10$xv.rjW4JKTTCufVo1hMVuuLcUwGkGktjC3vXwdw7XhG/kuT.qh5EW','20','2','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','1');
 /*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */

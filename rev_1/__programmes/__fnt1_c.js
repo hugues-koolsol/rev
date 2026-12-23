@@ -249,7 +249,7 @@ class __fnt1{
     /*
       =============================================================================================================
     */
-    html_des_telechargements( fichiers_televerses , che_id_element_televersement , chp_nom_table_televersement , che_bdd_televersement , chp_champ_cle_televersement ){
+    html_des_televersements( fichiers_televerses , che_id_element_televersement , chp_nom_table_televersement , che_bdd_televersement , chp_champ_cle_televersement ){
         let tt='';
         if(fichiers_televerses.length > 0){
             tt+='<table>';
@@ -279,6 +279,7 @@ class __fnt1{
                 if('image/svg+xml' === le_televersement.T0_chp_mime_televersement
                        || 'image/png' === le_televersement.T0_chp_mime_televersement
                        || 'image/gif' === le_televersement.T0_chp_mime_televersement
+                       || 'image/jpeg' === le_televersement.T0_chp_mime_televersement
                 ){
                     tt+='<td>';
                     tt+='<a target="__blank" href="f0?n0=' + le_televersement['T0_chp_nom_du_dossier_televersement'] + le_televersement['T0_chp_nom_fichier_sur_disque_televersement'] + '">';

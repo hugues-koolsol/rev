@@ -1175,8 +1175,43 @@ class __ig1{
         if(!(await this.is_file( chemin_fichier ))){
             /*
               si le fichier n'existe pas on le crée ...
+              remarque il existe des entêtes standardisées : 
+              https://en.wikipedia.org/wiki/List_of_file_signatures
             */
-            await Deno.writeFile( chemin_fichier , new Uint8Array( aaa ) , {"mode" : 0o777 ,"create" : true} );
+            let bbb=new Uint8Array( aaa );
+            if(extension === '.png'){
+                /* png => 89 50 4E 47 0D 0A 1A 0A => 137 80 78 71 13 10 26 10 */
+                if(!(bbb[0] === 137
+                           && bbb[1] === 80
+                           && bbb[2] === 78
+                           && bbb[3] === 71
+                           && bbb[4] === 13
+                           && bbb[5] === 10
+                           && bbb[6] === 26
+                           && bbb[7] === 10)
+                ){
+                    return({"__xst" : __xer ,"__xva" : {"contenu" : 'erreur_dans_serveur(message(\'ce fichier png ne comporte pas les bonnes entêtes\'))'}});
+                }
+            }else if(extension === '.gif'){
+                /* GIF87a => 47 49 46 38 37 61   => 71 73 70 56 55 97 */
+                /* GIF89a => 47 49 46 38 39 61   => 71 73 70 56 57 97 */
+                if(!(bbb[0] === 71
+                               && bbb[1] === 73
+                               && bbb[2] === 70
+                               && bbb[3] === 56
+                               && bbb[4] === 55
+                               && bbb[5] === 97
+                           || bbb[0] === 71
+                               && bbb[1] === 73
+                               && bbb[2] === 70
+                               && bbb[3] === 56
+                               && bbb[4] === 57
+                               && bbb[5] === 97)
+                ){
+                    return({"__xst" : __xer ,"__xva" : {"contenu" : 'erreur_dans_serveur(message(\'ce fichier gif ne comporte pas les bonnes entêtes\'))'}});
+                }
+            }
+            await Deno.writeFile( chemin_fichier , bbb , {"mode" : 0o777 ,"create" : true} );
         }else{
             /*
               ... sinon on ajoute le contenu

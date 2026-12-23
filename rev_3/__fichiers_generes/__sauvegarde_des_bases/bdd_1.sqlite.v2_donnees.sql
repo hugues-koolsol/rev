@@ -47,10 +47,10 @@ INSERT INTO tbl_acces (  chi_id_acces ,  chp_nom_acces ,  chx_groupe_acces ,  ch
 /*========================================================================================================================*/
 
 /*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (3) */
-INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ,  cht_commentaire_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ) VALUES
-('1','dev','$2a$10$lyt0IUaon0O3gBwBE1SFxugWucdF6NwBhpP2oBGDBAfXWiEpArSau',NULL,'144','1','0','1',NULL,'2025-11-08 11:43:00.312','2025-11-08 11:43:00.312'),
-('2','admin','$2a$10$Z6ff6VhYskADIYnPxKmBJeYigip4dMWsExi5d2glHP6GwmwJYDl6y',NULL,'106','2','0','1',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000'),
-('3','u1','$2a$10$9tcW5wIlXLa9Csrgwrl3UeniOzmp54dXfw.cyxp.lsDJV8Jp77ry6',NULL,'1','3','0','1',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000');
+INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ,  cht_commentaire_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ) VALUES
+('1','dev','$2a$10$lyt0IUaon0O3gBwBE1SFxugWucdF6NwBhpP2oBGDBAfXWiEpArSau','146','1','0','1',NULL,'2025-11-08 11:43:00.312','2025-11-08 11:43:00.312'),
+('2','admin','$2a$10$Z6ff6VhYskADIYnPxKmBJeYigip4dMWsExi5d2glHP6GwmwJYDl6y','107','2','0','1',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000'),
+('3','u1','$2a$10$9tcW5wIlXLa9Csrgwrl3UeniOzmp54dXfw.cyxp.lsDJV8Jp77ry6','1','3','0','1',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000');
 /*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */
 
 

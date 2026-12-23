@@ -148,8 +148,8 @@ class parametres1{
             await this.__ig1.file_put_contents( chemin_fichier__liste_des_grandeurs , contenu_fichier__json_des_parametres_de_la_base );
         }catch{
             __db1.close();
-            this.signaler_une_erreur_asynchrone( 'erreur d\'écriture du fichier json des genres [' + this.__ig1.nl2( e ) + ']' );
-            return({"__xst" : __xer ,"__xme" : 'erreur d\'écriture du fichier json des genres [' + this.__ig1.nl2( e ) + ']'});
+            this.signaler_une_erreur_asynchrone( 'erreur d\'écriture du fichier json des grandeurs [' + this.__ig1.nl2( e ) + ']' );
+            return({"__xst" : __xer ,"__xme" : 'erreur d\'écriture du fichier json des grandeurs [' + this.__ig1.nl2( e ) + ']'});
         }
         for( let i=0 ; i < this.__ig1.options_generales.les_clients_du_ws.length ; i++ ){
             let le_colis={

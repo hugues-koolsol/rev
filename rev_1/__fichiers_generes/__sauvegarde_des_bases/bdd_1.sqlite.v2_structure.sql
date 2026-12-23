@@ -1492,6 +1492,18 @@ CREATE TABLE `tbl_travaux`(
             )
             */
              `chn_duree_travail` FLOAT DEFAULT  0
+    ,
+    
+            /*
+            meta(
+            genre_meta(champ),
+            nom_du_champ('chx_etat_travail'),
+            nom_bref_du_champ('état'),libelle_du_champ('état'),libelle_grandeur('état'),chi_id_parametre('10001'),
+            typologie(chx),
+            genre(8)
+            )
+            */
+             `chx_etat_travail` INTEGER REFERENCES tbl_grandeurs(chi_id_grandeur) ON UPDATE CASCADE DEFAULT  NULL
     );
 
 
@@ -2242,19 +2254,6 @@ choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
             )
             */
              `chp_mot_de_passe_utilisateur` VARCHAR(256) DEFAULT  NULL
-    ,
-    
-            /*
-            meta(
-            genre_meta(champ),
-            nom_du_champ('chp_parametres_utilisateur'),
-            nom_bref_du_champ('parametres'),libelle_du_champ('parametres'),entete_distant_du_champ('parametres utilisateur'),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
-            )
-            */
-             `chp_parametres_utilisateur` TEXT DEFAULT  NULL
     ,
     
             /*

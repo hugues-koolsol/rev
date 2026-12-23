@@ -16336,808 +16336,8 @@ INSERT INTO tbl_sources (  chi_id_source ,  chp_nom_source ,  cht_rev_source ,  
         }
     }
 }','0',NULL,'les métiers','0',NULL,NULL,NULL,'0','1','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1053','metiers2_c.js','definition_de_classe(
-   nom_classe(metiers2),
-   contenu(
-      #(
-        ref_liste_ecran=1217;
-        ref_select=;
-        ref_insert=;
-        ref_update=;
-        ref_delete=;
-        pour_sous_liste_uniquement=1;
-      ),
-      variable_publique(moi,''metiers2''),
-      variable_publique(DUN_DUNE_ELEMENT_GERE,''d\''un metier''),
-      variable_publique(LISTE_DES_ELEMENTS_GERES,''liste des metiers''),
-      variable_publique(__ig1,null),
-      #(
-        filtres liste
-      ),
-      variable_publique(
-         tableau_des_filtres,
-         obj(
-            (
-               "sous_liste2",
-               obj(
-                  ("__num_page",obj(("nom",''__num_page''),("taille",9),("défaut",0),("masqué",true))),
-                  ("T0_chi_id_metier",obj(("nom",''id''),("taille",9),("défaut",''''),("masqué",false))),
-                  ("T0_chp_nom_metier",obj(("nom",''nom''),("taille",9),("défaut",''''),("masqué",false))),
-                  ("T0_chx_parent_metier",obj(("nom",''id parent''),("taille",9),("défaut",''''),("masqué",false))),
-                  ("T1_chp_nom_metier",obj(("nom",''métier parent''),("taille",9),("défaut",''''),("masqué",false)))
-               )
-            )
-         )
-      ),
-      #(
-      ),
-      variable_publique(filtres,obj()),
-      variable_publique(__variables_module,obj()),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(f1),argument(mat),argument(d),argument(le_colis1,defaut(null))),
-         contenu(
-            bascule(
-               quand(mat[d][1]),
-               est(
-                  valeur(''xxxxx''),
-                  faire(
-                     #(
-                       this.__ig1.fermer_la_sous_fenetre();
-                       this.entree_module( null );
-                     ),
-                     break()
-                  )
-               ),
-               est(
-                  valeurNonPrevue(),
-                  faire(
-                     retourner(
-                        obj(("__xst",__xer),("__xme",concat(''dans l\''interface client "'',mat[d][1],''" n\''est pas traitée ou bien comporte une erreur'')))
-                     )
-                  )
-               )
-            ),
-            retourner(obj(("__xst",__xsu)))
-         )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(constructor),argument(mat),argument(d),argument(__ig1)),
-         contenu(
-            affecte(this.__ig1,__ig1),
-            boucle_sur_objet_dans(
-               pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres)),
-               faire(
-                  affecte(this.filtres[i],obj()),
-                  boucle_sur_objet_dans(
-                     pourChaque(dans(declare_variable(j,null()),this.tableau_des_filtres[i])),
-                     faire(
-                        affecte(tableau(nomt(this.filtres[i]),p(j)),tableau(nomt(this.tableau_des_filtres[i]),p(j),prop(défaut)))
-                     )
-                  )
-               )
-            ),
-            declare_variable(
-               aa,
-               appelf(element(sessionStorage),nomf(getItem),p(concat(this.__ig1.cle_lst0,''_'',this.moi)))
-            ),
-            choix(
-               si(
-                  condition(diffstricte(aa,null)),
-                  alors(
-                     declare_variable(jso,appelf(element(JSON),nomf(parse),p(aa))),
-                     boucle_sur_objet_dans(
-                        pourChaque(dans(declare_variable(i,null()),this.tableau_des_filtres.sous_liste2)),
-                        faire(affecte(this.filtres.sous_liste2[i],??(jso[i],this.tableau_des_filtres.sous_liste2[i].défaut)))
-                     )
-                  )
-               ),
-               sinon(
-                  alors(
-                     appelf(
-                        element(sessionStorage),
-                        nomf(setItem),
-                        p(concat(this.__ig1.cle_lst0,''_'',this.moi)),
-                        p(
-                           appelf(
-                              element(JSON),
-                              nomf(stringify),
-                              p(obj(("filtres",this.filtres)))
-                           )
-                        )
-                     )
-                  )
-               )
-            )
-         )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(entree_module),argument(mat),argument(d)),
-         contenu(
-            appelf(
-               element(this.__ig1),
-               nomf(recupere_liste_initiale),
-               p(mat),
-               p(d),
-               p(this)
-            ),
-            retourner(obj(("__xst",__xsu)))
-         )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(zones_sous_liste2),argument(mat),argument(d),argument(le_colis1)),
-         contenu(
-            declare_variable(o1,''''),
-            declare_variable(
-               obj2,
-               appelf(
-                  element(this.__ig1),
-                  nomf(construire_les_zones_filtres2),
-                  p(mat),
-                  p(d),
-                  p(le_colis1),
-                  p(this),
-                  p(''grandeurs2'')
-               )
-            ),
-            affectop(''+='',o1,obj2.html2),
-            choix(
-               si(
-                  condition(
-                     et(diffstricte(le_colis1,null),appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''sous_liste2'')))
-                  ),
-                  alors(
-                     declare_variable(la_methode,''''),
-                     declare_variable(contient_une_methode,false),
-                     choix(
-                        si(
-                           condition(
-                              et(
-                                 appelf(element(le_colis1.__xva),nomf(hasOwnProperty),p(''methode_sur_click2'')),
-                                 diffstricte(appelf(element(le_colis1.__xva.methode_sur_click2),nomf(trim),p()),'''')
-                              )
-                           ),
-                           alors(
-                              declare_variable(methode_sur_click2,appelf(element(le_colis1.__xva.methode_sur_click2),nomf(trim),p())),
-                              affecte(
-                                 methode_sur_click2,
-                                 concat(
-                                    ''m1('',
-                                    appelf(element(methode_sur_click2),nomf(substr),p(methode_sur_click2),p(moins(methode_sur_click2.length,2)))
-                                 )
-                              ),
-                              affecte(la_methode,concat('''',methode_sur_click2)),
-                              affecte(contient_une_methode,true)
-                           )
-                        ),
-                        sinon(alors(affecte(la_methode,''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('')))
-                     ),
-                     declare_variable(lst,''''),
-                     boucle_sur_objet_dans(
-                        pourChaque(dans(declare_variable(i,null()),le_colis1.__xva.sous_liste2.__xva)),
-                        faire(
-                           declare_variable(tup,le_colis1.__xva.sous_liste2.__xva[i]),
-                           affectop(''+='',lst,''<tr>''),
-                           affectop(''+='',lst,''<td style="text-wrap-mode: nowrap;">''),
-                           declare_variable(parametres,''''),
-                           affectop(''+='',parametres,la_methode),
-                           affectop(''+='',parametres,concat('' nom_champ_dans_parent2('',obj2.nom_champ_dans_parent2,'')'')),
-                           affectop(''+='',parametres,concat('' nom_libelle_dans_parent2('',obj2.nom_libelle_dans_parent2,'')'')),
-                           affectop(''+='',parametres,concat('' id2('',tup.T0_chi_id_metier,'')'')),
-                           declare_variable(libelle2,''''),
-                           affectop(''+='',libelle2,concat(''('',tup.T0_chi_id_metier,'') '')),
-                           affectop(
-                              ''+='',
-                              libelle2,
-                              testEnLigne(
-                                 condition(tup.T0_chp_nom_metier),
-                                 siVrai(
-                                    concat('' , '',appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_nom_metier)))
-                                 ),
-                                 siFaux('''')
-                              )
-                           ),
-                           affectop(
-                              ''+='',
-                              parametres,
-                              concat(
-                                 '' libelle2(\'''',
-                                 appelf(
-                                    element(
-                                       appelf(
-                                          element(appelf(element(this.__ig1),nomf(fi1),p(libelle2))),
-                                          nomf(replace),
-                                          p(/\\/g),
-                                          p(''\\\\'')
-                                       )
-                                    ),
-                                    nomf(replace),
-                                    p(/\''/g),
-                                    p(''\\\'''')
-                                 ),
-                                 ''\'')''
-                              )
-                           ),
-                           affectop(''+='',parametres,'')))''),
-                           affectop(''+='',lst,concat(''  <button class="yy_b1 yy__2" rev_clic1="'',parametres,''">=&gt;</button>'')),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           #( cas liste2 4.2 ),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chi_id_metier))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           affectop(''+='',lst,''<td style="text-align:center;">''),
-                           affectop(''+='',lst,appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chp_nom_metier))),
-                           affectop(''+='',lst,''</td>''),
-                           #(
-                           ),
-                           #( combinaison ),
-                           affectop(''+='',lst,''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">''),
-                           #( cas liste2 4.1 ),
-                           affectop(
-                              ''+='',
-                              lst,
-                              concat(''('',appelf(element(this.__ig1),nomf(fi2),p(tup.T0_chx_parent_metier)),'') '')
-                           ),
-                           #( cas liste2 5.1 ),
-                           affectop(
-                              ''+='',
-                              lst,
-                              concat(''<span class="" style="">'',appelf(element(this.__ig1),nomf(fi2),p(tup.T1_chp_nom_metier)),''</span>'')
-                           ),
-                           affectop(''+='',lst,''</td>''),
-                           affectop(''+='',lst,''</tr>'')
-                        )
-                     ),
-                     choix(
-                        si(
-                           condition(diffstricte(lst,'''')),
-                           alors(
-                              affectop(''+='',o1,''<div class="yy_conteneur_table">''),
-                              affectop(''+='',o1,''<table>''),
-                              affectop(''+='',o1,''<tr>''),
-                              affectop(''+='',o1,''<th>action</th>''),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chi_id_metier ),
-                                 ''<th>id</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( chp_nom_metier ),
-                                 ''<th>nom</th>''
-                              ),
-                              affectop(
-                                 ''+='',
-                                 o1,
-                                 #( combinaison ),
-                                 ''<th>parent</th>''
-                              ),
-                              affectop(''+='',o1,''</tr>''),
-                              affectop(''+='',o1,lst),
-                              affectop(''+='',o1,''</table>''),
-                              affectop(''+='',o1,''</div>'')
-                           )
-                        ),
-                        sinon(
-                           alors(
-                              affectop(''+='',o1,appelf(element(this.__ig1),nomf(la_liste_est_vide),p()))
-                           )
-                        )
-                     )
-                  )
-               )
-            ),
-            appelf(
-               element(this.__ig1),
-               nomf(initialisation_filtre_sous_fenetre2),
-               p(''sous_liste2''),
-               p(o1),
-               p(this.DUN_DUNE_ELEMENT_GERE)
-            ),
-            retourner(obj(("__xst",__xsu)))
-         )
-      ),
-      #(
-        =========================================================================================================
-      )
-   )
-),
-exporter(locale(metiers2),nom_de_classe(metiers2))','class metiers2{
-    /*
-      ref_liste_ecran=1217;
-      ref_select=;
-      ref_insert=;
-      ref_update=;
-      ref_delete=;
-      pour_sous_liste_uniquement=1;
-    */
-    moi=''metiers2'';
-    DUN_DUNE_ELEMENT_GERE=''d\''un metier'';
-    LISTE_DES_ELEMENTS_GERES=''liste des metiers'';
-    __ig1=null;
-    /*
-      filtres liste
-    */
-    tableau_des_filtres={
-        "sous_liste2" : {
-            "__num_page" : {"nom" : ''__num_page'' ,"taille" : 9 ,"défaut" : 0 ,"masqué" : true} ,
-            "T0_chi_id_metier" : {"nom" : ''id'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chp_nom_metier" : {"nom" : ''nom'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T0_chx_parent_metier" : {"nom" : ''id parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false} ,
-            "T1_chp_nom_metier" : {"nom" : ''métier parent'' ,"taille" : 9 ,"défaut" : '''' ,"masqué" : false}
-        }
-    };
-    /*
-    */
-    filtres={};
-    __variables_module={};
-    /*
-      =============================================================================================================
-    */
-    f1( mat , d , le_colis1=null ){
-        switch (mat[d][1]){
-            case ''xxxxx'' :
-                /*
-                  this.__ig1.fermer_la_sous_fenetre();
-                  this.entree_module( null );
-                */
-                break;
-                
-            default:
-                return({"__xst" : __xer ,"__xme" : ''dans l\''interface client "'' + mat[d][1] + ''" n\''est pas traitée ou bien comporte une erreur''});
-                
-        }
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    constructor( mat , d , __ig1 ){
-        this.__ig1=__ig1;
-        for(let i in this.tableau_des_filtres){
-            this.filtres[i]={};
-            for(let j in this.tableau_des_filtres[i]){
-                this.filtres[i][j]=this.tableau_des_filtres[i][j].défaut;
-            }
-        }
-        let aa=sessionStorage.getItem( this.__ig1.cle_lst0 + ''_'' + this.moi );
-        if(aa !== null){
-            let jso=JSON.parse( aa );
-            for(let i in this.tableau_des_filtres.sous_liste2){
-                this.filtres.sous_liste2[i]=jso[i]??this.tableau_des_filtres.sous_liste2[i].défaut;
-            }
-        }else{
-            sessionStorage.setItem( this.__ig1.cle_lst0 + ''_'' + this.moi , JSON.stringify( {"filtres" : this.filtres} ) );
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    entree_module( mat , d ){
-        this.__ig1.recupere_liste_initiale( mat , d , this );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-    zones_sous_liste2( mat , d , le_colis1 ){
-        let o1='''';
-        let obj2=this.__ig1.construire_les_zones_filtres2( mat , d , le_colis1 , this , ''grandeurs2'' );
-        o1+=obj2.html2;
-        if(le_colis1 !== null && le_colis1.__xva.hasOwnProperty( ''sous_liste2'' )){
-            let la_methode='''';
-            let contient_une_methode=false;
-            if(le_colis1.__xva.hasOwnProperty( ''methode_sur_click2'' ) && le_colis1.__xva.methode_sur_click2.trim() !== ''''){
-                let methode_sur_click2=le_colis1.__xva.methode_sur_click2.trim();
-                methode_sur_click2=''m1('' + methode_sur_click2.substr( methode_sur_click2 , methode_sur_click2.length - 2 );
-                la_methode='''' + methode_sur_click2;
-                contient_une_methode=true;
-            }else{
-                la_methode=''m1(n1(__ig1),f1(choisir_dans_sous_fenetre2('';
-            }
-            let lst='''';
-            for(let i in le_colis1.__xva.sous_liste2.__xva){
-                let tup=le_colis1.__xva.sous_liste2.__xva[i];
-                lst+=''<tr>'';
-                lst+=''<td style="text-wrap-mode: nowrap;">'';
-                let parametres='''';
-                parametres+=la_methode;
-                parametres+='' nom_champ_dans_parent2('' + obj2.nom_champ_dans_parent2 + '')'';
-                parametres+='' nom_libelle_dans_parent2('' + obj2.nom_libelle_dans_parent2 + '')'';
-                parametres+='' id2('' + tup.T0_chi_id_metier + '')'';
-                let libelle2='''';
-                libelle2+=''('' + tup.T0_chi_id_metier + '') '';
-                libelle2+=tup.T0_chp_nom_metier ? ( '' , '' + this.__ig1.fi2( tup.T0_chp_nom_metier ) ) : ( '''' );
-                parametres+='' libelle2(\'''' + this.__ig1.fi1( libelle2 ).replace( /\\/g , ''\\\\'' ).replace( /\''/g , ''\\\'''' ) + ''\'')'';
-                parametres+='')))'';
-                lst+=''  <button class="yy_b1 yy__2" rev_clic1="'' + parametres + ''">=&gt;</button>'';
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                /* cas liste2 4.2 */
-                lst+=this.__ig1.fi2( tup.T0_chi_id_metier );
-                lst+=''</td>'';
-                /*
-                */
-                lst+=''<td style="text-align:center;">'';
-                lst+=this.__ig1.fi2( tup.T0_chp_nom_metier );
-                lst+=''</td>'';
-                /*
-                */
-                /* combinaison */
-                lst+=''<td style="text-align: center; max-width: 24em;overflow-wrap: break-word;">'';
-                /* cas liste2 4.1 */
-                lst+=''('' + this.__ig1.fi2( tup.T0_chx_parent_metier ) + '') '';
-                /* cas liste2 5.1 */
-                lst+=''<span class="" style="">'' + this.__ig1.fi2( tup.T1_chp_nom_metier ) + ''</span>'';
-                lst+=''</td>'';
-                lst+=''</tr>'';
-            }
-            if(lst !== ''''){
-                o1+=''<div class="yy_conteneur_table">'';
-                o1+=''<table>'';
-                o1+=''<tr>'';
-                o1+=''<th>action</th>'';
-                o1+=/* chi_id_metier */''<th>id</th>'';
-                o1+=/* chp_nom_metier */''<th>nom</th>'';
-                o1+=/* combinaison */''<th>parent</th>'';
-                o1+=''</tr>'';
-                o1+=lst;
-                o1+=''</table>'';
-                o1+=''</div>'';
-            }else{
-                o1+=this.__ig1.la_liste_est_vide();
-            }
-        }
-        this.__ig1.initialisation_filtre_sous_fenetre2( ''sous_liste2'' , o1 , this.DUN_DUNE_ELEMENT_GERE );
-        return({"__xst" : __xsu});
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{metiers2 as metiers2};','0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
-('1054','metiers2_s.js','declare_constante(
-   __xer,
-   #( code erreur ),
-   0
-),
-declare_constante(
-   __xsu,
-   #( code succès ),
-   1
-),
-declare_constante(
-   __xal,
-   #( code alarme ),
-   2
-),
-declare_constante(
-   __xif,
-   #( code information ),
-   3
-),
-declare_constante(
-   __xdv,
-   #( code déverminage ),
-   4
-),
-declare_constante(
-   __xst,
-   #( statut ),
-   ''__xst''
-),
-declare_constante(
-   __xva,
-   #( valeurs ),
-   ''__xva''
-),
-declare_constante(
-   __xsi,
-   #( signaux ),
-   ''__xsi''
-),
-declare_constante(
-   __xac,
-   #( actions ),
-   ''__xac''
-),
-#(
-  =====================================================================================================================
-),
-definition_de_classe(
-   nom_classe(metiers2),
-   contenu(
-      #(
-        =========================== extrait =========================================================================
-      ),
-      méthode(
-         definition(nom(ajoute_criteres_sous_liste2),argument(criteres_xxxx)),
-         contenu(
-            affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''-1''),
-            choix(
-               si(
-                  condition(et(sup(this.__ig1.donnees_retournees._CA_,2),sup(this.__ig1.donnees_retournees.chi_id_utilisateur,1))),
-                  alors(
-                     #( on peut sélectionner le metier admin comme parent ),
-                     affecte(tableau(nomt(criteres_xxxx),p(''metier_a_exclure'')),''0,1'')
-                  )
-               )
-            )
-         )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      méthode(
-         definition(nom(sous_liste2),asynchrone(),argument(mat),argument(d)),
-         contenu(
-            declare_variable(contexte,''''),
-            declare_variable(nom_de_variable,0),
-            declare_variable(l01,mat.length),
-            boucle(
-               initialisation(declare_variable(i,plus(d,1))),
-               condition(inf(i,l01)),
-               increment(affecte(i,mat[i][12])),
-               faire(
-                  choix(
-                     si(
-                        condition(et(egalstricte(mat[i][1],''methode_sur_click2''),egalstricte(mat[i][2],''f''))),
-                        alors(
-                           boucle(
-                              initialisation(declare_variable(j,plus(i,1))),
-                              condition(inf(j,l01)),
-                              increment(affecte(j,mat[j][12])),
-                              faire(
-                                 choix(
-                                    si(
-                                       condition(et(egalstricte(mat[j][1],''f1''),egalstricte(mat[j][2],''f''))),
-                                       alors(
-                                          boucle(
-                                             initialisation(declare_variable(k,plus(j,1))),
-                                             condition(inf(k,l01)),
-                                             increment(affecte(k,mat[k][12])),
-                                             faire(
-                                                choix(
-                                                   si(
-                                                      condition(et(egalstricte(mat[k][1],''nom_du_contexte''),egalstricte(mat[k][2],''f''))),
-                                                      alors(
-                                                         affecte(contexte,''nom_du_contexte''),
-                                                         boucle(
-                                                            initialisation(declare_variable(l,plus(k,1))),
-                                                            condition(inf(l,l01)),
-                                                            increment(affecte(l,mat[l][12])),
-                                                            faire(
-                                                               choix(
-                                                                  si(
-                                                                     condition(
-                                                                        et(
-                                                                           egalstricte(mat[l][1],''nom_de_variable''),
-                                                                           egalstricte(mat[l][2],''f''),
-                                                                           egalstricte(mat[l][8],1),
-                                                                           egalstricte(
-                                                                              tableau(
-                                                                                 nomt(
-                                                                                    tableau(nomt(mat),p(plus(l,1)))
-                                                                                 ),
-                                                                                 p(2)
-                                                                              ),
-                                                                              ''c''
-                                                                           )
-                                                                        )
-                                                                     ),
-                                                                     alors(
-                                                                        affecte(
-                                                                           nom_de_variable,
-                                                                           appelf(
-                                                                              nomf(parseInt),
-                                                                              p(
-                                                                                 tableau(
-                                                                                    nomt(
-                                                                                       tableau(nomt(mat),p(plus(l,1)))
-                                                                                    ),
-                                                                                    p(1)
-                                                                                 )
-                                                                              ),
-                                                                              p(10)
-                                                                           )
-                                                                        )
-                                                                     )
-                                                                  )
-                                                               )
-                                                            )
-                                                         )
-                                                      )
-                                                   )
-                                                )
-                                             )
-                                          )
-                                       )
-                                    )
-                                 )
-                              )
-                           )
-                        )
-                     )
-                  )
-               )
-            ),
-            declare_variable(
-               __db1,
-               await(appelf(element(this.__ig1),nomf(ouvrir_bdd),p(this.__ig1.options_generales.base_cible_ou_base_un)))
-            ),
-            declare_constante(__nbMax,40),
-            declare_variable(__num_page,0),
-            declare_variable(liste2,obj()),
-            declare_variable(criteres_xxxx,obj()),
-            affecte(tableau(nomt(criteres_xxxx),p(''quantitee'')),__nbMax),
-            appelf(element(this),nomf(ajoute_criteres_sous_liste2),p(criteres_xxxx)),
-            choix(
-               si(
-                  condition(appelf(element(this.__ig1.donnees_recues.__xva),nomf(hasOwnProperty),p(''__complements_sous_liste''))),
-                  alors(
-                     boucle_sur_objet_dans(
-                        pourChaque(dans(declare_variable(i,null()),this.__ig1.donnees_recues.__xva.__complements_sous_liste)),
-                        faire(affecte(criteres_xxxx[i],this.__ig1.donnees_recues.__xva.__complements_sous_liste[i]))
-                     )
-                  )
-               )
-            ),
-            choix(
-               si(
-                  condition(ou(true,egalstricte(contexte,''nom_du_contexte''))),
-                  alors(
-                     #( on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js ),
-                     affecte(
-                        liste2,
-                        await(
-                           appelf(
-                              element(this.__ig1),
-                              nomf(generique_sous_liste2),
-                              p(mat),
-                              p(d),
-                              p(1217),
-                              p(criteres_xxxx),
-                              p(__nbMax),
-                              p(__db1)
-                           )
-                        )
-                     )
-                  )
-               )
-            ),
-            choix(
-               si(
-                  condition(egalstricte(liste2.__xst,__xsu)),
-                  alors(
-                     #( faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva ),
-                     #( voir par exemple dossiers1_s.js )
-                  )
-               )
-            ),
-            retourner(liste2)
-         )
-      ),
-      #(
-        =========================================================================================================
-      ),
-      variable_publique(moi,''metiers2''),
-      variable_publique(__ig1,null),
-      variable_publique(__variables_module,obj()),
-      #(
-        =========================================================================================================
-      ),
-      méthode(definition(nom(constructor),argument(__ig1)),contenu(affecte(this.__ig1,__ig1))),
-      #(
-        =========================================================================================================
-      )
-   )
-),
-exporter(locale(metiers2),nom_de_classe(metiers2))','const __xer=/* code erreur */0;
-const __xsu=/* code succès */1;
-const __xal=/* code alarme */2;
-const __xif=/* code information */3;
-const __xdv=/* code déverminage */4;
-const __xst=/* statut */''__xst'';
-const __xva=/* valeurs */''__xva'';
-const __xsi=/* signaux */''__xsi'';
-const __xac=/* actions */''__xac'';
-/*
-  =====================================================================================================================
-*/
-class metiers2{
-    /*
-      =========================== extrait =========================================================================
-    */
-    ajoute_criteres_sous_liste2( criteres_xxxx ){
-        criteres_xxxx[''metier_a_exclure'']=''-1'';
-        if(this.__ig1.donnees_retournees._CA_ > 2 && this.__ig1.donnees_retournees.chi_id_utilisateur > 1){
-            /* on peut sélectionner le metier admin comme parent */
-            criteres_xxxx[''metier_a_exclure'']=''0,1'';
-        }
-    }
-    /*
-      =============================================================================================================
-    */
-    async sous_liste2( mat , d ){
-        let contexte='''';
-        let nom_de_variable=0;
-        let l01=mat.length;
-        for( let i=d + 1 ; i < l01 ; i=mat[i][12] ){
-            if(mat[i][1] === ''methode_sur_click2'' && mat[i][2] === ''f''){
-                for( let j=i + 1 ; j < l01 ; j=mat[j][12] ){
-                    if(mat[j][1] === ''f1'' && mat[j][2] === ''f''){
-                        for( let k=j + 1 ; k < l01 ; k=mat[k][12] ){
-                            if(mat[k][1] === ''nom_du_contexte'' && mat[k][2] === ''f''){
-                                contexte=''nom_du_contexte'';
-                                for( let l=k + 1 ; l < l01 ; l=mat[l][12] ){
-                                    if(mat[l][1] === ''nom_de_variable'' && mat[l][2] === ''f'' && mat[l][8] === 1 && mat[l + 1][2] === ''c''){
-                                        nom_de_variable=parseInt( mat[l + 1][1] , 10 );
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        let __db1=await this.__ig1.ouvrir_bdd( this.__ig1.options_generales.base_cible_ou_base_un );
-        const __nbMax=40;
-        let __num_page=0;
-        let liste2={};
-        let criteres_xxxx={};
-        criteres_xxxx[''quantitee'']=__nbMax;
-        this.ajoute_criteres_sous_liste2( criteres_xxxx );
-        if(this.__ig1.donnees_recues.__xva.hasOwnProperty( ''__complements_sous_liste'' )){
-            for(let i in this.__ig1.donnees_recues.__xva.__complements_sous_liste){
-                criteres_xxxx[i]=this.__ig1.donnees_recues.__xva.__complements_sous_liste[i];
-            }
-        }
-        if(true || contexte === ''nom_du_contexte''){
-            /* on peut éventuellement ajouter des criteres ici, voir par exemple metiers1_s.js */
-            liste2=await this.__ig1.generique_sous_liste2( mat , d , 1217 , criteres_xxxx , __nbMax , __db1 );
-        }
-        if(liste2.__xst === __xsu){
-            /* faire éventuellement quelque chose ici avec les éléments contenus dans this.__ig1.donnees_retournees.__xva.sous_liste2.__xva */
-            /* voir par exemple dossiers1_s.js */
-        }
-        return liste2;
-    }
-    /*
-      =============================================================================================================
-    */
-    moi=''metiers2'';
-    __ig1=null;
-    __variables_module={};
-    /*
-      =============================================================================================================
-    */
-    constructor( __ig1 ){
-        this.__ig1=__ig1;
-    }
-    /*
-      =============================================================================================================
-    */
-}
-export{metiers2 as metiers2};','0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1053','metiers2_c.js',NULL,NULL,'0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
+('1054','metiers2_s.js',NULL,NULL,'0','2','les métiers','0',NULL,NULL,NULL,'0','0','0',NULL,'2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0'),
 ('1055','utilisateurs1_c.js','definition_de_classe(
    nom_classe(utilisateurs1),
    contenu(
@@ -18667,7 +17867,7 @@ INSERT INTO tbl_bdds (  chi_id_basedd ,  chp_rev_travail_basedd ,  chp_fournisse
    genre_meta(base_de_données),
    default_charset(''''),
    collate(''''),
-   transform_base_sur_svg(translate(112.5,-21.5))
+   transform_base_sur_svg(translate(-93.5,-27.5))
 ),
 créer_table(
    nom_de_la_table(''tbl_taches''),
@@ -19318,23 +18518,6 @@ choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
             typologie(cht),
             genre(13),
             longueur_du_champ(256)
-         )
-      ),
-      champ(
-         nom_du_champ(''chp_parametres_utilisateur''),
-         espece_du_champ(TEXT),
-         a_une_valeur_par_defaut(1),
-         la_valeur_par_defaut_est_caractere(0),
-         valeur_par_defaut(NULL),
-         meta(
-            genre_meta(champ),
-            nom_du_champ(''chp_parametres_utilisateur''),
-            nom_bref_du_champ(''parametres''),
-            libelle_du_champ(''parametres''),
-            entete_distant_du_champ(''parametres utilisateur''),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
          )
       ),
       champ(
@@ -20645,12 +19828,10 @@ LIMIT 1 OFFSET 0
    `chi_compteur1_utilisateur` = (chi_compteur1_utilisateur+1)
 WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','tbl_utilisateurs','1'),
 ('1108','tbl_utilisateurs','select','sélectionner(
-   base_de_reference(1),
    valeurs(
       champ(`T0`,`chi_id_utilisateur`),
       champ(`T0`,`chp_nom_de_connexion_utilisateur`),
       champ(`T0`,`chp_mot_de_passe_utilisateur`),
-      champ(`T0`,`chp_parametres_utilisateur`),
       champ(`T0`,`chi_compteur1_utilisateur`),
       champ(`T0`,`chx_acces_utilisateur`),
       champ(`T1`,`chp_nom_acces`)
@@ -20666,8 +19847,8 @@ WHERE `chi_id_utilisateur` = :c_chi_id_utilisateur ;',NULL,'0','2000-01-01 00:00
    ),
    conditions(egal(champ(`T0`,`chi_id_utilisateur`),:T0_chi_id_utilisateur))
 )  ','SELECT 
-`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chp_parametres_utilisateur` , `T0`.`chi_compteur1_utilisateur` , 
-`T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces`
+`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chi_compteur1_utilisateur` , `T0`.`chx_acces_utilisateur` , 
+`T1`.`chp_nom_acces`
  FROM b1.tbl_utilisateurs T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_utilisateur
 
@@ -20905,12 +20086,10 @@ LIMIT :quantitee OFFSET :debut
     :che_actif_utilisateur
 );',NULL,'0','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','1','tbl_utilisateurs','1'),
 ('1121','utilisateurs','select','sélectionner(
-   base_de_reference(1),
    valeurs(
       champ(`T0`,`chi_id_utilisateur`),
       champ(`T0`,`chp_nom_de_connexion_utilisateur`),
       champ(`T0`,`chp_mot_de_passe_utilisateur`),
-      champ(`T0`,`chp_parametres_utilisateur`),
       champ(`T0`,`chi_compteur1_utilisateur`),
       champ(`T0`,`che__nur_utilisateur`),
       champ(`T0`,`chd__dtm_utilisateur`),
@@ -20930,9 +20109,8 @@ LIMIT :quantitee OFFSET :debut
    ),
    conditions(egal(champ(`T0`,`chi_id_utilisateur`),:T0_chi_id_utilisateur))
 )  ','SELECT 
-`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chp_parametres_utilisateur` , `T0`.`chi_compteur1_utilisateur` , 
-`T0`.`che__nur_utilisateur` , `T0`.`chd__dtm_utilisateur` , `T0`.`chd__dtc_utilisateur` , `T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces` , 
-`T0`.`che_actif_utilisateur`
+`T0`.`chi_id_utilisateur` , `T0`.`chp_nom_de_connexion_utilisateur` , `T0`.`chp_mot_de_passe_utilisateur` , `T0`.`chi_compteur1_utilisateur` , `T0`.`che__nur_utilisateur` , 
+`T0`.`chd__dtm_utilisateur` , `T0`.`chd__dtc_utilisateur` , `T0`.`chx_acces_utilisateur` , `T1`.`chp_nom_acces` , `T0`.`che_actif_utilisateur`
  FROM b1.tbl_utilisateurs T0
  LEFT JOIN b1.tbl_acces T1 ON T1.chi_id_acces = T0.chx_acces_utilisateur
 
@@ -23497,6 +22675,28 @@ WHERE `chi_id_tache` = :chi_id_tache ;',NULL,'0','2000-01-01 00:00:00.000','2000
 
 /*========================================================================================================================*/
 
+/*================================================================================ DEBUT BLOC TABLE tbl_parametres offset 0 (2) */
+INSERT INTO tbl_parametres (  chi_id_parametre ,  chp_cle_parametre ,  chp_nom_parametre ,  cht_commentaire_parametre ,  cht_rev_parametre ,  cht_ordre_parametre ,  che_pour_admin_parametre ,  chd__dtc_parametre ,  chd__dtm_parametre ,  che__nur_parametre ) VALUES
+('10000','ne_pas_supprimer','ne pas supprimer','ceci est un paramètre non utilisé pour initialiser les indices à 10000','#()','20000','1','2026-10-12 14:57:33.862','2026-10-12 14:57:33.862','14'),
+('10001','travail_etat','travail_etat',NULL,'#()','20005,20004,20003,20002,20001','0','2026-12-18 11:17:27.225','2026-12-18 11:17:27.225','0');
+/*================================================================================ FIN BLOC TABLE tbl_parametres offset 0 */
+
+
+/*========================================================================================================================*/
+
+/*================================================================================ DEBUT BLOC TABLE tbl_grandeurs offset 0 (6) */
+INSERT INTO tbl_grandeurs (  chi_id_grandeur ,  chx_parametre_grandeur ,  chp_cle_grandeur ,  cht_rev_grandeur ,  che_actif_grandeur ,  che_verouillee_grandeur ,  chc_couleur_texte_grandeur ,  chc_couleur_fond_grandeur ,  chd__dtc_grandeur ,  chd__dtm_grandeur ,  che__nur_grandeur ) VALUES
+('20000','10000','ne pas supprimer!','0','0','1','yellow','red','2026-08-11 12:38:48.894','2026-08-11 12:38:48.894','0'),
+('20001','10001','en file d''attente','0','0','1',NULL,NULL,'2026-12-18 11:17:56.303','2026-12-18 11:17:56.303','0'),
+('20002','10001','terminé OK','0','0','1','black','lime','2026-12-18 11:18:14.161','2026-12-18 11:18:14.161','0'),
+('20003','10001','terminé KO','0','0','1','yellow','red','2026-12-18 11:18:35.972','2026-12-18 11:18:35.972','0'),
+('20004','10001','en cours','0','0','1','white','blue','2026-12-18 11:34:30.118','2026-12-18 11:34:30.118','0'),
+('20005','10001','ok mais avertissement','0','0','1','white','blueviolet','2026-12-18 11:39:06.650','2026-12-18 11:39:06.650','0');
+/*================================================================================ FIN BLOC TABLE tbl_grandeurs offset 0 */
+
+
+/*========================================================================================================================*/
+
 /*================================================================================ DEBUT BLOC TABLE tbl_groupes offset 0 (2) */
 INSERT INTO tbl_groupes (  chi_id_groupe ,  chp_nom_groupe ,  chx_parent_groupe ) VALUES
 ('1',' dev','1'),
@@ -23615,6 +22815,6 @@ INSERT INTO tbl_menus (  chi_id_menu ,  cht_libelle_menu ,  chp_titre_menu ,  ch
 /*========================================================================================================================*/
 
 /*================================================================================ DEBUT BLOC TABLE tbl_utilisateurs offset 0 (1) */
-INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chp_parametres_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
-('1','',NULL,NULL,'0','1','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','0');
+INSERT INTO tbl_utilisateurs (  chi_id_utilisateur ,  chp_nom_de_connexion_utilisateur ,  chp_mot_de_passe_utilisateur ,  chi_compteur1_utilisateur ,  chx_acces_utilisateur ,  chd__dtm_utilisateur ,  chd__dtc_utilisateur ,  che__nur_utilisateur ,  che_actif_utilisateur ) VALUES
+('1','',NULL,'0','1','2000-01-01 00:00:00.000','2000-01-01 00:00:00.000','0','0');
 /*================================================================================ FIN BLOC TABLE tbl_utilisateurs offset 0 */

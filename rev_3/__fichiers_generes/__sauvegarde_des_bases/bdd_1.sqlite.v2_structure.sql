@@ -9,7 +9,7 @@ CREATE TABLE `tbl_taches`(
    table('tbl_taches'),
    genre_meta(table_de_base),rang_de_la_table(0),permet_la_gestion_de('tâche'),
    distinction_pour_liste('liste des tâches'),
-   distinction_pour_isad('d\'une tâche'),transform_base_sur_svg(translate(866,414))) 
+   distinction_pour_isad('d\'une tâche'),fonctions_coherence_sql1('(et(supegal(che_priorite_tache,0),infegal(che_priorite_tache,99)))'),transform_base_sur_svg(translate(866,414))) 
 */
     
             /*
@@ -108,6 +108,7 @@ CREATE TABLE `tbl_taches`(
             )
             */
              `che__nur_tache` INTEGER NOT NULL DEFAULT  0
+     , CHECK(che_priorite_tache >= 0 AND che_priorite_tache <= 99)
     );
 
 
@@ -517,19 +518,6 @@ choix(si(condition(diffstricte(tup.T0_chp_mot_de_passe_utilisateur,null)),alors(
             /*
             meta(
             genre_meta(champ),
-            nom_du_champ('chp_parametres_utilisateur'),
-            nom_bref_du_champ('parametres'),libelle_du_champ('parametres'),entete_distant_du_champ('parametres utilisateur'),
-            typologie(cht),
-            genre(6),
-            longueur_du_champ(10.200)
-            )
-            */
-             `chp_parametres_utilisateur` TEXT DEFAULT  NULL
-    ,
-    
-            /*
-            meta(
-            genre_meta(champ),
             nom_du_champ('chi_compteur1_utilisateur'),
             nom_bref_du_champ('compteur1'),libelle_du_champ('compteur1'),entete_distant_du_champ('compteur1 utilisateur'),
             typologie(chi),
@@ -882,7 +870,7 @@ CREATE TABLE `tbl_autorisations`(
             meta(
             genre_meta(champ),
             nom_du_champ('chx_acces_autorisation'),
-            nom_bref_du_champ('id accès'),libelle_du_champ('id accès'),
+            nom_bref_du_champ('id accès'),libelle_du_champ('id accès'),entete_distant_du_champ('id accès'),
             typologie(chx),
             genre(4)
             )
@@ -1265,7 +1253,7 @@ CREATE TABLE `tbl_grandeurs`(
             typologie(chp),
             genre(3),
             est_libelle_lien(1),
-            longueur_du_champ(64.2)
+            longueur_du_champ(64.1)
             )
             */
              `chp_cle_grandeur` VARCHAR(64) NOT NULL DEFAULT  NULL
