@@ -891,6 +891,7 @@ class __ig1{
       =============================================================================================================
     */
     initialisation_filtre_sous_fenetre2( nom_de_zone , contenu_de_sous_liste2 , titre , __sous_titre_a_afficher='' ){
+        /* affichage des zones filtres */
         this.maj_htm2( 'vv_contenu_de_sous_liste2' , contenu_de_sous_liste2 );
         if(__sous_titre_a_afficher !== ''){
             document.getElementById( 'vv_titre_sous_liste_2' ).innerText='selection ' + __sous_titre_a_afficher;
@@ -934,6 +935,16 @@ class __ig1{
                     }
                 } );
         }
+        /* focus sur le premier champ text des zones filtres après 50 ms */
+        setTimeout( function(){
+                let lst1=document.getElementById( 'vv_contenu_de_sous_liste2' ).getElementsByTagName( 'input' );
+                for( let i=0 ; i < lst1.length ; i++ ){
+                    if(lst1[i].type && lst1[1].type.toLowerCase() === 'text'){
+                        lst1[i].focus();
+                        break;
+                    }
+                }
+        } , 50 );
     }
     /*
       =============================================================================================================
@@ -3388,7 +3399,7 @@ class __ig1{
     /*
       =============================================================================================================
     */
-    retablir_les_boutons_masques( __xva_param=null ){
+    retablir_les_boutons_masques( __xva_param=null , contient_une_erreur=false ){
         while(this.#boutons_masques_avant_appel.length > 0){
             let elt=this.#boutons_masques_avant_appel.shift();
             elt.classList.remove( 'yy_invisible' );
@@ -3425,7 +3436,7 @@ class __ig1{
                     tempo1=150;
                 }
                 let la_classe_pour_okko='yy__OK' + indice;
-                if(__xva_param && __xva_param.hasOwnProperty( '__xst' ) && __xva_param.__xst !== 1){
+                if(contient_une_erreur === true || __xva_param && __xva_param.hasOwnProperty( '__xst' ) && __xva_param.__xst !== 1){
                     la_classe_pour_okko='yy__KO' + indice;
                 }
                 let arg={"idtemp" : elt.getAttribute( le_data ) ,"la_classe_pour_okko" : la_classe_pour_okko ,"le_data" : le_data ,"tempo1" : tempo1 ,"elt" : elt};

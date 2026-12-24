@@ -752,10 +752,9 @@ class x_ecran_generer_programmes1{
                                         if(mati[l][1] === 'utiliser' && mati[l][2] === 'f'){
                                             let le_champ={"prefix" : '' ,"nom_du_champ" : '' ,"nom_complet_du_champ" : ''};
                                             for( let m=l + 1 ; m < le01 ; m=mati[m][12] ){
-                                                if(mati[m][1] === 'champ' && mati[m][2] === 'f' && mati[m][8] === 2){
-                                                    le_champ['prefix']=mati[m + 1][1];
-                                                    le_champ['nom_du_champ']=mati[m + 2][1];
-                                                    le_champ['nom_complet_du_champ']=mati[m + 1][1] + '_' + mati[m + 2][1];
+                                                if(mati[m][1] === 'champ' && mati[m][2] === 'f' && mati[m][8] === 1){
+                                                    le_champ['nom_du_champ']=mati[m + 1][1];
+                                                    le_champ['nom_complet_du_champ']=mati[m + 1][1];
                                                 }
                                             }
                                             champs.push( le_champ );
@@ -3536,6 +3535,14 @@ class x_ecran_generer_programmes1{
                                     src_client2+='        } , this);\r\n';
                                     src_client2+='\r\n';
                                     break;
+                                }else if(obj_champ.genre_numerique_du_champ === 22){
+                                    src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_date1_pour_ecran(';
+                                    src_client2+=' \'' + obj_champ.nom_du_champ + '\' ,';
+                                    src_client2+=' tup ,';
+                                    src_client2+=' \'modifier1\' ,';
+                                    src_client2+=' \'' + obj_champ.meta.nom_bref_du_champ + '\'';
+                                    src_client2+=' );\r\n';
+                                    break;
                                 }else if(obj_champ.genre_numerique_du_champ === 25){
                                     src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_nulle_zero_un_pour_ecran(';
                                     src_client2+=' \'' + obj_champ.nom_du_champ + '\' ,';
@@ -3614,7 +3621,8 @@ class x_ecran_generer_programmes1{
                                         "__contexte" : "modifier1" ,
                                         "libelle_du_champ" : obj_champ.meta.libelle_du_champ ,
                                         "lng_size" : lng_size ,
-                                        "lng_maxlength" : lng_maxlength
+                                        "lng_maxlength" : lng_maxlength ,
+                                        "non_nulle" : ( obj_champ.hasOwnProperty('non_nulle') ? obj_champ.non_nulle : false ) ,
                                     };
                                     src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_varchar1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
                                 }else{
@@ -6274,6 +6282,14 @@ class x_ecran_generer_programmes1{
                                         src_client2+='        } , this);\r\n';
                                         src_client2+='\r\n';
                                         break;
+                                    }else if(obj_champ.genre_numerique_du_champ === 22){
+                                        src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_date1_pour_ecran(';
+                                        src_client2+=' \'' + obj_champ.nom_du_champ + '\' ,';
+                                        src_client2+=' tup ,';
+                                        src_client2+=' \'creer1\' ,';
+                                        src_client2+=' \'' + obj_champ.meta.nom_bref_du_champ + '\'';
+                                        src_client2+=' );\r\n';
+                                        break;
                                     }else if(obj_champ.genre_numerique_du_champ === 25){
                                         src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_nulle_zero_un_pour_ecran(';
                                         src_client2+=' \'' + obj_champ.nom_du_champ + '\' ,';
@@ -6332,6 +6348,30 @@ class x_ecran_generer_programmes1{
                                         };
                                         src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_entier1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
                                         break;
+                                    }else if(obj_champ.espece_du_champ.toUpperCase() === 'VARCHAR'){
+                                        let lng_size=8;
+                                        let lng_maxlength=255;
+                                        if(this.__ig1.est_num( obj_champ.longueur_du_champ )){
+                                            lng_maxlength=parseInt( obj_champ.longueur_du_champ , 10 );
+                                        }else{
+                                            let tabt=obj_champ.longueur_du_champ.split( ',' );
+                                            lng_maxlength=parseInt( tabt[0] , 10 );
+                                            if(lng_maxlength < lng_size){
+                                                lng_size=lng_maxlength;
+                                            }
+                                        }
+                                        if(lng_maxlength > 0 && lng_maxlength < lng_size){
+                                            lng_size=lng_maxlength;
+                                        }
+                                        let a_transmettre={
+                                            "nom_du_champ" : obj_champ.nom_du_champ ,
+                                            "__contexte" : "modifier1" ,
+                                            "libelle_du_champ" : obj_champ.meta.libelle_du_champ ,
+                                            "lng_size" : lng_size ,
+                                            "lng_maxlength" : lng_maxlength ,
+                                            "non_nulle" : ( obj_champ.hasOwnProperty('non_nulle') ? obj_champ.non_nulle : false ) ,
+                                        };
+                                        src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_varchar1( tup , ' + JSON.stringify( a_transmettre ) + ');\r\n';
                                     }else{
                                         debugger;
                                         return({

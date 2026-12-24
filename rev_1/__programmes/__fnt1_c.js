@@ -54,7 +54,7 @@ class __fnt1{
                 if(une_erreur === true){
                     this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : le_message_d_erreur} );
                     this.__ig1.affiche_les_messages();
-                    this.__ig1.retablir_les_boutons_masques();
+                    this.__ig1.retablir_les_boutons_masques( null , true );
                     try{
                         document.getElementById( le_test.nz ).focus();
                     } catch {}
@@ -65,7 +65,7 @@ class __fnt1{
                     if(!le_test.p.includes( fo1[le_test.nz] )){
                         this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : 'la valeur pour "' + le_test.lib + '" doit être correctement renseignée (utilisez les boutons)'} );
                         this.__ig1.affiche_les_messages();
-                        this.__ig1.retablir_les_boutons_masques();
+                        this.__ig1.retablir_les_boutons_masques( null , true );
                         try{
                             document.getElementById( le_test.nz ).focus();
                         } catch {}
@@ -76,7 +76,7 @@ class __fnt1{
                 if(!(fo1[le_test.nz] === 0 || fo1[le_test.nz] === 1)){
                     this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : 'la valeur pour "' + le_test.lib + '" doit 0 ou 1'} );
                     this.__ig1.affiche_les_messages();
-                    this.__ig1.retablir_les_boutons_masques();
+                    this.__ig1.retablir_les_boutons_masques( null , true );
                     try{
                         document.getElementById( le_test.nz ).focus();
                     } catch {}
@@ -86,7 +86,7 @@ class __fnt1{
                 if(!(fo1[le_test.nz] === null || fo1[le_test.nz] === 0 || fo1[le_test.nz] === 1)){
                     this.__ig1.ajoute_message( {"__xst" : __xer ,"__xme" : 'la valeur pour "' + le_test.lib + '" doit 0 ou 1 ou vide'} );
                     this.__ig1.affiche_les_messages();
-                    this.__ig1.retablir_les_boutons_masques();
+                    this.__ig1.retablir_les_boutons_masques( null , true );
                     try{
                         document.getElementById( le_test.nz ).focus();
                     } catch {}
@@ -2013,7 +2013,11 @@ class __fnt1{
     html_edition_de_zones_textarea2( tup , les_donnees_du_champ ){
         let o1='<!-- html_edition_de_zones_textarea2 -->';
         o1+='<div class="yy_edition_champ1">';
-        o1+='    <div class="yy_edition_libelle1"><div>' + les_donnees_du_champ.libelle_du_champ + '</div></div>';
+        o1+='    <div class="yy_edition_libelle1"><div';
+        if(les_donnees_du_champ.hasOwnProperty( 'non_nulle' ) && les_donnees_du_champ.non_nulle === true){
+            o1+=' style="color:red;"';
+        }
+        o1+='>' + les_donnees_du_champ.libelle_du_champ + '</div></div>';
         o1+='    <div class="yy_edition_valeur1">';
         if(les_donnees_du_champ.__contexte === 'modification1' && tup['T0_' + les_donnees_du_champ.nom_du_champ] === undefined){
             o1+='<div class="yy__0">ATTENTION, ERREUR DE SQL :  LE CHAMP n\'est pas inclus dans le SELECT</div>';
@@ -2194,13 +2198,22 @@ class __fnt1{
         if(les_donnees_du_champ.libelle_du_champ !== null){
             o1+='<label for="' + les_donnees_du_champ.nom_du_champ + '" class="yy_lib1">';
             o1+='    <div id="' + les_donnees_du_champ.nom_du_champ + '_libelle" style="display:flex;">';
-            o1+='        <div style="margin:auto 3px;">' + les_donnees_du_champ.libelle_du_champ + ' :&nbsp;</div>';
+            o1+='        <div style="margin:auto 3px;';
+            if(les_donnees_du_champ.hasOwnProperty( 'non_nulle' ) && les_donnees_du_champ.non_nulle){
+                o1+='color:red;';
+            }
+            o1+='">' + les_donnees_du_champ.libelle_du_champ + ' :&nbsp;</div>';
             o1+='    </div>';
         }
         if(les_donnees_du_champ.__contexte === 'modifier1' || les_donnees_du_champ.__contexte === 'creer1'){
             o1+='      <input';
             o1+=' id="' + les_donnees_du_champ.nom_du_champ + '"';
-            o1+=' value="' + this.__ig1.fi2( tup['T0_' + les_donnees_du_champ.nom_du_champ] ) + '" ';
+            o1+=' value="' + (tup === null ?
+                  ( 
+                    ''
+                  ) : ( 
+                    this.__ig1.fi2( tup['T0_' + les_donnees_du_champ.nom_du_champ] )
+                  )) + '" ';
             o1+=' style="width:' + les_donnees_du_champ.lng_size + 'em;"';
             o1+=' type="text"';
             o1+=' class="yy_input1"';
@@ -2242,6 +2255,30 @@ class __fnt1{
             o1+=this.__ig1.fi2( tup['T0_' + les_donnees_du_champ.nom_du_champ] );
         }
         if(les_donnees_du_champ.libelle_du_champ !== null){
+            o1+='</label>';
+        }
+        return o1;
+    }
+    /*
+      =============================================================================================================
+    */
+    html_de_zones_date1_pour_ecran( nom_du_champ , enreg , contexte , libelle=null ){
+        let o1='<!-- html_de_zones_date1_pour_ecran -->';
+        if(libelle !== null){
+            o1+='<label for="' + nom_du_champ + '_libelle" class="yy_lib1">';
+            o1+='    <div id="' + nom_du_champ + '_libelle" style="display:flex;">';
+            o1+='        <div style="margin:auto 3px;">' + libelle + ' :&nbsp;</div>';
+            o1+='    </div>';
+        }
+        if(contexte === 'modifier1' || contexte === 'creer1'){
+            o1+='      <input id="' + nom_du_champ + '" value="' + (enreg === null ? ( '' ) : ( this.__ig1.fi2( enreg[nom_du_champ] ) )) + '" ';
+            o1+=' type="text" class="yy_input1" size="10" maxlength="10" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"';
+            o1+='  />';
+            o1+=this.__ig1.__fnt1.boutons_date1( nom_du_champ );
+        }else{
+            o1+=this.__ig1.fi2( enreg['T0_' + nom_du_champ] );
+        }
+        if(libelle !== null){
             o1+='</label>';
         }
         return o1;
@@ -3655,7 +3692,6 @@ class __fnt1{
                     }
                 }
             }
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
         }
         document.getElementById( nom_du_champ ).value=date1;
         this.__ig1.fermer_la_sous_fenetre();
@@ -3720,7 +3756,6 @@ class __fnt1{
                     }
                 }
             }
-            return({"__xst" : __xer ,"__xme" : this.__ig1.nl2()});
         }
         document.getElementById( nom_du_champ ).value=date1;
         return({"__xst" : __xsu});
