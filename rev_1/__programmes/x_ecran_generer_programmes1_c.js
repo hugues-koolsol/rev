@@ -894,6 +894,7 @@ class x_ecran_generer_programmes1{
                                         if(matu[l][1] === 'champ' && matu[l][2] === 'f' && matu[l][8] === 1 && matu[l + 1][2] === 'c'){
                                             let nom_du_champ=matu[l + 1][1];
                                             let on_affecte_une_constante='';
+                                            let on_affecte_une_formule=0;
                                             if(matu[k][8] === 2 && matu[matu[l][12]][2] === 'c' && matu[matu[l][12]][1].substr( 0 , 1 ) !== ':'){
                                                 if(matu[matu[l][12]][4] === 0){
                                                     on_affecte_une_constante=matu[matu[l][12]][1];
@@ -902,6 +903,8 @@ class x_ecran_generer_programmes1{
                                                 }else{
                                                     debugger;
                                                 }
+                                            }else if(matu[k][8] === 2 && matu[matu[l][12]][2] === 'f' ){
+                                                on_affecte_une_formule=1;
                                             }
                                             liste_des_champs_update.push( {
                                                     "nom_du_champ" : nom_du_champ ,
@@ -909,7 +912,9 @@ class x_ecran_generer_programmes1{
                                                     "table_mere" : this.#obj_table.champs[matu[l + 1][1]].table_mere??'' ,
                                                     "champ_pere" : this.#obj_table.champs[matu[l + 1][1]].champ_pere??'' ,
                                                     "on_affecte_une_constante" : on_affecte_une_constante ,
-                                                    "nom_variable_session" : ''
+                                                    "nom_variable_session" : '' ,
+                                                    "on_affecte_une_formule" : on_affecte_une_formule
+                                                    
                                                 } );
                                         }else if(matu[l][1] === 'session' && matu[l][2] === 'f' && matu[l][8] === 1 && matu[l + 1][2] === 'c'){
                                             liste_des_champs_update[liste_des_champs_update.length - 1].nom_variable_session=matu[l + 1][1];
@@ -2756,6 +2761,9 @@ class x_ecran_generer_programmes1{
             for( let i=0 ; i < liste_des_champs_update.length ; i++ ){
                 let nom_du_champ=liste_des_champs_update[i].nom_du_champ;
                 let obj_champ=this.#obj_table.champs[nom_du_champ];
+                if(liste_des_champs_update[i].on_affecte_une_formule === 1){
+                    continue;
+                }
                 if(liste_des_champs_update[i].nom_variable_session !== ''){
                     continue;
                 }
@@ -3141,6 +3149,9 @@ class x_ecran_generer_programmes1{
                 }
             }
             for( let i=0 ; i < liste_des_champs_update.length ; i++ ){
+                if(liste_des_champs_update[i].on_affecte_une_formule === 1){
+                    continue;
+                }
                 let nom_du_champ=liste_des_champs_update[i].nom_du_champ;
                 let obj_champ=this.#obj_table.champs[nom_du_champ];
                 if(obj_champ.genre_objet_du_champ.che_est_nur_genre === 1){
@@ -3458,6 +3469,9 @@ class x_ecran_generer_programmes1{
             for( let i=0 ; i < liste_des_champs_update.length ; i++ ){
                 let nom_du_champ=liste_des_champs_update[i].nom_du_champ;
                 if(liste_des_champs_update[i].nom_variable_session !== ''){
+                    continue;
+                }
+                if(liste_des_champs_update[i].on_affecte_une_formule){
                     continue;
                 }
                 if(tab_champs_sortie.includes( nom_du_champ )){
@@ -3801,6 +3815,9 @@ class x_ecran_generer_programmes1{
                         src_client2+='            "libelle_du_champ" : "' + obj_champ.meta.libelle_du_champ.replace( /"/g , '\\"' ) + '" ,';
                         if(obj_champ.meta.description_du_champ){
                             src_client2+='            "description_du_champ" : "' + obj_champ.meta.description_du_champ.replace( /"/g , '\\"' ) + '" ,';
+                        }
+                        if(obj_champ.hasOwnProperty('non_nulle') && obj_champ.non_nulle === true){
+                            src_client2+='            "non_nulle" : true ,';
                         }
                         src_client2+=this.ajouter_specifites_champs_update1( specifites_champs_update[obj_champ.nom_du_champ] , ref_update );
                         src_client2+='        } );\r\n';

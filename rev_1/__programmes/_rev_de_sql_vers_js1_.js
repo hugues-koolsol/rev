@@ -1476,6 +1476,11 @@ class _rev_de_sql_vers_js1{
             var liste_des_champs_pour_update3='';
             for( var i=0 ; i < tableau_des_champs_en_sortie.length ; i++ ){
                 var la_sortie=tableau_des_champs_en_sortie[i];
+                /*
+                if(la_sortie.non_du_champ_en_bdd === 'fld_mtva_prestation'){
+                    debugger
+                }
+                */
                 if(la_sortie.champ_en_bdd.genre_numerique_du_champ === 5){
                     liste_des_champs_pour_update3+='            tableau_champs.push( \'`' + la_sortie.non_du_champ_en_bdd + '`' + ' = ' + la_sortie.encadrement_variable + la_sortie.valeur_du_champ + la_sortie.encadrement_variable + '\' );' + CRLF;
                     continue;

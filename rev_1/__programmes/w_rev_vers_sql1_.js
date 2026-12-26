@@ -111,6 +111,8 @@ class w_rev_vers_sql1{
             t='MAX';
         }else if(op === 'min'){
             t='MIN';
+        }else if(op === 'round'){
+            t='ROUND';
         }else if(op === 'n_est_pas'){
             t=' IS NOT ';
         }else if(op.substr( 0 , 1 ) === ':'){
@@ -213,7 +215,7 @@ class w_rev_vers_sql1{
         var l01=tab.length;
         for( var i=id + 1 ; i < l01 ; i=tab[i][12] ){
             if(premierChamp === false){
-                if(operateur === 'CONCAT' || operateur === 'MAX' || operateur === 'MIN'){
+                if(operateur === 'CONCAT' || operateur === 'MAX' || operateur === 'MIN' || operateur === 'ROUND'){
                     t+=',';
                     t_js+=',';
                 }else if(operateur === 'LIMIT'){
@@ -375,6 +377,9 @@ class w_rev_vers_sql1{
         }else if(operateur.toUpperCase() === 'MIN'){
             t='MIN(' + t + ')';
             t_js='MIN(' + t_js + ')';
+        }else if(operateur.toUpperCase() === 'ROUND'){
+            t='ROUND(' + t + ')';
+            t_js='ROUND(' + t_js + ')';
         }else if(operateur.toUpperCase() === 'MAX'){
             t='MAX(' + t + ')';
             t_js='MAX(' + t_js + ')';
