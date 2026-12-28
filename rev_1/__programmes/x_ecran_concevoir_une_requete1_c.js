@@ -1273,13 +1273,23 @@ class x_ecran_concevoir_une_requete1{
                 var elem=this.#obj_webs['ordre_des_tables'][i];
                 var id_du_champ={};
                 let ind_tbl=0;
-                let ind_tbl_prec=0;
+                let ind_tbl_prec=-1;
+                let suffix='';
                 for(id_du_champ in this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs']){
                     let ch_nom_champ=this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs'][id_du_champ].nom_du_champ;
+                    let nom_court_du_champ=ch_nom_champ;
                     ind_tbl=parseInt( this.#obj_webs['ordre_des_tables'][i].indice_table , 0 );
                     if(ind_tbl !== ind_tbl_prec){
-                        t+='<hr />';
+                        suffix='';
+                        t+='<hr />' + elem.nom_de_la_table + ' T' + ind_tbl;
                         ind_tbl_prec=ind_tbl;
+                        if(ch_nom_champ.indexOf('_')>=0){
+                            let tt=ch_nom_champ.split('_')
+                            suffix=tt[ tt.length - 1 ]
+                        }
+                    }
+                    if(suffix!==''){
+                        nom_court_du_champ=nom_court_du_champ.replace('_'+suffix , '');
                     }
                     var cmd='';
                     let clss_du_champ='';
@@ -1287,15 +1297,16 @@ class x_ecran_concevoir_une_requete1{
                         clss_du_champ=' yy__3';
                     }
                     cmd+='m1(n1(' + this.moi + '),f1(ajouter_ce_champ_dans_la_formule(';
-                    cmd+='  nom_du_champ(' + this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs'][id_du_champ].nom_du_champ + '),';
+                    cmd+='  nom_du_champ(' + ch_nom_champ + '),';
                     cmd+='  nom_de_la_table(' + elem.nom_de_la_table + '),';
                     cmd+='  id_bdd(' + elem.id_bdd + '),';
                     cmd+='  indice_table(' + this.#obj_webs['ordre_des_tables'][i].indice_table + '),';
                     cmd+='  destination(' + destination + '),';
                     cmd+=')))';
-                    t+='<button class="yy_b1 ' + clss_du_champ + '" rev_clic1="' + cmd + '">+T' + ind_tbl + '.' + ch_nom_champ + '</button>\n';
+                    t+='<button class="yy_b1 ' + clss_du_champ + '" rev_clic1="' + cmd + '">' + nom_court_du_champ + '</button>\n';
                 }
             }
+            t+='<hr />';
         }
         var tab_ex=['tous_les_champs()','plus(champ(xxx) , 2)','concat(\'=>\',champ(xxx),\'<=\')','compter(tous_les_champs())','xxx'];
         if(destination === 'complements'){
@@ -1682,7 +1693,7 @@ class x_ecran_concevoir_une_requete1{
             t+='<input style="display:none;" id="vv_inclure_le_prefixe_de_la_base_devant_la_table" type="checkbox" checked="false" />';
         }
         t+='</div>';
-        t+='<table border="0" style="max-width:100%;border: 1px #909090 solid;border-collapse: collapse;">';
+        t+='<table id="les_bases_et_les_tables1" border="0" style="max-width:100%;border: 1px #909090 solid;border-collapse: collapse;">';
         var la_class_de_la_base='';
         var la_classe_de_la_table='';
         var ind={};
@@ -1738,24 +1749,24 @@ class x_ecran_concevoir_une_requete1{
         if(this.#obj_webs['ordre_des_tables'].length > 0){
             t+='<table border="0" id="ordre_des_tables" style="max-width:100%;border: 1px #909090 solid;border-collapse: collapse;">';
             for( let i=0 ; i < this.#obj_webs['ordre_des_tables'].length ; i++ ){
-                var elem=this.#obj_webs['ordre_des_tables'][i];
-                let prefix_numerique_table=parseInt( elem.alias_de_la_table.substr( 1 ) , 10 );
+                var reference_table=this.#obj_webs['ordre_des_tables'][i];
+                let prefix_numerique_table=parseInt( reference_table.alias_de_la_table.substr( 1 ) , 10 );
                 t+='<tr>';
                 t+='<td style="width:10em;column-wrap: wrap;text-wrap-mode: wrap;border: 1px #909090 solid;border-collapse: collapse;">';
                 if(base_de_reference === 0){
-                    base_de_reference=elem.id_bdd;
+                    base_de_reference=reference_table.id_bdd;
                 }
-                t+=elem.id_bdd + ' <div style="display:inline-block;max-width:100px;overflow-wrap: break-word;">' + elem.nom_de_la_table + '</div>';
+                t+=reference_table.id_bdd + ' <div style="display:inline-block;max-width:100px;overflow-wrap: break-word;">' + reference_table.nom_de_la_table + '</div>';
                 /* t+='T' + this.#obj_webs['ordre_des_tables'][i].indice_table; */
                 t+=isNaN( prefix_numerique_table ) ? ( '' ) : ( 'T' + prefix_numerique_table );
                 var cmd='';
                 cmd+='m1(n1(' + this.moi + '),f1(selectionner_ou_deselectionner_cette_table(';
-                cmd+=' id_bdd(' + elem.id_bdd + '),';
-                cmd+=' nom_de_la_table(' + elem.nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '),';
+                cmd+=' id_bdd(' + reference_table.id_bdd + '),';
+                cmd+=' nom_de_la_table(' + reference_table.nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '),';
                 cmd+=' selectionner(0),';
                 cmd+=' indice_table(' + i + '),';
                 cmd+=' prefix_numerique_table(' + prefix_numerique_table + '),';
-                cmd+=' alias_de_la_table(' + elem.alias_de_la_table + '),';
+                cmd+=' alias_de_la_table(' + reference_table.alias_de_la_table + '),';
                 cmd+=')))';
                 t+='<button class="yy_b1 yy__0" rev_clic1="' + cmd + '" title="retirer">-</button>';
                 t+='<br />';
@@ -1795,9 +1806,25 @@ class x_ecran_concevoir_une_requete1{
                   liste des champs de la table
                 */
                 t+='<td style="border: 1px #909090 solid;border-collapse: collapse;">';
-                t+='<div style="height:6em;overflow-y:scroll;max-height:50em;display:flex;flex-flow:wrap;resize:vertical;">';
-                var id_du_champ={};
-                for(id_du_champ in this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs']){
+                t+='<div style="height:4em;overflow-y:scroll;max-height:50em;display:flex;flex-flow:wrap;resize:vertical;">';
+                let num_champ=0;
+                let sufix='';
+                for(let id_du_champ in this.#obj_webs['bases'][reference_table.id_bdd]['tables'][reference_table.nom_de_la_table]['champs']){
+                    let le_champ=this.#obj_webs['bases'][reference_table.id_bdd]['tables'][reference_table.nom_de_la_table]['champs'][id_du_champ];
+                    let nom_du_champ=le_champ.nom_du_champ;
+                    let nom_affiche_du_champ=nom_du_champ;
+                    if(num_champ === 0){
+                        if(nom_du_champ.indexOf('_')>0){
+                            let tt=nom_du_champ.split('_')
+                            if(tt.length>2){
+                                sufix=tt[tt.length-1]
+                            }
+                        }
+                    }
+                    if(sufix!==''){
+                        nom_affiche_du_champ=nom_du_champ.replace( '_' + sufix , '' );
+                    }
+                    num_champ++;
                     let Tn='';
                     if(this.#globale_type_requete === 'insert'
                            || this.#globale_type_requete === 'update'
@@ -1808,13 +1835,12 @@ class x_ecran_concevoir_une_requete1{
                             Tn='T' + prefix_numerique_table;
                         }
                     }
-                    /* for(id_du_champ in  this.#obj_webs.tableau_des_bases_tables_champs[elem.id_bdd][elem.nom_de_la_table]['champs']){ */
+                    /* for(id_du_champ in  this.#obj_webs.tableau_des_bases_tables_champs[reference_table.id_bdd][reference_table.nom_de_la_table]['champs']){ */
                     var cmd='';
                     cmd+='m1(n1(' + this.moi + '),f1(selectionner_ce_champ(';
-                    let nom_du_champ=this.#obj_webs['bases'][elem.id_bdd]['tables'][elem.nom_de_la_table]['champs'][id_du_champ].nom_du_champ;
                     cmd+='  nom_du_champ(' + nom_du_champ.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '),';
-                    cmd+='  nom_de_la_table(' + elem.nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '),';
-                    cmd+='  id_bdd(' + elem.id_bdd + '),';
+                    cmd+='  nom_de_la_table(' + reference_table.nom_de_la_table.replace( /\\/g , '\\\\' ).replace( /\'/g , '\\\'' ) + '),';
+                    cmd+='  id_bdd(' + reference_table.id_bdd + '),';
                     cmd+='  indice_table(' + i + '),';
                     cmd+='  Tn(' + Tn + '),';
                     cmd+='  prefix_numerique_table(' + prefix_numerique_table + '),';
@@ -1823,7 +1849,10 @@ class x_ecran_concevoir_une_requete1{
                     if(nom_du_champ === 'chp_cle_grandeur'){
                         cls_btn=' yy__3';
                     }
-                    t+='<button class="yy_b1' + cls_btn + '" rev_clic1="' + cmd + '" style="margin-right:3px;">' + (isNaN( prefix_numerique_table ) ? ( '' ) : ( 'T' + prefix_numerique_table + '.' )) + nom_du_champ + '</button>';
+                    /*
+                      (isNaN( prefix_numerique_table ) ? ( '' ) : ( 'T' + prefix_numerique_table + '.' )) + 
+                    */
+                    t+='<button class="yy_b1' + cls_btn + '" rev_clic1="' + cmd + '" style="margin-right:3px;">' + nom_affiche_du_champ + '</button>';
                 }
                 t+='</div>';
                 t+='</td>';
@@ -1835,7 +1864,7 @@ class x_ecran_concevoir_une_requete1{
                   debugger
                   }
                 */
-                t+='<td style="width:100px">';
+                t+='<td style="width:200px;font-size:0.8em;">';
                 /* ;border: 1px #909090 solid;border-collapse: collapse; */
                 if(this.#obj_webs['ordre_des_tables'][i].jointure === 'jointure_gauche'){
                     t+='ON:';
@@ -1869,9 +1898,9 @@ class x_ecran_concevoir_une_requete1{
                            && this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.hasOwnProperty( 'champ_table_mere' )
                            && this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_mere !== null
                     ){
-                        t+=' T' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_mere.prefix_numerique_table + ' , ' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_mere.nom_du_champ + '';
+                        t+=' T' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_mere.prefix_numerique_table + '.' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_mere.nom_du_champ + '';
                     }
-                    t+='<br /> &nbsp; = &nbsp;<br />';
+                    t+='<br /> = ';
                     var chacked='';
                     if(this.#obj_webs.nom_zone_cible === 'champs_jointure_gauche'
                            && this.#obj_webs.indice_table_pour_jointure_gauche === i
@@ -1897,7 +1926,7 @@ class x_ecran_concevoir_une_requete1{
                            && this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.hasOwnProperty( 'champ_table_fille' )
                            && this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_fille !== null
                     ){
-                        t+='( T' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_fille.prefix_numerique_table + ' , ' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_fille.nom_du_champ + ')';
+                        t+='<span>T' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_fille.prefix_numerique_table + '.' + this.#obj_webs.ordre_des_tables[i].champs_jointure_gauche.champ_table_fille.nom_du_champ + '</style>';
                     }
                     t+='</td>';
                 }

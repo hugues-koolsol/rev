@@ -4791,9 +4791,6 @@ class x_ecran_generer_programmes1{
                     }else if(obj_champ.genre_objet_du_champ.chp_espece_genre === 'INTEGER'
                            || obj_champ.genre_objet_du_champ.chp_espece_genre === 'FLOAT'
                     ){
-                        if('type_d_identifiant_pp' === obj_champ.nom_du_champ){
-                            debugger;
-                        }
                         if(obj_champ.genre_numerique_du_champ === 25){
                             src_client2+=entete_bloc_voir1;
                             src_client2+='        o1+=this.__ig1.__fnt1.html_de_zones_nulle_zero_un_pour_ecran( \'' + obj_champ.nom_du_champ + '\' , tup , \'voir1\' );\r\n';

@@ -4556,7 +4556,13 @@ class v_svg_bdd1{
                             t+='<tr>';
                             t+='<td>' + i + '</td>';
                             t+='<td>' + j + '</td>';
-                            t+='<td>' + this.__ig1.fi2( le_colis1.__xva.lignes[i][j] ) + '</td>';
+                            t+='<td>';
+                            if(le_colis1.__xva.lignes[i][j] === null){
+                                t+='<b>null</b>';
+                            }else{
+                                t+=this.__ig1.fi2( le_colis1.__xva.lignes[i][j] );
+                            }
+                            t+='<td>';
                             t+='</tr>';
                         }
                     }
