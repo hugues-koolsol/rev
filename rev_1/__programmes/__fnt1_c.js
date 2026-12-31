@@ -2453,6 +2453,19 @@ class __fnt1{
     /*
       =============================================================================================================
     */
+    heure_maintenant1( p ){
+        let dt_maintenant=new Date();
+        let la_date='';
+        la_date+=dt_maintenant.getHours() < 10 ? ( '0' + dt_maintenant.getHours() ) : ( dt_maintenant.getHours() );
+        la_date+=':';
+        la_date+=dt_maintenant.getMinutes() < 10 ? ( '0' + dt_maintenant.getMinutes() ) : ( dt_maintenant.getMinutes() );
+        la_date+=':';
+        la_date+=dt_maintenant.getSeconds() < 10 ? ( '0' + dt_maintenant.getSeconds() ) : ( dt_maintenant.getSeconds() );
+        return la_date;
+    }
+    /*
+      =============================================================================================================
+    */
     enregistrer_l_ordre_dee_tri_de_la_requete_liste( evenement , reference_arbre ){
         let nouvel_ordre=[];
         for(let i in reference_arbre.arbre){

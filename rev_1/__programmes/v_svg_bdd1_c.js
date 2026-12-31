@@ -2910,6 +2910,7 @@ class v_svg_bdd1{
         t+='<button class="yy_b1 yy__1" rev_clic1="m1(n1(x_ecran_rev_vers_js1),f1(js_vers_rev1(zone_source(cht_fonction_init_js),zone_resultat(cht_fonction_init),normaliser_le_rev(1))))" title="convertir de js vers rev" >↥js-&gt;rev↥</button>';
         t+='js : ';
         t+='<textarea id="cht_fonction_init_js" rows="4" cols="20" autocapitalize="off">' + cht_fonction_init_js.replace( />/g , '&gt;' ).replace( /</g , '&lt;' ) + '</textarea>';
+        t+='<pre>par exemple :\ndate_maintenant1();\nheure_maintenant1()</pre>';
         t+='</details>';
         /* ========================================================= */
         let cht_fonction_tstchp_js='';
